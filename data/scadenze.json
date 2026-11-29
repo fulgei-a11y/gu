@@ -1,6 +1,6 @@
 {
-  "generato": "2026-11-29T20:03:18Z",
-  "oggi": "2026-11-29",
+  "generato": "2026-11-29T23:47:40Z",
+  "oggi": "2026-11-30",
   "decreti_legge": [
     {
       "numero": 177,
@@ -16,7 +16,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/08/26G00199/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 8
+      "giorni_mancanti": 7
     },
     {
       "numero": 185,
@@ -32,7 +32,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/16/26G00208/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 16
+      "giorni_mancanti": 15
     },
     {
       "numero": 190,
@@ -48,7 +48,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/22/26G00214/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 22
+      "giorni_mancanti": 21
     },
     {
       "numero": 193,
@@ -64,7 +64,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 23
+      "giorni_mancanti": 22
     },
     {
       "numero": 200,
@@ -80,7 +80,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/06/26G00223/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 37
+      "giorni_mancanti": 36
     },
     {
       "numero": 205,
@@ -96,7 +96,7 @@
       "scheda": 1,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 42
+      "giorni_mancanti": 41
     },
     {
       "numero": 207,
@@ -112,7 +112,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/13/26G00227/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 44
+      "giorni_mancanti": 43
     },
     {
       "numero": 170,
@@ -134,7 +134,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg"
       },
-      "giorni_mancanti": 0
+      "giorni_mancanti": -1
     },
     {
       "numero": 168,
@@ -157,7 +157,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg"
       },
-      "giorni_mancanti": -1
+      "giorni_mancanti": -2
     },
     {
       "numero": 167,
@@ -180,7 +180,7 @@
         "numero_gu": "271",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/20/26G00232/sg"
       },
-      "giorni_mancanti": -2
+      "giorni_mancanti": -3
     },
     {
       "numero": 162,
@@ -203,7 +203,7 @@
         "numero_gu": "267",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/16/26G00226/sg"
       },
-      "giorni_mancanti": -13
+      "giorni_mancanti": -14
     },
     {
       "numero": 157,
@@ -226,7 +226,7 @@
         "numero_gu": "261",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/09/26G00222/sg"
       },
-      "giorni_mancanti": -20
+      "giorni_mancanti": -21
     },
     {
       "numero": 154,
@@ -249,7 +249,7 @@
         "numero_gu": "249",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/26/26G00212/sg"
       },
-      "giorni_mancanti": -33
+      "giorni_mancanti": -34
     },
     {
       "numero": 153,
@@ -292,7 +292,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00193/sg"
       },
-      "giorni_mancanti": -54
+      "giorni_mancanti": -55
     },
     {
       "numero": 144,
@@ -315,7 +315,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00194/sg"
       },
-      "giorni_mancanti": -54
+      "giorni_mancanti": -55
     },
     {
       "numero": 139,
@@ -339,15 +339,6 @@
     }
   ],
   "entrate_in_vigore": [
-    {
-      "data": "2026-10-30",
-      "riferimento": "DECRETO LEGISLATIVO 25 settembre 2026, n. 184",
-      "titolo": "Recepimento direttive UE per il Punto di Accesso Unico Europeo (ESAP)",
-      "categoria": "Economico",
-      "edizione": "2026-10-15",
-      "scheda": 0,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/15/26G00202/sg"
-    },
     {
       "data": "2026-10-31",
       "riferimento": "DECRETO LEGISLATIVO 25 settembre 2026, n. 186",
