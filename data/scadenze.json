@@ -1,6 +1,6 @@
 {
-  "generato": "2026-11-30T20:04:14Z",
-  "oggi": "2026-11-30",
+  "generato": "2026-11-30T23:51:33Z",
+  "oggi": "2026-12-01",
   "decreti_legge": [
     {
       "numero": 177,
@@ -16,7 +16,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/08/26G00199/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 7
+      "giorni_mancanti": 6
     },
     {
       "numero": 185,
@@ -32,7 +32,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/16/26G00208/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 15
+      "giorni_mancanti": 14
     },
     {
       "numero": 190,
@@ -48,7 +48,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/22/26G00214/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 21
+      "giorni_mancanti": 20
     },
     {
       "numero": 193,
@@ -64,7 +64,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 22
+      "giorni_mancanti": 21
     },
     {
       "numero": 200,
@@ -80,7 +80,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/06/26G00223/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 36
+      "giorni_mancanti": 35
     },
     {
       "numero": 205,
@@ -96,7 +96,7 @@
       "scheda": 1,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 41
+      "giorni_mancanti": 40
     },
     {
       "numero": 207,
@@ -112,7 +112,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/13/26G00227/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 43
+      "giorni_mancanti": 42
     },
     {
       "numero": 220,
@@ -128,7 +128,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 60
+      "giorni_mancanti": 59
     },
     {
       "numero": 170,
@@ -150,7 +150,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg"
       },
-      "giorni_mancanti": -1
+      "giorni_mancanti": -2
     },
     {
       "numero": 168,
@@ -173,7 +173,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg"
       },
-      "giorni_mancanti": -2
+      "giorni_mancanti": -3
     },
     {
       "numero": 167,
@@ -196,7 +196,7 @@
         "numero_gu": "271",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/20/26G00232/sg"
       },
-      "giorni_mancanti": -3
+      "giorni_mancanti": -4
     },
     {
       "numero": 162,
@@ -219,7 +219,7 @@
         "numero_gu": "267",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/16/26G00226/sg"
       },
-      "giorni_mancanti": -14
+      "giorni_mancanti": -15
     },
     {
       "numero": 157,
@@ -242,7 +242,7 @@
         "numero_gu": "261",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/09/26G00222/sg"
       },
-      "giorni_mancanti": -21
+      "giorni_mancanti": -22
     },
     {
       "numero": 154,
@@ -265,7 +265,7 @@
         "numero_gu": "249",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/26/26G00212/sg"
       },
-      "giorni_mancanti": -34
+      "giorni_mancanti": -35
     },
     {
       "numero": 153,
@@ -308,7 +308,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00193/sg"
       },
-      "giorni_mancanti": -55
+      "giorni_mancanti": -56
     },
     {
       "numero": 144,
@@ -331,7 +331,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00194/sg"
       },
-      "giorni_mancanti": -55
+      "giorni_mancanti": -56
     },
     {
       "numero": 139,
@@ -355,15 +355,6 @@
     }
   ],
   "entrate_in_vigore": [
-    {
-      "data": "2026-10-31",
-      "riferimento": "DECRETO LEGISLATIVO 25 settembre 2026, n. 186",
-      "titolo": "Attuazione della direttiva (UE) 2024/1260 riguardante il recupero e la confisca dei beni",
-      "categoria": "Giustizia",
-      "edizione": "2026-10-16",
-      "scheda": 1,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/16/26G00203/sg"
-    },
     {
       "data": "2026-11-03",
       "riferimento": "LEGGE 16 ottobre 2026, n. 187",
