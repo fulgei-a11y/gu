@@ -1,14 +1,403 @@
 {
   "date": "2026-11-30",
   "giorno": "lunedì",
-  "updatedAt": "2026-11-30T19:01:14Z",
+  "updatedAt": "2026-11-30T20:01:19Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "con_schede",
   "numero_gu": "279",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-11-30&numeroGazzetta=279",
-  "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/11/30/279/sg/pdf",
+  "sintesi": "L'edizione della Gazzetta Ufficiale del 30 novembre 2026 è dominata da un importante Decreto-Legge che introduce disposizioni urgenti in materia di finanza di progetto, modificando il Codice dei contratti pubblici per adeguarsi ai principi europei e garantire la continuità degli interventi infrastrutturali. Completano l'edizione diversi decreti ministeriali e comunicati relativi a operazioni finanziarie, liquidazioni coatte amministrative e aspetti della pubblica amministrazione.",
+  "modello": "gemini-2.5-flash",
+  "schede": [
+    {
+      "codice_atto": "26G00244",
+      "titolo": "Disposizioni urgenti per la finanza di progetto e la continuità amministrativa nel settore infrastrutture e trasporti",
+      "riferimento": "DECRETO-LEGGE 30 novembre 2026, n. 220",
+      "categoria": "Economico",
+      "iter": "In vigore dal 01/12/2026. Decreto-legge da convertire in legge.",
+      "contesto": "Il decreto-legge interviene con urgenza per adeguare la disciplina della finanza di progetto ai principi del diritto dell'Unione europea in materia di concorrenza, trasparenza e parità di trattamento, superando rilievi della Commissione europea (procedura di infrazione n. 2018/2273). Mira inoltre a rafforzare la capacità amministrativa del Ministero delle infrastrutture e dei trasporti, assicurare la tempestiva realizzazione di interventi infrastrutturali strategici e la continuità dei servizi di trasporto.",
+      "misure": [
+        "Art. 1, comma 1, lettera a): Sostituisce l'articolo 193 del decreto legislativo 31 marzo 2023, n. 36 (Codice dei contratti pubblici), ridefinendo la procedura di affidamento in concessione di lavori o servizi mediante finanza di progetto. La nuova disciplina prevede l'iniziativa privata (anche per proposte non incluse nella programmazione del partenariato pubblico-privato) o dell'ente concedente (per proposte incluse nella programmazione).",
+        "Art. 1, comma 1, lettera a), Art. 193, comma 2 (nuovo): Introduce la possibilità per un operatore economico di presentare una preliminare manifestazione di interesse per ottenere informazioni e dati dall'ente concedente.",
+        "Art. 1, comma 1, lettera a), Art. 193, comma 3 (nuovo): Gli operatori economici possono presentare proposte su iniziativa privata, corredate da uno studio di fattibilità, anche senza preventiva manifestazione di interesse o avviso pubblico.",
+        "Art. 1, comma 1, lettera a), Art. 193, comma 5 (nuovo): In caso di interesse pubblico, l'ente concedente pubblica un avviso di pre-informazione per procedure competitive con negoziazione (Art. 73) o dialogo competitivo (Art. 74).",
+        "Art. 1, comma 1, lettera a), Art. 193, comma 7 (nuovo): L'avviso o bando deve indicare lo studio di fattibilità a base di gara, un termine minimo di 60 giorni per le domande di partecipazione, il criterio di aggiudicazione del miglior rapporto qualità/prezzo e criteri premiali per innovazione, sostenibilità, sviluppo, efficientamento e digitalizzazione.",
+        "Art. 1, comma 1, lettera a), Art. 193, comma 8 (nuovo): Consente a investitori istituzionali e altri operatori economici di avvalersi, anche integralmente, delle capacità di altri soggetti per i requisiti e di subappaltare le prestazioni, comunicando il nominativo del subappaltatore entro la scadenza dell'offerta finale.",
+        "Art. 1, comma 1, lettera a), Art. 193, comma 10 (nuovo): Le camere di commercio possono aggregarsi alla presentazione di proposte.",
+        "Art. 1, comma 1, lettera a), Art. 193, comma 11 (nuovo): Prevede la prestazione di una garanzia (Art. 117) commisurata all'investimento e una cauzione annuale (10% del costo annuo operativo) a garanzia delle penali di gestione.",
+        "Art. 1, comma 1, lettera b): Sostituisce l'articolo 6-bis dell'allegato I.7 del decreto legislativo n. 36/2023, dettagliando gli elaborati che compongono lo studio di fattibilità per le concessioni di lavori e servizi in finanza di progetto.",
+        "Art. 2, comma 2: Assicura la continuità dei procedimenti di finanza di progetto in corso (avviati ma non aggiudicati alla data di entrata in vigore). Si applica la disciplina vigente al momento dell'avvio, con alcune modifiche.",
+        "Art. 2, comma 2, quarto e quinto periodo: Se non è stato pubblicato un bando di gara, il nuovo bando non riconosce il diritto di prelazione. Se un bando è stato pubblicato, le clausole sul diritto di prelazione sono annullate d'ufficio, con possibile riapertura dei termini per le offerte.",
+        "Art. 2, comma 2, sesto periodo: L'importo delle spese per la proposta del promotore o proponente non aggiudicatario (nei limiti del 2,5% del valore dell'investimento) è calcolato secondo l'Allegato I.13 del d.lgs. n. 36/2023 e può essere decurtato in base all'effettivo apporto.",
+        "Art. 2, comma 2, settimo periodo: Resta ferma la facoltà per gli enti concedenti di disporre la revoca (Art. 21-quinquies, legge n. 241/1990) degli atti adottati nei procedimenti in corso per sopravvenuti motivi di interesse pubblico."
+      ],
+      "chi_interessato": "Enti concedenti, pubbliche amministrazioni, Ministero delle infrastrutture e dei trasporti, operatori economici, investitori istituzionali, imprese di costruzione e servizi, promotori di progetti, Camere di commercio, soggetti coinvolti in procedure di finanza di progetto e partenariato pubblico-privato.",
+      "decorrenza": "In vigore dal 1° dicembre 2026.",
+      "perche_conta": "Questo decreto-legge è cruciale per l'adeguamento della normativa italiana sulla finanza di progetto ai principi europei, evitando sanzioni per infrazione. Semplifica e rende più trasparente l'affidamento delle concessioni, promuovendo la concorrenza e l'innovazione. È fondamentale per sbloccare e accelerare la realizzazione di infrastrutture strategiche e garantire la continuità degli investimenti, con impatti significativi sul settore economico e sulla pubblica amministrazione.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
+      "vigore": "01/12/2026"
+    }
+  ],
+  "scartate": [
+    {
+      "codice_atto": "26A06199",
+      "materia": "Sanità",
+      "titolo": "MINISTERO DELLA SALUTE - DECRETO 26 ottobre 2026 Programma di autosufficienza nazionale del sangue e dei suoi prodotti per l'anno 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06199/sg"
+    },
+    {
+      "codice_atto": "26A06246",
+      "materia": "Sanità",
+      "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di pegfilgrastim, «Cavoley». (Determina n. 1649/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06246/sg"
+    },
+    {
+      "codice_atto": "26A06247",
+      "materia": "Sanità",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di insulina lispro, «Bysumlog». (Determina n. 1650/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06247/sg"
+    },
+    {
+      "codice_atto": "26A06185",
+      "materia": "Istruzione",
+      "titolo": "UNIVERSITA' TELEMATICA E-CAMPUS - DECRETO RETTORALE 18 novembre 2026 Emanazione del nuovo statuto.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06185/sg"
+    },
+    {
+      "codice_atto": "26A06151",
+      "materia": "Sanità",
+      "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di tadalafil, «Delmes»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06151/sg"
+    },
+    {
+      "codice_atto": "26A06152",
+      "materia": "Sanità",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ranolazina, «Ranolazina Aurobindo».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06152/sg"
+    },
+    {
+      "codice_atto": "26A06153",
+      "materia": "Sanità",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di famotidina, «Famotidina Waymade».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06153/sg"
+    },
+    {
+      "codice_atto": "26A06154",
+      "materia": "Sanità",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di propamidina isetionato, «Prokir»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06154/sg"
+    },
+    {
+      "codice_atto": "26A06155",
+      "materia": "Sanità",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'importazione parallela di taluni medicinali per uso umano.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06155/sg"
+    },
+    {
+      "codice_atto": "26A06186",
+      "materia": "Sanità",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di estradiolo e nomegestrol, «Zoanne».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06186/sg"
+    },
+    {
+      "codice_atto": "26A06187",
+      "materia": "Sanità",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di amfotericina B liposomi, «Amfotericina B Liposomiale Hikma».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06187/sg"
+    },
+    {
+      "codice_atto": "26A06188",
+      "materia": "Sanità",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ibuprofene e caffeina, «Ibuprofene/Caffeina Hermes».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06188/sg"
+    },
+    {
+      "codice_atto": "26A06189",
+      "materia": "Agricoltura",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - COMUNICATO Arresto temporaneo obbligatorio anno 2025 - Approvazione della prima graduatoria parziale dei soggetti ammessi all'aiuto pubblico.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06189/sg"
+    },
+    {
+      "codice_atto": "26A06215",
+      "materia": "Agricoltura",
+      "titolo": "COMUNICATO Pubblicazione della comunicazione relativa all'approvazione della modifica ordinaria del disciplinare di produzione della DOP dei vini «Trebbiano d'Abruzzo».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06215/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06244",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 novembre 2026 Emissione decreto operativita' REPO novembre 2026, contenente l'emissione dei buoni del Tesoro poliennali.",
+      "sintesi": "Dispone l'emissione di buoni del Tesoro poliennali tramite un'operazione REPO per il mese di novembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06244/sg"
+    },
+    {
+      "codice_atto": "26A06245",
+      "categoria": "Economico",
+      "titolo": "DECRETO 23 novembre 2026 Accertamento dell'ammontare del capitale nominale rimasto in essere a seguito dell'espletamento dell'operazione di riacquisto mediante asta competitiva di titoli di Stato del 5 novembre 2026.",
+      "sintesi": "Accerta il capitale nominale residuo dopo un'operazione di riacquisto di titoli di Stato tramite asta competitiva.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06245/sg"
+    },
+    {
+      "codice_atto": "26A06200",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «Sviluppo Italia societa' cooperativa in liquidazione», in Roma e nomina del commissario liquidatore.",
+      "sintesi": "Dispone la liquidazione coatta amministrativa della cooperativa 'Sviluppo Italia' e nomina il commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06200/sg"
+    },
+    {
+      "codice_atto": "26A06201",
+      "categoria": "Economico",
+      "titolo": "DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «Si puo' fare societa' cooperativa sociale in liquidazione», in Forli' e nomina del commissario liquidatore.",
+      "sintesi": "Dispone la liquidazione coatta amministrativa della cooperativa sociale 'Si puo' fare' e nomina il commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06201/sg"
+    },
+    {
+      "codice_atto": "26A06202",
+      "categoria": "Economico",
+      "titolo": "DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «Cooperativa trasporti logistica e servizi in sigla Coop.Tra.L.S. in liquidazione», in Napoli e nomina del commissario liquidatore.",
+      "sintesi": "Dispone la liquidazione coatta amministrativa della cooperativa 'Coop.Tra.L.S.' e nomina il commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06202/sg"
+    },
+    {
+      "codice_atto": "26A06203",
+      "categoria": "Economico",
+      "titolo": "DECRETO 17 novembre 2026 Sostituzione del commissario liquidatore della «Easy Tank societa' cooperativa a r.l.», in Brescia in liquidazione coatta amministrativa.",
+      "sintesi": "Dispone la sostituzione del commissario liquidatore della cooperativa 'Easy Tank' in liquidazione coatta amministrativa.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06203/sg"
+    },
+    {
+      "codice_atto": "26A06209",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 9 novembre 2026",
+      "sintesi": "Pubblica i cambi di riferimento indicativi rilevati per il giorno 9 novembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06209/sg"
+    },
+    {
+      "codice_atto": "26A06210",
+      "categoria": "Economico",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 10 novembre 2026",
+      "sintesi": "Pubblica i cambi di riferimento indicativi rilevati per il giorno 10 novembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06210/sg"
+    },
+    {
+      "codice_atto": "26A06211",
+      "categoria": "Economico",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 11 novembre 2026",
+      "sintesi": "Pubblica i cambi di riferimento indicativi rilevati per il giorno 11 novembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06211/sg"
+    },
+    {
+      "codice_atto": "26A06212",
+      "categoria": "Economico",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 12 novembre 2026",
+      "sintesi": "Pubblica i cambi di riferimento indicativi rilevati per il giorno 12 novembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06212/sg"
+    },
+    {
+      "codice_atto": "26A06213",
+      "categoria": "Economico",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 13 novembre 2026",
+      "sintesi": "Pubblica i cambi di riferimento indicativi rilevati per il giorno 13 novembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06213/sg"
+    },
+    {
+      "codice_atto": "26A06206",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO Modalita' e criteri di costituzione, alimentazione e gestione dell'Archivio nazionale dei lavoratori esposti alle radiazioni ionizzanti, nonche' modalita' di accesso al predetto Archivio da parte dell'ISIN, delle altre autorita' di vigilanza e delle amministrazioni dello Stato interessate per le specifiche finalita' istituzionali.",
+      "sintesi": "Definisce le modalità di costituzione, gestione e accesso all'Archivio nazionale dei lavoratori esposti a radiazioni ionizzanti per finalità istituzionali.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06206/sg"
+    },
+    {
+      "codice_atto": "26A06207",
+      "categoria": "Economico",
+      "titolo": "COMUNICATO Approvazione delle modifiche al regolamento per l'attuazione delle attivita' di previdenza adottate dal consiglio di indirizzo generale dell'Ente nazionale di previdenza ed assistenza per gli psicologi, con delibera n. 02/2026 in data 23 aprile 2026.",
+      "sintesi": "Approva le modifiche al regolamento di previdenza dell'Ente nazionale di previdenza ed assistenza per gli psicologi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06207/sg"
+    },
+    {
+      "codice_atto": "26A06208",
+      "categoria": "Economico",
+      "titolo": "COMUNICATO Approvazione delle modifiche al regolamento di previdenza adottate dal consiglio nazionale dell'Ente nazionale di previdenza e di assistenza farmacisti, con delibera n. 3 del 22 aprile 2026.",
+      "sintesi": "Approva le modifiche al regolamento di previdenza dell'Ente nazionale di previdenza e di assistenza farmacisti.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06208/sg"
+    },
+    {
+      "codice_atto": "26A06205",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - COMUNICATO Decreto direttoriale n. 83 del 20 ottobre 2026. Fondo per la prosecuzione delle opere pubbliche.",
+      "sintesi": "Comunica il Decreto direttoriale n. 83/2026 relativo al Fondo per la prosecuzione delle opere pubbliche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06205/sg"
+    },
+    {
+      "codice_atto": "26A06204",
+      "categoria": "Economico",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMMISSARIO STRAORDINARIO DI GOVERNO PER LA REALIZZAZIONE DELLA LINEA 2 DELLA METROPOLITANA DELLA CITTA' DI TORINO - COMUNICATO Contratto d'appalto n. 1/2026 - Affidamento della progettazione e realizzazione delle opere di sistema e fornitura di materiale rotabile per la Linea 2 della metropolitana di Torino, tratta «Rebaudengo-Politecnico». CUP C71F20000020005 - CIG B649E0D8EC. Approvazione delle regole di funzionamento del Collegio consultivo tecnico e dei corrispettivi dei componenti - Ricognizione delle nomine dei componenti.",
+      "sintesi": "Comunica l'approvazione delle regole di funzionamento e dei corrispettivi del Collegio consultivo tecnico per l'appalto della Linea 2 della metropolitana di Torino, con ricognizione delle nomine dei componenti.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06204/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00244",
+      "titolo": "DECRETO-LEGGE 30 novembre 2026, n. 220 Disposizioni urgenti per garantire la continuita' di interventi e attivita' amministrative nel settore delle infrastrutture e dei trasporti nonche' in materia di societa' pubbliche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
+      "tipo": "DECRETO-LEGGE",
+      "vigore": "01/12/2026"
+    },
+    {
+      "codice": "26A06244",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 novembre 2026 Emissione decreto operativita' REPO novembre 2026, contenente l'emissione dei buoni del Tesoro poliennali.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06244/sg"
+    },
+    {
+      "codice": "26A06245",
+      "titolo": "DECRETO 23 novembre 2026 Accertamento dell'ammontare del capitale nominale rimasto in essere a seguito dell'espletamento dell'operazione di riacquisto mediante asta competitiva di titoli di Stato del 5 novembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06245/sg"
+    },
+    {
+      "codice": "26A06199",
+      "titolo": "MINISTERO DELLA SALUTE - DECRETO 26 ottobre 2026 Programma di autosufficienza nazionale del sangue e dei suoi prodotti per l'anno 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06199/sg"
+    },
+    {
+      "codice": "26A06200",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «Sviluppo Italia societa' cooperativa in liquidazione», in Roma e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06200/sg"
+    },
+    {
+      "codice": "26A06201",
+      "titolo": "DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «Si puo' fare societa' cooperativa sociale in liquidazione», in Forli' e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06201/sg"
+    },
+    {
+      "codice": "26A06202",
+      "titolo": "DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «Cooperativa trasporti logistica e servizi in sigla Coop.Tra.L.S. in liquidazione», in Napoli e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06202/sg"
+    },
+    {
+      "codice": "26A06203",
+      "titolo": "DECRETO 17 novembre 2026 Sostituzione del commissario liquidatore della «Easy Tank societa' cooperativa a r.l.», in Brescia in liquidazione coatta amministrativa.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06203/sg"
+    },
+    {
+      "codice": "26A06246",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di pegfilgrastim, «Cavoley». (Determina n. 1649/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06246/sg"
+    },
+    {
+      "codice": "26A06247",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di insulina lispro, «Bysumlog». (Determina n. 1650/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06247/sg"
+    },
+    {
+      "codice": "26A06185",
+      "titolo": "UNIVERSITA' TELEMATICA E-CAMPUS - DECRETO RETTORALE 18 novembre 2026 Emanazione del nuovo statuto.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06185/sg"
+    },
+    {
+      "codice": "26A06151",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di tadalafil, «Delmes»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06151/sg"
+    },
+    {
+      "codice": "26A06152",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ranolazina, «Ranolazina Aurobindo».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06152/sg"
+    },
+    {
+      "codice": "26A06153",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di famotidina, «Famotidina Waymade».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06153/sg"
+    },
+    {
+      "codice": "26A06154",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di propamidina isetionato, «Prokir»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06154/sg"
+    },
+    {
+      "codice": "26A06155",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'importazione parallela di taluni medicinali per uso umano.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06155/sg"
+    },
+    {
+      "codice": "26A06186",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di estradiolo e nomegestrol, «Zoanne».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06186/sg"
+    },
+    {
+      "codice": "26A06187",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di amfotericina B liposomi, «Amfotericina B Liposomiale Hikma».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06187/sg"
+    },
+    {
+      "codice": "26A06188",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ibuprofene e caffeina, «Ibuprofene/Caffeina Hermes».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06188/sg"
+    },
+    {
+      "codice": "26A06189",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - COMUNICATO Arresto temporaneo obbligatorio anno 2025 - Approvazione della prima graduatoria parziale dei soggetti ammessi all'aiuto pubblico.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06189/sg"
+    },
+    {
+      "codice": "26A06215",
+      "titolo": "COMUNICATO Pubblicazione della comunicazione relativa all'approvazione della modifica ordinaria del disciplinare di produzione della DOP dei vini «Trebbiano d'Abruzzo».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06215/sg"
+    },
+    {
+      "codice": "26A06209",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 9 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06209/sg"
+    },
+    {
+      "codice": "26A06210",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 10 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06210/sg"
+    },
+    {
+      "codice": "26A06211",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 11 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06211/sg"
+    },
+    {
+      "codice": "26A06212",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 12 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06212/sg"
+    },
+    {
+      "codice": "26A06213",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 13 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06213/sg"
+    },
+    {
+      "codice": "26A06206",
+      "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO Modalita' e criteri di costituzione, alimentazione e gestione dell'Archivio nazionale dei lavoratori esposti alle radiazioni ionizzanti, nonche' modalita' di accesso al predetto Archivio da parte dell'ISIN, delle altre autorita' di vigilanza e delle amministrazioni dello Stato interessate per le specifiche finalita' istituzionali.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06206/sg"
+    },
+    {
+      "codice": "26A06207",
+      "titolo": "COMUNICATO Approvazione delle modifiche al regolamento per l'attuazione delle attivita' di previdenza adottate dal consiglio di indirizzo generale dell'Ente nazionale di previdenza ed assistenza per gli psicologi, con delibera n. 02/2026 in data 23 aprile 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06207/sg"
+    },
+    {
+      "codice": "26A06208",
+      "titolo": "COMUNICATO Approvazione delle modifiche al regolamento di previdenza adottate dal consiglio nazionale dell'Ente nazionale di previdenza e di assistenza farmacisti, con delibera n. 3 del 22 aprile 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06208/sg"
+    },
+    {
+      "codice": "26A06205",
+      "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - COMUNICATO Decreto direttoriale n. 83 del 20 ottobre 2026. Fondo per la prosecuzione delle opere pubbliche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06205/sg"
+    },
+    {
+      "codice": "26A06204",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMMISSARIO STRAORDINARIO DI GOVERNO PER LA REALIZZAZIONE DELLA LINEA 2 DELLA METROPOLITANA DELLA CITTA' DI TORINO - COMUNICATO Contratto d'appalto n. 1/2026 - Affidamento della progettazione e realizzazione delle opere di sistema e fornitura di materiale rotabile per la Linea 2 della metropolitana di Torino, tratta «Rebaudengo-Politecnico». CUP C71F20000020005 - CIG B649E0D8EC. Approvazione delle regole di funzionamento del Collegio consultivo tecnico e dei corrispettivi dei componenti - Ricognizione delle nomine dei componenti.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06204/sg"
+    }
+  ]
 }

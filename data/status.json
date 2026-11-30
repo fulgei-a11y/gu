@@ -1,16 +1,16 @@
 {
-  "ultimoControllo": "2026-11-30T19:03:34Z",
-  "ultimoSuccesso": "2026-11-30T19:03:34Z",
+  "ultimoControllo": "2026-11-30T20:04:14Z",
+  "ultimoSuccesso": "2026-11-30T20:04:14Z",
   "ok": true,
   "problemi": [],
   "avvisi": [],
-  "ultimaEdizione": "2026-11-28",
+  "ultimaEdizione": "2026-11-30",
   "elaborate": [
     {
       "date": "2026-11-30",
-      "stato": "non_disponibile",
-      "schede": 0
+      "stato": "con_schede",
+      "schede": 1
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/46490549054"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/46501464192"
 }
