@@ -1,14 +1,303 @@
 {
   "date": "2026-12-01",
   "giorno": "martedì",
-  "updatedAt": "2026-12-01T19:01:18Z",
+  "updatedAt": "2026-12-01T20:01:16Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "con_schede",
   "numero_gu": "280",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-01&numeroGazzetta=280",
-  "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/01/280/sg/pdf",
+  "sintesi": "L'edizione della Gazzetta Ufficiale del 1° dicembre 2026 è dominata dalla conversione in legge del decreto-legge n. 177/2026, che introduce importanti novità in materia ambientale, dalla gestione delle istruttorie e dei problemi climatici alla tutela del patrimonio arboreo urbano e al ruolo dei consorzi di bonifica. Sono presenti anche numerosi altri atti di natura economico-finanziaria e amministrativa.",
+  "modello": "gemini-2.5-flash",
+  "schede": [
+    {
+      "codice_atto": "26G00243",
+      "titolo": "Rafforzamento istruttorie ambientali, gestione problemi climatici, economia circolare e bonifiche",
+      "riferimento": "LEGGE 30 novembre 2026, n. 221",
+      "categoria": "Energia e Ambiente",
+      "iter": "In vigore dal 02/12/2026. Converte in legge, con modificazioni, il decreto-legge 8 ottobre 2026, n. 177.",
+      "contesto": "La legge converte il decreto-legge n. 177/2026, introducendo modifiche significative in diverse aree della legislazione ambientale, con un focus sul rafforzamento delle procedure, la gestione delle risorse idriche, la tutela della biodiversità e del verde urbano, e la prevenzione del dissesto idrogeologico. Il testo coordinato del decreto-legge n. 177/2026, comprensivo delle modifiche apportate dalla legge di conversione, è pubblicato nella stessa Gazzetta Ufficiale.",
+      "misure": [
+        "Art. 1, comma 1-bis: Modifica l'articolo 66 del D.Lgs. 152/2006, introducendo i commi 7-bis, 7-ter e 7-quater, che prevedono lo svolgimento integrato della valutazione ambientale strategica (VAS) o della verifica di assoggettabilità per i piani di bacino distrettuali e i relativi stralci (inclusi riesame e aggiornamento dei piani di gestione delle acque e del rischio di alluvioni) con le procedure di informazione e consultazione. La consultazione sul rapporto preliminare si svolge contestualmente alla pubblicazione della valutazione globale provvisoria dei problemi di gestione delle acque e si conclude entro 30 giorni. La proposta di piano di bacino, il rapporto ambientale e la sintesi non tecnica sono pubblicati insieme al progetto di piano, con un unico avviso e termine per le osservazioni. Il parere motivato è espresso entro 30 giorni.",
+        "Art. 1, comma 1-ter: Le nuove disposizioni sull'integrazione delle procedure si applicano anche ai procedimenti di riesame e aggiornamento dei piani in corso, fatta salva la validità delle fasi già concluse.",
+        "Art. 1-bis (nuovo): Introduce l'articolo 62-bis nel D.Lgs. 152/2006, che consente a regioni ed enti locali di stipulare convenzioni con i consorzi di bonifica e di miglioramento fondiario per la tutela del territorio e delle acque irrigue. Tali convenzioni possono riguardare vigilanza, manutenzione ordinaria e straordinaria dei corsi d'acqua, controllo e gestione delle acque e opere idrauliche, realizzazione di nuove opere idrauliche e interventi di prevenzione del dissesto idrogeologico. Gli oneri sono a carico dei bilanci regionali/locali, non superiori al 2% del costo degli interventi. Le convenzioni non possono riguardare il servizio idrico integrato né comportare oneri per i gestori o le tariffe idriche. Le attività devono essere conformi al regolamento (UE) 2024/1991 e non devono compromettere il ripristino degli ecosistemi e la biodiversità.",
+        "Art. 2, comma 1: Istituisce il 'Fondo investimenti per la gestione di eventi imprevedibili correlati all’ambiente e al clima' con una dotazione di 11 milioni di euro annui dal 2027 al 2041, per finanziare investimenti comunali connessi a crisi del ciclo dei rifiuti, conservazione della flora e fauna, deterioramento ecologico e altri effetti dei cambiamenti climatici. L'ammontare massimo erogabile per singolo evento è di 1 milione di euro.",
+        "Art. 2, comma 3-bis: Modifica l'articolo 32, comma 2-bis, del D.L. 60/2024, prorogando dal 31 dicembre 2026 al 31 dicembre 2027 il termine ivi previsto.",
+        "Art. 2-bis (nuovo): Istituisce la figura del Commissario straordinario nazionale per la tutela delle aree naturali protette, nominato con DPCM entro 10 giorni dall'entrata in vigore della legge di conversione, in carica fino al 31 dicembre 2030. Il Commissario favorisce l'istituzione di parchi nazionali e aree marine protette, approva il programma nazionale triennale di sistema per le aree naturali protette entro sei mesi dalla nomina e monitora la realizzazione degli interventi. In caso di inerzia, può adottare atti sostitutivi o provvedere all'esecuzione dei progetti. Il compenso annuo massimo è di 132.700 euro per il Commissario e 92.890 euro per un eventuale subcommissario. È autorizzata una spesa di 60.777 euro annui dal 2027 al 2030 per compensi straordinari e buoni pasto del personale di supporto.",
+        "Art. 2-ter (nuovo): Introduce l'articolo 7-bis nella legge 14 gennaio 2013, n. 10, dichiarando di interesse pubblico la tutela del patrimonio arboreo negli spazi verdi urbani. Con decreto del Ministro dell'ambiente e della sicurezza energetica, di concerto con il Ministro dell'agricoltura, da adottare entro 60 giorni, saranno stabiliti criteri tecnici e modalità per interventi di capitozzatura e potatura drastica (vietate se compromettono vitalità/stabilità, salvo esigenze di pubblica incolumità), dimensioni minime delle aree di protezione degli apparati radicali, limitazioni temporali agli interventi di potatura/abbattimento e criteri per la sostituzione degli alberi abbattuti. Sono previste sanzioni amministrative pecuniarie da 500 a 1.000 euro per albero in caso di inosservanza, aumentate di un terzo per alberi di almeno 80 anni. I proventi sono devoluti ai comuni e vincolati alla tutela del patrimonio arboreo."
+      ],
+      "chi_interessato": "Ministero dell'Ambiente e della Sicurezza Energetica, Ministero dell'Economia e delle Finanze, Ministero dell'Agricoltura, della Sovranità Alimentare e delle Foreste, Regioni, Enti Locali (Comuni), Consorzi di bonifica e di miglioramento fondiario, gestori del servizio idrico integrato, imprese agricole, cittadini, enti di ricerca (ISPRA), Autorità di bacino.",
+      "decorrenza": "02/12/2026",
+      "perche_conta": "Questa legge è di fondamentale importanza per la politica ambientale italiana, introducendo un quadro normativo più stringente e integrato per la valutazione ambientale strategica, potenziando il ruolo dei consorzi di bonifica nella gestione del territorio e delle acque, istituendo un fondo per la gestione di eventi climatici imprevedibili e creando una figura commissariale per la tutela delle aree protette. Le disposizioni sul verde urbano mirano a contrastare i cambiamenti climatici e a prevenire infrazioni europee, con un impatto diretto sulla qualità della vita nelle città e sulla conservazione della biodiversità. Le modifiche procedurali puntano a rendere più efficienti e trasparenti le istruttorie ambientali.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg",
+      "vigore": "02/12/2026"
+    }
+  ],
+  "scartate": [
+    {
+      "codice_atto": "26A06275",
+      "materia": "Istruzione e Ricerca",
+      "titolo": "Autorizzazione alla «Scuola di specializzazione in psicoterapia relazionale metafora» a trasferire la sede principale di Bari, mantenendo il medesimo numero di allievi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06275/sg"
+    },
+    {
+      "codice_atto": "26A06276",
+      "materia": "Istruzione e Ricerca",
+      "titolo": "Autorizzazione all'«Istituto Miller - Scuola di psicologia e terapia cognitivo-comportamentale» a trasferire la sede principale di Genova, mantenendo il medesimo numero di allievi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06276/sg"
+    },
+    {
+      "codice_atto": "26A06249",
+      "materia": "Sanità e Farmaci",
+      "titolo": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di trastuzumab, «Herwenda». (Determina n. 1651/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06249/sg"
+    },
+    {
+      "codice_atto": "26A06250",
+      "materia": "Sanità e Farmaci",
+      "titolo": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di ustekinumab, «Otulfi». (Determina n. 1652/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06250/sg"
+    },
+    {
+      "codice_atto": "26A06251",
+      "materia": "Sanità e Farmaci",
+      "titolo": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di formoterolo fumarato diidrato/glicopirronio/budesonide, «Riltrava Aerosphere». (Determina n. 1653/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06251/sg"
+    },
+    {
+      "codice_atto": "26A06252",
+      "materia": "Sanità e Farmaci",
+      "titolo": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di upadacitinib, «Rinvoq». (Determina n. 1654/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06252/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06248",
+      "categoria": "Economico",
+      "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 5 ottobre 2026 Ripartizione dei fondi di cui agli articoli 9 e 15 della legge 15 dicembre 1999, n. 482, per l'esercizio finanziario 2026.",
+      "sintesi": "Dispone la ripartizione dei fondi previsti dalla legge n. 482/1999 per l'esercizio finanziario 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06248/sg"
+    },
+    {
+      "codice_atto": "26A06288",
+      "categoria": "Economico",
+      "titolo": "DECRETO 25 novembre 2026 Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 3,00%, con godimento 28 agosto 2026 e scadenza 30 ottobre 2028, settima e ottava tranche.",
+      "sintesi": "Riapre le operazioni di sottoscrizione per i BTP con tasso del 3,00%, scadenza 30 ottobre 2028.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06288/sg"
+    },
+    {
+      "codice_atto": "26A06289",
+      "categoria": "Economico",
+      "titolo": "DECRETO 25 novembre 2026 Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 2,40%, indicizzati all'«Indice Eurostat» («BTP€i»), con godimento 15 maggio 2023 e scadenza 15 maggio 2039, quattordicesima e quindicesima tranche.",
+      "sintesi": "Riapre le operazioni di sottoscrizione per i BTP€i con tasso del 2,40%, scadenza 15 maggio 2039.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06289/sg"
+    },
+    {
+      "codice_atto": "26A06290",
+      "categoria": "Economico",
+      "titolo": "DECRETO 25 novembre 2026 Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 1,10%, indicizzati all'«Indice Eurostat» («BTP€i»), con godimento 27 giugno 2025 e scadenza 15 agosto 2031, diciannovesima e ventesima tranche.",
+      "sintesi": "Riapre le operazioni di sottoscrizione per i BTP€i con tasso dell'1,10%, scadenza 15 agosto 2031.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06290/sg"
+    },
+    {
+      "codice_atto": "26A06315",
+      "categoria": "Economico",
+      "titolo": "DECRETO 26 novembre 2026 Emissione delle operazioni di sottoscrizione dei buoni ordinari del Tesoro a 182 giorni, prima e seconda tranche.",
+      "sintesi": "Dispone l'emissione e la sottoscrizione di Buoni Ordinari del Tesoro (BOT) a 182 giorni.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06315/sg"
+    },
+    {
+      "codice_atto": "26A06216",
+      "categoria": "Economico",
+      "titolo": "DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «International Development Agency for Cooperatives, Companies, Communities - Societa' cooperativa in liquidazione», in Pesaro e nomina del commissario liquidatore.",
+      "sintesi": "Dispone la liquidazione coatta amministrativa di una società cooperativa e nomina il commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06216/sg"
+    },
+    {
+      "codice_atto": "26A06217",
+      "categoria": "Economico",
+      "titolo": "DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «Oasicolori - Societa' cooperativa in liquidazione», in Borgo Pace e nomina del commissario liquidatore.",
+      "sintesi": "Dispone la liquidazione coatta amministrativa di una società cooperativa e nomina il commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06217/sg"
+    },
+    {
+      "codice_atto": "26A06277",
+      "categoria": "Energia e Ambiente",
+      "titolo": "ORDINANZA 16 novembre 2026 Interventi urgenti di riqualificazione sismica degli edifici scolastici del Comune di Bacoli ricompresi nel secondo programma ex articolo 9-ter, comma 2, lettera a), numero 1, del decreto-legge 11 giugno 2024, n. 76. (Ordinanza n. 31/2026).",
+      "sintesi": "Dispone interventi urgenti di riqualificazione sismica per edifici scolastici nel Comune di Bacoli.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06277/sg"
+    },
+    {
+      "codice_atto": "26A06255",
+      "categoria": "Economico",
+      "titolo": "DELIBERA 4 agosto 2026 Regione Marche - Accordo per la coesione. Modifica degli allegati alla delibera 23 aprile 2024, n. 24, come modificata dalla delibera 23 luglio 2025, n. 35, riferiti agli interventi finanziati a valere su risorse del Fondo di rotazione di cui alla legge n. 183 del 1987. (Delibera n. 30/2026).",
+      "sintesi": "Modifica gli allegati di un accordo per la coesione della Regione Marche, relativi a interventi finanziati con il Fondo di rotazione.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06255/sg"
+    },
+    {
+      "codice_atto": "26A06256",
+      "categoria": "Economico",
+      "titolo": "DELIBERA 4 agosto 2026 FSC 2014-2020. Assegnazione di risorse per la realizzazione di interventi di valorizzazione e di riqualificazione dell'area dell'ex base militare dell'Organizzazione del Trattato del Nord Atlantico (NATO) situata nel Comune di Affi, in provincia di Verona (articolo 28, comma 4, lettera b-ter), del decreto-legge 19 febbraio 2026, n. 19, convertito, con modificazioni, dalla legge 20 aprile 2026, n. 50). (Delibera n. 37/2026).",
+      "sintesi": "Assegna risorse del FSC 2014-2020 per interventi di valorizzazione e riqualificazione di un'ex base NATO nel Comune di Affi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06256/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00243",
+      "titolo": "LEGGE 30 novembre 2026, n. 221 Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg",
+      "tipo": "LEGGE",
+      "vigore": "02/12/2026"
+    },
+    {
+      "codice": "26A06248",
+      "titolo": "DECRETI PRESIDENZIALI - DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 5 ottobre 2026 Ripartizione dei fondi di cui agli articoli 9 e 15 della legge 15 dicembre 1999, n. 482, per l'esercizio finanziario 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06248/sg"
+    },
+    {
+      "codice": "26A06288",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 25 novembre 2026 Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 3,00%, con godimento 28 agosto 2026 e scadenza 30 ottobre 2028, settima e ottava tranche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06288/sg"
+    },
+    {
+      "codice": "26A06289",
+      "titolo": "DECRETO 25 novembre 2026 Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 2,40%, indicizzati all'«Indice Eurostat» («BTP€i»), con godimento 15 maggio 2023 e scadenza 15 maggio 2039, quattordicesima e quindicesima tranche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06289/sg"
+    },
+    {
+      "codice": "26A06290",
+      "titolo": "DECRETO 25 novembre 2026 Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 1,10%, indicizzati all'«Indice Eurostat» («BTP€i»), con godimento 27 giugno 2025 e scadenza 15 agosto 2031, diciannovesima e ventesima tranche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06290/sg"
+    },
+    {
+      "codice": "26A06315",
+      "titolo": "DECRETO 26 novembre 2026 Emissione delle operazioni di sottoscrizione dei buoni ordinari del Tesoro a 182 giorni, prima e seconda tranche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06315/sg"
+    },
+    {
+      "codice": "26A06274",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 Autorizzazione all'«Istituto modenese di psicoterapia sistemica e relazionale - I.S.C.R.A.» a trasferire la sede periferica di Cesena, con contestuale aumento del numero massimo di allievi ammissibili da 18 a 20 unita' per ciascun anno di corso e da 72 a 80 unita' per l'intero corso.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06274/sg"
+    },
+    {
+      "codice": "26A06275",
+      "titolo": "DECRETO 19 novembre 2026 Autorizzazione alla «Scuola di specializzazione in psicoterapia relazionale metafora» a trasferire la sede principale di Bari, mantenendo il medesimo numero di allievi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06275/sg"
+    },
+    {
+      "codice": "26A06276",
+      "titolo": "DECRETO 19 novembre 2026 Autorizzazione all'«Istituto Miller - Scuola di psicologia e terapia cognitivo-comportamentale» a trasferire la sede principale di Genova, mantenendo il medesimo numero di allievi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06276/sg"
+    },
+    {
+      "codice": "26A06216",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «International Development Agency for Cooperatives, Companies, Communities - Societa' cooperativa in liquidazione», in Pesaro e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06216/sg"
+    },
+    {
+      "codice": "26A06217",
+      "titolo": "DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «Oasicolori - Societa' cooperativa in liquidazione», in Borgo Pace e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06217/sg"
+    },
+    {
+      "codice": "26A06277",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMMISSARIO STRAORDINARIO PER L'ATTUAZIONE DEGLI INTERVENTI PUBBLICI NELL'AREA DEI CAMPI FLEGREI - ORDINANZA 16 novembre 2026 Interventi urgenti di riqualificazione sismica degli edifici scolastici del Comune di Bacoli ricompresi nel secondo programma ex articolo 9-ter, comma 2, lettera a), numero 1, del decreto-legge 11 giugno 2024, n. 76. (Ordinanza n. 31/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06277/sg"
+    },
+    {
+      "codice": "26A06249",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di trastuzumab, «Herwenda». (Determina n. 1651/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06249/sg"
+    },
+    {
+      "codice": "26A06250",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di ustekinumab, «Otulfi». (Determina n. 1652/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06250/sg"
+    },
+    {
+      "codice": "26A06251",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di formoterolo fumarato diidrato/glicopirronio/budesonide, «Riltrava Aerosphere». (Determina n. 1653/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06251/sg"
+    },
+    {
+      "codice": "26A06252",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di upadacitinib, «Rinvoq». (Determina n. 1654/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06252/sg"
+    },
+    {
+      "codice": "26A06255",
+      "titolo": "COMITATO INTERMINISTERIALE PER LA PROGRAMMAZIONE ECONOMICA E LO SVILUPPO SOSTENIBILE - DELIBERA 4 agosto 2026 Regione Marche - Accordo per la coesione. Modifica degli allegati alla delibera 23 aprile 2024, n. 24, come modificata dalla delibera 23 luglio 2025, n. 35, riferiti agli interventi finanziati a valere su risorse del Fondo di rotazione di cui alla legge n. 183 del 1987. (Delibera n. 30/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06255/sg"
+    },
+    {
+      "codice": "26A06256",
+      "titolo": "DELIBERA 4 agosto 2026 FSC 2014-2020. Assegnazione di risorse per la realizzazione di interventi di valorizzazione e di riqualificazione dell'area dell'ex base militare dell'Organizzazione del Trattato del Nord Atlantico (NATO) situata nel Comune di Affi, in provincia di Verona (articolo 28, comma 4, lettera b-ter), del decreto-legge 19 febbraio 2026, n. 19, convertito, con modificazioni, dalla legge 20 aprile 2026, n. 50). (Delibera n. 37/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06256/sg"
+    },
+    {
+      "codice": "26A06351",
+      "titolo": "TESTI COORDINATI E AGGIORNATI TESTO COORDINATO DEL - DECRETO-LEGGE 8 ottobre 2026, n. 177 Testo del decreto-legge 8 ottobre 2026 n. 177 (in Gazzetta Ufficiale - Serie generale - n. 234 dell'8 ottobre 2026), coordinato con la legge di conversione 30 novembre 2026, n. 221 (in questa stessa Gazzetta Ufficiale alla pagina 1), recante: «Disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche.».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06351/sg",
+      "tipo": "DECRETO-LEGGE"
+    },
+    {
+      "codice": "26A06218",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Mirtazapina EG Stada»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06218/sg"
+    },
+    {
+      "codice": "26A06219",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Amlodipina Teva»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06219/sg"
+    },
+    {
+      "codice": "26A06220",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Vastat»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06220/sg"
+    },
+    {
+      "codice": "26A06221",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Acetilcisteina Doc Generici».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06221/sg"
+    },
+    {
+      "codice": "26A06222",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'importazione parallela di taluni medicinali per uso umano",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06222/sg"
+    },
+    {
+      "codice": "26A06223",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Theditrax»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06223/sg"
+    },
+    {
+      "codice": "26A06253",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di nilotinib, «Nilotinib Aurobindo».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06253/sg"
+    },
+    {
+      "codice": "26A06254",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di duloxetina, «Duloxetina EG Stada».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06254/sg"
+    },
+    {
+      "codice": "26A06373",
+      "titolo": "CORTE SUPREMA DI CASSAZIONE - COMUNICATO Annuncio di una proposta di legge di iniziativa popolare",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06373/sg"
+    },
+    {
+      "codice": "26A06374",
+      "titolo": "COMUNICATO Annuncio di una proposta di legge di iniziativa popolare",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06374/sg"
+    },
+    {
+      "codice": "26A06375",
+      "titolo": "COMUNICATO Annuncio di una proposta di legge di iniziativa popolare",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06375/sg"
+    }
+  ]
 }

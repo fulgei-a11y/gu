@@ -1,23 +1,7 @@
 {
-  "generato": "2026-12-01T19:09:31Z",
+  "generato": "2026-12-01T20:03:47Z",
   "oggi": "2026-12-01",
   "decreti_legge": [
-    {
-      "numero": 177,
-      "anno": 2026,
-      "data_dl": "2026-10-08",
-      "riferimento": "Decreto-legge 8 ottobre 2026, n. 177",
-      "titolo": "Disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche.",
-      "pubblicazione": "2026-10-08",
-      "numero_gu": "234",
-      "vigore": "2026-10-09",
-      "scadenza": "2026-12-07",
-      "categoria": "Energia e Ambiente",
-      "scheda": 0,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/08/26G00199/sg",
-      "stato": "in_conversione",
-      "giorni_mancanti": 6
-    },
     {
       "numero": 185,
       "anno": 2026,
@@ -129,6 +113,28 @@
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
       "stato": "in_conversione",
       "giorni_mancanti": 59
+    },
+    {
+      "numero": 177,
+      "anno": 2026,
+      "data_dl": "2026-10-08",
+      "riferimento": "Decreto-legge 8 ottobre 2026, n. 177",
+      "titolo": "Disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche.",
+      "pubblicazione": "2026-10-08",
+      "numero_gu": "234",
+      "vigore": "2026-10-09",
+      "scadenza": "2026-12-07",
+      "categoria": "Energia e Ambiente",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/08/26G00199/sg",
+      "stato": "convertito",
+      "conversione": {
+        "legge": "LEGGE 30 novembre 2026, n. 221",
+        "data_gu": "2026-12-01",
+        "numero_gu": "280",
+        "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg"
+      },
+      "giorni_mancanti": 6
     },
     {
       "numero": 170,
@@ -516,6 +522,15 @@
       "edizione": "2026-11-27",
       "scheda": 1,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg"
+    },
+    {
+      "data": "2026-12-02",
+      "riferimento": "LEGGE 30 novembre 2026, n. 221",
+      "titolo": "Rafforzamento istruttorie ambientali, gestione problemi climatici, economia circolare e bonifiche",
+      "categoria": "Energia e Ambiente",
+      "edizione": "2026-12-01",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg"
     },
     {
       "data": "2026-12-02",
