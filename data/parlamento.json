@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-02T11:01:17Z",
+ "aggiornato": "2026-12-02T14:56:57Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-02T14:56:57Z",
+   "nuovi": 10
+  },
   {
    "quando": "2026-12-02T11:01:17Z",
    "nuovi": 1
@@ -117,10 +121,6 @@
   {
    "quando": "2026-11-28T11:01:57Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-11-28T01:49:36Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-02T11:01:17Z"
+   "ultimaLettura": "2026-12-02T14:56:57Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 893,
-   "ultimaLettura": "2026-12-02T11:01:17Z"
+   "trovati": 895,
+   "ultimaLettura": "2026-12-02T14:56:57Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-02T11:01:17Z"
+   "ultimaLettura": "2026-12-02T14:56:57Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-02T11:01:17Z"
+   "ultimaLettura": "2026-12-02T14:56:57Z"
   },
   {
    "id": "comm8",
@@ -162,18 +162,190 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1650,
-   "ultimaLettura": "2026-12-02T11:01:17Z"
+   "ultimaLettura": "2026-12-02T14:56:57Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
-   "trovati": 1719,
-   "ultimaLettura": "2026-12-02T11:01:17Z"
+   "trovati": 1724,
+   "ultimaLettura": "2026-12-02T14:56:57Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-5700949ec32514",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Confimi Industria",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali, nell’ambito dell’esame dello schema di decreto legislativo recante modifiche alla legge quadro per l’artigianato 8 agosto 1985, n. 443 (Atto n. 469), di rappresentanti di Alleanza delle cooperative italiane, Associazione FaròArte, Confederazione nazionale dell’artigianato e della piccola e media impresa (CNA), Confartigianato imprese e Casartigiani, Confimi industria, INDICAM per la tutela della propeità intellettuale, Confederazione italiana piccola e media industria privata (CONFAPI), Confindustria",
+   "seduta": "Seduta del 02/12/2026",
+   "data": "2026-12-02",
+   "ora": "15:02",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.108349.02-12-2026-15-02-44.667.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 469",
+   "visto": "2026-12-02T14:56:57Z"
+  },
+  {
+   "id": "c-e148054cf51385",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3159 - Contributo scritto Autorità Garante per l'infanzia e l'adolescenza",
+   "tipo": "Contributo scritto",
+   "contesto": "A.C. 3159 - \"Conversione in legge del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile\" (3159)",
+   "seduta": "",
+   "data": "2026-12-02",
+   "ora": "12:40",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Progettodilegge/leg19.com02.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.103736.02-12-2026-12-40-16.133.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3159",
+   "visto": "2026-12-02T14:56:57Z"
+  },
+  {
+   "id": "c-d0019321bd9f95",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3159 - Contributo Garlatti",
+   "tipo": "Contributo scritto",
+   "contesto": "A.C. 3159 - \"Conversione in legge del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile\" (3159)",
+   "seduta": "",
+   "data": "2026-12-02",
+   "ora": "12:36",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Progettodilegge/leg19.com02.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.103736.02-12-2026-12-36-07.037.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3159",
+   "visto": "2026-12-02T14:56:57Z"
+  },
+  {
+   "id": "c-246354eac62c01",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "FaròArte-Memoria",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali, nell’ambito dell’esame dello schema di decreto legislativo recante modifiche alla legge quadro per l’artigianato 8 agosto 1985, n. 443 (Atto n. 469), di rappresentanti di Alleanza delle cooperative italiane, Associazione FaròArte, Confederazione nazionale dell’artigianato e della piccola e media impresa (CNA), Confartigianato imprese e Casartigiani, Confimi industria, INDICAM per la tutela della propeità intellettuale, Confederazione italiana piccola e media industria privata (CONFAPI), Confindustria",
+   "seduta": "Seduta del 02/12/2026",
+   "data": "2026-12-02",
+   "ora": "12:28",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.108349.02-12-2026-12-28-35.835.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 469",
+   "visto": "2026-12-02T14:56:57Z"
+  },
+  {
+   "id": "c-8c71d1effb837b",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "FaròArte-Scheda sintetica",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali, nell’ambito dell’esame dello schema di decreto legislativo recante modifiche alla legge quadro per l’artigianato 8 agosto 1985, n. 443 (Atto n. 469), di rappresentanti di Alleanza delle cooperative italiane, Associazione FaròArte, Confederazione nazionale dell’artigianato e della piccola e media impresa (CNA), Confartigianato imprese e Casartigiani, Confimi industria, INDICAM per la tutela della propeità intellettuale, Confederazione italiana piccola e media industria privata (CONFAPI), Confindustria",
+   "seduta": "Seduta del 02/12/2026",
+   "data": "2026-12-02",
+   "ora": "12:28",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.108349.02-12-2026-12-28-35.936.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 469",
+   "visto": "2026-12-02T14:56:57Z"
+  },
+  {
+   "id": "c-0658e774252315",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "FaròArte-Mission",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali, nell’ambito dell’esame dello schema di decreto legislativo recante modifiche alla legge quadro per l’artigianato 8 agosto 1985, n. 443 (Atto n. 469), di rappresentanti di Alleanza delle cooperative italiane, Associazione FaròArte, Confederazione nazionale dell’artigianato e della piccola e media impresa (CNA), Confartigianato imprese e Casartigiani, Confimi industria, INDICAM per la tutela della propeità intellettuale, Confederazione italiana piccola e media industria privata (CONFAPI), Confindustria",
+   "seduta": "Seduta del 02/12/2026",
+   "data": "2026-12-02",
+   "ora": "12:28",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.108349.02-12-2026-12-28-35.963.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 469",
+   "visto": "2026-12-02T14:56:57Z"
+  },
+  {
+   "id": "d-OCD18-23981",
+   "fonte": "dossier",
+   "organo": "Studi - Ambiente",
+   "materia": "Energia e Ambiente",
+   "titolo": "Disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-02",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23981/disposizioni-urgenti-garantire-continuita-interventi-e-attivita-amministrative-nel-settore-infrastrutture-e-trasporti-nonche.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-02T14:56:57Z"
+  },
+  {
+   "id": "d-OCD18-23991",
+   "fonte": "dossier",
+   "organo": "Rapporti con l'Unione europea",
+   "materia": "",
+   "titolo": "LXXVI Conferenza degli organi parlamentari specializzati negli affari dell'Unione dei Parlamenti dell'Unione europea (COSAC) - Dublino, 6-8 dicembre 2026",
+   "tipo": "",
+   "data": "2026-12-02",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23991/lxxvi-conferenza-degli-organi-parlamentari-specializzati-negli-affari-unione-parlamenti-unione-europea-cosac-dublino-6-8-dicembre-2026.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-02T14:56:57Z"
+  },
+  {
+   "id": "d-OCD18-23992",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Legge di bilancio 2027 - Emendamento del Governo 85.0100",
+   "tipo": "",
+   "data": "2026-12-02",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23992/legge-bilancio-2027-emendamento-del-governo-85-0100.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-02T14:56:57Z"
+  },
+  {
+   "id": "c-8f25a9002c5acf",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "CNA, Confartigianato e Casartigiani",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali, nell’ambito dell’esame dello schema di decreto legislativo recante modifiche alla legge quadro per l’artigianato 8 agosto 1985, n. 443 (Atto n. 469), di rappresentanti di Alleanza delle cooperative italiane, Associazione FaròArte, Confederazione nazionale dell’artigianato e della piccola e media impresa (CNA), Confartigianato imprese e Casartigiani, Confimi industria, INDICAM per la tutela della propeità intellettuale, Confederazione italiana piccola e media industria privata (CONFAPI), Confindustria",
+   "seduta": "Seduta del 02/12/2026",
+   "data": "2026-12-01",
+   "ora": "13:16",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.108349.01-12-2026-13-16-25.331.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 469",
+   "visto": "2026-12-02T14:56:57Z"
+  },
   {
    "id": "d-OCD18-23990",
    "fonte": "dossier",
