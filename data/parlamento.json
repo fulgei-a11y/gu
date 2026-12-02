@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-02T08:22:19Z",
+ "aggiornato": "2026-12-02T11:01:17Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-02T11:01:17Z",
+   "nuovi": 1
+  },
   {
    "quando": "2026-12-02T08:22:19Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-11-28T01:49:36Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-11-28T01:12:27Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-02T08:22:19Z"
+   "ultimaLettura": "2026-12-02T11:01:17Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 894,
-   "ultimaLettura": "2026-12-02T08:22:19Z"
+   "trovati": 893,
+   "ultimaLettura": "2026-12-02T11:01:17Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-02T08:22:19Z"
+   "ultimaLettura": "2026-12-02T11:01:17Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-02T08:22:19Z"
+   "ultimaLettura": "2026-12-02T11:01:17Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1650,
-   "ultimaLettura": "2026-12-02T08:22:19Z"
+   "ultimaLettura": "2026-12-02T11:01:17Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,23 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1719,
-   "ultimaLettura": "2026-12-02T08:22:19Z"
+   "ultimaLettura": "2026-12-02T11:01:17Z"
   }
  ],
  "voci": [
+  {
+   "id": "d-OCD18-23990",
+   "fonte": "dossier",
+   "organo": "Rapporti con l'Unione europea",
+   "materia": "",
+   "titolo": "Riunione interparlamentare promossa dalla Commissione libertà civili, giustizia e affari interni (LIBE) del PE sulla situazione dello Stato di diritto nell’UE - Bruxelles, 3 dicembre 2026",
+   "tipo": "",
+   "data": "2026-12-01",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23990/riunione-interparlamentare-promossa-dalla-commissione-liberta-civili-giustizia-e-affari-interni-libe-del-pe-sulla-situazione-dello.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-02T11:01:17Z"
+  },
   {
    "id": "d-OCD18-23970",
    "fonte": "dossier",
