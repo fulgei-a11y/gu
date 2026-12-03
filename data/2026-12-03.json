@@ -1,14 +1,284 @@
 {
   "date": "2026-12-03",
   "giorno": "giovedì",
-  "updatedAt": "2026-12-03T13:00:45Z",
+  "updatedAt": "2026-12-03T18:01:19Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "nessuna_legge_interesse",
   "numero_gu": "282",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-03&numeroGazzetta=282",
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/03/282/sg/pdf",
+  "sintesi": "L'edizione della Gazzetta Ufficiale n. 282 del 3 dicembre 2026 presenta prevalentemente decreti ministeriali, regolamenti e provvedimenti amministrativi in materia economica, finanziaria, di vigilanza e di organizzazione, senza la presenza di leggi o decreti legislativi di rilievo per le categorie monitorate.",
+  "modello": "gemini-2.5-flash",
   "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "scartate": [
+    {
+      "codice_atto": "26G00238",
+      "materia": "Pubblica Amministrazione",
+      "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 14 ottobre 2026, n. 223 - Regolamento concernente modifiche al decreto del Presidente del Consiglio dei ministri 15 settembre 2017, n. 169, recante la disciplina sull'analisi d'impatto della regolamentazione...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26G00238/sg"
+    },
+    {
+      "codice_atto": "26G00234",
+      "materia": "Lavoro e Sicurezza",
+      "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - DECRETO 21 ottobre 2026, n. 224 - Regolamento recante aggiornamento dei requisiti minimi di sicurezza delle macchine agricole...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26G00234/sg"
+    },
+    {
+      "codice_atto": "26A06292",
+      "materia": "Agricoltura",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 17 novembre 2026 - Disposizioni generali in materia di costituzione e riconoscimento dei consorzi di tutela...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06292/sg"
+    },
+    {
+      "codice_atto": "26A06295",
+      "materia": "Università",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 - Autorizzazione alla «Scuola di specializzazione in psicoterapia...»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06295/sg"
+    },
+    {
+      "codice_atto": "26A06296",
+      "materia": "Università",
+      "titolo": "DECRETO 19 novembre 2026 - Autorizzazione alla «Scuola di specializzazione in psicoterapia...» sede di Cascina",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06296/sg"
+    },
+    {
+      "codice_atto": "26A06297",
+      "materia": "Università",
+      "titolo": "DECRETO 19 novembre 2026 - Autorizzazione all'«Istituto IRIS...» a spostare la sede principale di Milano",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06297/sg"
+    },
+    {
+      "codice_atto": "26A06237",
+      "materia": "Economico",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026 - Liquidazione coatta amministrativa della «L'Unitaria societa' cooperativa in liquidazione»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06237/sg"
+    },
+    {
+      "codice_atto": "26A06238",
+      "materia": "Economico",
+      "titolo": "DECRETO 17 novembre 2026 - Liquidazione coatta amministrativa della «Thermo Idromax societa' cooperativa»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06238/sg"
+    },
+    {
+      "codice_atto": "26A06293",
+      "materia": "Economico",
+      "titolo": "DECRETO 24 novembre 2026 - Liquidazione coatta amministrativa della «Coislha societa' cooperativa sociale in liquidazione»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06293/sg"
+    },
+    {
+      "codice_atto": "26A06261",
+      "materia": "Sanità",
+      "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026 - Classificazione del medicinale «Riociguat Accord»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06261/sg"
+    },
+    {
+      "codice_atto": "26A06262",
+      "materia": "Sanità",
+      "titolo": "DETERMINA 20 novembre 2026 - Classificazione del medicinale «Ruxolitinib Viatris»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06262/sg"
+    },
+    {
+      "codice_atto": "26A06263",
+      "materia": "Sanità",
+      "titolo": "DETERMINA 20 novembre 2026 - Classificazione del medicinale «Tafamidis Accord»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06263/sg"
+    },
+    {
+      "codice_atto": "26A06264",
+      "materia": "Sanità",
+      "titolo": "DETERMINA 20 novembre 2026 - Classificazione del medicinale «Evlarco»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06264/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06307",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 24 novembre 2026",
+      "sintesi": "Fissazione dei contributi dovuti all'ARAN per l'anno 2027 da parte delle regioni a statuto ordinario.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06307/sg"
+    },
+    {
+      "codice_atto": "26A06330",
+      "categoria": "Economico",
+      "titolo": "DECRETO 27 novembre 2026",
+      "sintesi": "Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 4,00%, scadenza 1° ottobre 2036, settima e ottava tranche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06330/sg"
+    },
+    {
+      "codice_atto": "26A06331",
+      "categoria": "Economico",
+      "titolo": "DECRETO 27 novembre 2026",
+      "sintesi": "Riapertura delle operazioni di sottoscrizione dei CCTeu indicizzati all'Euribor a 6 mesi, scadenza 15 aprile 2035.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06331/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00238",
+      "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 14 ottobre 2026, n. 223 Regolamento concernente modifiche al decreto del Presidente del Consiglio dei ministri 15 settembre 2017, n. 169, recante la disciplina sull'analisi d'impatto della regolamentazione, la verifica dell'impatto della regolamentazione e la consultazione.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26G00238/sg"
+    },
+    {
+      "codice": "26G00234",
+      "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - DECRETO 21 ottobre 2026, n. 224 Regolamento recante aggiornamento dei requisiti minimi di sicurezza delle macchine agricole desilatrici, miscelatrici e/o trinciatrici e distributrici di insilati.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26G00234/sg"
+    },
+    {
+      "codice": "26A06307",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 24 novembre 2026 Regioni a statuto ordinario - Contributi dovuti all'ARAN per l'anno 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06307/sg"
+    },
+    {
+      "codice": "26A06330",
+      "titolo": "DECRETO 27 novembre 2026 Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 4,00%, con godimento 1° settembre 2026 e scadenza 1° ottobre 2036, settima e ottava tranche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06330/sg"
+    },
+    {
+      "codice": "26A06331",
+      "titolo": "DECRETO 27 novembre 2026 Riapertura delle operazioni di sottoscrizione dei certificati di credito del Tesoro indicizzati al tasso Euribor a sei mesi («CCTeu»), con godimento 15 ottobre 2025 e scadenza 15 aprile 2035, tredicesima e quattordicesima tranche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06331/sg"
+    },
+    {
+      "codice": "26A06353",
+      "titolo": "DECRETO 27 novembre 2026 Emissione e corso legale della moneta d'argento rodiata da 3 euro celebrativa della vittoria del campionato mondiale di Formula 1 2026 da parte di un pilota italiano, intitolata: «73 anni dopo. La leggenda continua», in versione fior di conio con elementi colorati, millesimo 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06353/sg"
+    },
+    {
+      "codice": "26A06292",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 17 novembre 2026 Disposizioni generali in materia di costituzione e riconoscimento dei consorzi di tutela per le denominazioni di origine protette e le indicazioni geografiche protette dei prodotti vitivinicoli ai sensi del regolamento (UE) 2024/1143.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06292/sg"
+    },
+    {
+      "codice": "26A06295",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 Autorizzazione alla «Scuola di specializzazione in psicoterapia a indirizzo analitico transazionale \"Performat\"», per la sede periferica di Catania, ad aumentare il numero degli allievi per ciascun anno di corso da 15 a 20 unita' e, per l'intero corso, da 60 a 80 unita'.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06295/sg"
+    },
+    {
+      "codice": "26A06296",
+      "titolo": "DECRETO 19 novembre 2026 Autorizzazione alla «Scuola di specializzazione in psicoterapia a indirizzo analitico transazionale \"Performat\"», per la sede principale di Cascina, ad aumentare il numero degli allievi per ciascun anno di corso da 15 a 20 unita' e, per l'intero corso, da 60 a 80 unita'.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06296/sg"
+    },
+    {
+      "codice": "26A06297",
+      "titolo": "DECRETO 19 novembre 2026 Autorizzazione all'«Istituto IRIS - Insegnamento e Ricerca Individuo e Sistemi» a spostare la sede principale di Milano, mantenendo il medesimo numero di allievi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06297/sg"
+    },
+    {
+      "codice": "26A06237",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «L'Unitaria societa' cooperativa in liquidazione», in Roma e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06237/sg"
+    },
+    {
+      "codice": "26A06238",
+      "titolo": "DECRETO 17 novembre 2026 Liquidazione coatta amministrativa della «Thermo Idromax societa' cooperativa», in Bosa e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06238/sg"
+    },
+    {
+      "codice": "26A06293",
+      "titolo": "DECRETO 24 novembre 2026 Liquidazione coatta amministrativa della «Coislha societa' cooperativa sociale in liquidazione», in Padova e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06293/sg"
+    },
+    {
+      "codice": "26A06261",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di riociguat, «Riociguat Accord». (Determina n. 1659/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06261/sg"
+    },
+    {
+      "codice": "26A06262",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di ruxolitinib, «Ruxolitinib Viatris». (Determina n. 1660/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06262/sg"
+    },
+    {
+      "codice": "26A06263",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di tafamidis, «Tafamidis Accord». (Determina n. 1661/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06263/sg"
+    },
+    {
+      "codice": "26A06264",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di obicetrapib/ezetimibe, «Evlarco». (Determina n. 1662/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06264/sg"
+    },
+    {
+      "codice": "26A06298",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Efferalgan».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06298/sg"
+    },
+    {
+      "codice": "26A06299",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Buscopan».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06299/sg"
+    },
+    {
+      "codice": "26A06300",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Travatan».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06300/sg"
+    },
+    {
+      "codice": "26A06301",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Akynzeo».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06301/sg"
+    },
+    {
+      "codice": "26A06302",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Tamiflu».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06302/sg"
+    },
+    {
+      "codice": "26A06303",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Sirdalud».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06303/sg"
+    },
+    {
+      "codice": "26A06304",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Norvasc».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06304/sg"
+    },
+    {
+      "codice": "26A06305",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Bisolvon»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06305/sg"
+    },
+    {
+      "codice": "26A06306",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Fexallegra»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06306/sg"
+    },
+    {
+      "codice": "26A06239",
+      "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI ALESSANDRIA-ASTI - COMUNICATO Provvedimento concernente i marchi di identificazione dei metalli preziosi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06239/sg"
+    },
+    {
+      "codice": "26A06240",
+      "titolo": "COMUNICATO Provvedimento concernente i marchi di identificazione dei metalli preziosi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06240/sg"
+    },
+    {
+      "codice": "26A06241",
+      "titolo": "COMUNICATO Provvedimento concernente i marchi di identificazione dei metalli preziosi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06241/sg"
+    },
+    {
+      "codice": "26A06308",
+      "titolo": "MINISTERO DELLA SALUTE - COMUNICATO Validazione del manuale di corretta prassi igienica per la distribuzione di acqua potabile affinata, refrigerata e/o gasata, da casa o chiosco dell'acqua aperta al pubblico.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06308/sg"
+    },
+    {
+      "codice": "26A06294",
+      "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - COMUNICATO Integrazioni al decreto 9 ottobre 2020, recante: «Approvazione dell'accordo per la delega dei compiti di certificazione statutaria al American Bureau of Shipping per le navi registrate in Italia, come previsto dal regolamento (UE) n. 1257/2013 del Parlamento europeo e del Consiglio del 29 novembre 2013, relativo al riciclaggio delle navi e che modifica il regolamento (CE) n. 1013/2006 e la direttiva 2009/16/CE».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06294/sg"
+    },
+    {
+      "codice": "26A06310",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMUNICATO Nomina del Commissario dello Stato per la Regione Siciliana",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06310/sg"
+    },
+    {
+      "codice": "26A06309",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - DIPARTIMENTO PER GLI AFFARI REGIONALI E LE AUTONOMIE - COMUNICATO Pubblicazione del decreto 6 ottobre 2026, relativo alla definizione e la ripartizione delle risorse del Fondo per lo sviluppo delle montagne italiane per gli interventi di competenza delle regioni e degli enti locali, annualita' 2025-2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06309/sg"
+    }
+  ]
 }
