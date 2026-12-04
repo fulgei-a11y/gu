@@ -1,14 +1,249 @@
 {
   "date": "2026-12-04",
   "giorno": "venerdì",
-  "updatedAt": "2026-12-04T18:01:13Z",
+  "updatedAt": "2026-12-04T19:01:14Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "nessuna_legge_interesse",
   "numero_gu": "283",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-04&numeroGazzetta=283",
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/04/283/sg/pdf",
+  "sintesi": "L'edizione della Gazzetta Ufficiale del 4 dicembre 2026 comprende decreti in materia economica e finanziaria, tra cui emissioni di titoli di Stato e disposizioni sulle convenzioni Consip, oltre a provvedimenti sulla geografia giudiziaria e vari decreti ministeriali e di autorità indipendenti.",
+  "modello": "gemini-2.5-flash",
   "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "scartate": [
+    {
+      "codice_atto": "26A06320",
+      "materia": "Energia e Ambiente",
+      "titolo": "DECRETO 23 novembre 2026 - Approvazione e aggiornamento dell'Elenco degli alberi monumentali d'Italia.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06320/sg"
+    },
+    {
+      "codice_atto": "26A06311",
+      "materia": "Economico",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 - Autorizzazione dell'Istituto «IRPA - Istituto di ricerca di psicoanalisi applicata» allo spostamento della sede periferica di Ancona a Roma...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06311/sg"
+    },
+    {
+      "codice_atto": "26A06312",
+      "materia": "Economico",
+      "titolo": "DECRETO 19 novembre 2026 - Autorizzazione della «Scuola di specializzazione in psicoterapia ad indirizzo analitico transazionale ad orientamento psicodinamico» ad aumentare...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06312/sg"
+    },
+    {
+      "codice_atto": "26A06313",
+      "materia": "Economico",
+      "titolo": "DECRETO 19 novembre 2026 - Abilitazione della «IGB Scuola di psicoterapia cognitiva» ad istituire e ad attivare, nella sede periferica di Padova, un corso di specializzazione in psicoterapia...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06313/sg"
+    },
+    {
+      "codice_atto": "26A06316",
+      "materia": "Giustizia",
+      "titolo": "MINISTERO DELLA GIUSTIZIA - DECRETO 20 ottobre 2026 - Esclusione dell'Ufficio del giudice di pace di Centuripe (circondario di Enna) dall'elenco delle sedi mantenute...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06316/sg"
+    },
+    {
+      "codice_atto": "26A06334",
+      "materia": "Economico",
+      "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 10 settembre 2026 - Modifica dei termini stabiliti dai decreti 18 novembre 2021, recanti misure per il rinnovo del parco veicolare delle imprese di autotrasporto di merci per conto di terzi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06334/sg"
+    },
+    {
+      "codice_atto": "26G00240",
+      "materia": "Economico",
+      "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 13 ottobre 2026, n. 225 - Recepimento dell'accordo sindacale relativo al triennio 2025-2027 per il personale delle Forze armate.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00240/sg"
+    },
+    {
+      "codice_atto": "26G00241",
+      "materia": "Economico",
+      "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 13 ottobre 2026, n. 226 - Recepimento degli accordi sindacali relativi al triennio 2025-2027 per il personale delle forze di polizia ad ordinamento civile e militare.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00241/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06317",
+      "categoria": "Economico",
+      "titolo": "DECRETO 6 ottobre 2026",
+      "sintesi": "Definizione delle caratteristiche essenziali delle prestazioni principali costituenti oggetto delle convenzioni stipulate da Consip S.p.a. ai sensi dell'articolo 26 della legge 23 dicembre 1999, n. 488.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06317/sg"
+    },
+    {
+      "codice_atto": "26A06332",
+      "categoria": "Economico",
+      "titolo": "DECRETO 27 novembre 2026",
+      "sintesi": "Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 3,95%, con godimento 1° ottobre 2026 e scadenza 1° febbraio 2032, quinta e sesta tranche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06332/sg"
+    },
+    {
+      "codice_atto": "26A06333",
+      "categoria": "Economico",
+      "titolo": "DECRETO 27 novembre 2026",
+      "sintesi": "Riapertura delle operazioni di sottoscrizione dei certificati di credito del Tesoro indicizzati al tasso Euribor a sei mesi («CCTeu»), con godimento 15 aprile 2025 e scadenza 15 aprile 2034.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06333/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26A06320",
+      "titolo": "DECRETO 23 novembre 2026 Approvazione e aggiornamento dell'Elenco degli alberi monumentali d'Italia.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06320/sg"
+    },
+    {
+      "codice": "26A06317",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 6 ottobre 2026 Definizione delle caratteristiche essenziali delle prestazioni principali costituenti oggetto delle convenzioni stipulate da Consip S.p.a. ai sensi dell'articolo 26 della legge 23 dicembre 1999, n. 488.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06317/sg"
+    },
+    {
+      "codice": "26A06318",
+      "titolo": "DECRETO 30 ottobre 2026 Cofinanziamento nazionale pubblico a carico del Fondo di rotazione di cui alla legge 16 aprile 1987, n. 183, del progetto European Union Crime Prevention Network (EUCPN) ed European Network on the Administrative Approach (ENAA) di cui al regolamento (UE) 2021/1149 del 7 luglio 2021, che istituisce il Fondo sicurezza interna (ISF) 2021-2027. (Decreto n. 18/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06318/sg"
+    },
+    {
+      "codice": "26A06332",
+      "titolo": "DECRETO 27 novembre 2026 Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 3,95%, con godimento 1° ottobre 2026 e scadenza 1° febbraio 2032, quinta e sesta tranche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06332/sg"
+    },
+    {
+      "codice": "26A06333",
+      "titolo": "DECRETO 27 novembre 2026 Riapertura delle operazioni di sottoscrizione dei certificati di credito del Tesoro indicizzati al tasso Euribor a sei mesi («CCTeu»), con godimento 15 aprile 2025 e scadenza 15 aprile 2034, tredicesima e quattordicesima tranche.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06333/sg"
+    },
+    {
+      "codice": "26A06311",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 Autorizzazione dell'Istituto «IRPA - Istituto di ricerca di psicoanalisi applicata» allo spostamento della sede periferica di Ancona a Roma, mantenendo il medesimo numero di allievi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06311/sg"
+    },
+    {
+      "codice": "26A06312",
+      "titolo": "DECRETO 19 novembre 2026 Autorizzazione della «Scuola di specializzazione in psicoterapia ad indirizzo analitico transazionale ad orientamento psicodinamico» ad aumentare, per la sede principale di Casapulla, il numero massimo di allievi per ciascun anno di corso da 12 a 13 unita' e, per l'intero corso, da 48 a 52 unita'.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06312/sg"
+    },
+    {
+      "codice": "26A06313",
+      "titolo": "DECRETO 19 novembre 2026 Abilitazione della «IGB Scuola di psicoterapia cognitiva» ad istituire e ad attivare, nella sede periferica di Padova, un corso di specializzazione in psicoterapia, per un numero massimo allievi ammissibili pari a 20 unita' e, per l'intero corso, a 80 unita'.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06313/sg"
+    },
+    {
+      "codice": "26A06316",
+      "titolo": "MINISTERO DELLA GIUSTIZIA - DECRETO 20 ottobre 2026 Esclusione dell'Ufficio del giudice di pace di Centuripe (circondario di Enna) dall'elenco delle sedi mantenute individuate dal decreto 10 novembre 2014 e successive variazioni.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06316/sg"
+    },
+    {
+      "codice": "26A06334",
+      "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 10 settembre 2026 Modifica dei termini stabiliti dai decreti 18 novembre 2021, recanti misure per il rinnovo del parco veicolare delle imprese di autotrasporto di merci per conto di terzi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06334/sg"
+    },
+    {
+      "codice": "26A06268",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di icotrokinra cloridrato, «Icotyde». (Determina n. 1663/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06268/sg"
+    },
+    {
+      "codice": "26A06269",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di lerodalcibep, «Lyrokaul». (Determina n. 1664/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06269/sg"
+    },
+    {
+      "codice": "26A06270",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di leriglitazone, «Nezglyal». (Determina n. 1665/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06270/sg"
+    },
+    {
+      "codice": "26A06271",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di ranibizumab, «Susvimo». (Determina n. 1666/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06271/sg"
+    },
+    {
+      "codice": "26A06434",
+      "titolo": "DETERMINA 3 dicembre 2026 Inserimento del medicinale Daraxonrasib (Rasonque) nell'elenco istituito, ai sensi della legge n. 648/1996, per il trattamento di pazienti adulti con adenocarcinoma pancreatico metastatico che hanno ricevuto almeno una precedente terapia sistemica. (Determina n. 1752/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06434/sg"
+    },
+    {
+      "codice": "26A06352",
+      "titolo": "GARANTE PER LA PROTEZIONE DEI DATI PERSONALI - DELIBERA 27 novembre 2026 Modifiche alla tabella n. 5 allegata al regolamento n. 2/2000, concernente il trattamento giuridico ed economico del personale del Garante per la protezione dei dati personali. (Provvedimento n. 867).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06352/sg"
+    },
+    {
+      "codice": "26A06229",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di triamcinolone acetonide, «Kenacort».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06229/sg"
+    },
+    {
+      "codice": "26A06321",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Dymista»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06321/sg"
+    },
+    {
+      "codice": "26A06322",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Briladona».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06322/sg"
+    },
+    {
+      "codice": "26A06323",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Benerva»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06323/sg"
+    },
+    {
+      "codice": "26A06324",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Stilnox»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06324/sg"
+    },
+    {
+      "codice": "26A06325",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Zeldox»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06325/sg"
+    },
+    {
+      "codice": "26A06326",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Trabectedina EG».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06326/sg"
+    },
+    {
+      "codice": "26A06327",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Aurantin»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06327/sg"
+    },
+    {
+      "codice": "26A06328",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Dapagliflozin Dr. Reddy's».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06328/sg"
+    },
+    {
+      "codice": "26A06424",
+      "titolo": "CORTE SUPREMA DI CASSAZIONE - COMUNICATO Annuncio di una proposta di legge di iniziativa popolare",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06424/sg"
+    },
+    {
+      "codice": "26A06319",
+      "titolo": "ENTE NAZIONALE PER L'AVIAZIONE CIVILE - COMUNICATO Determinazione delle tariffe per le prestazioni relative all'approvazione dei «Trasportatori approvati» e dei «Fornitori conosciuti di forniture per l'aeroporto».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06319/sg"
+    },
+    {
+      "codice": "26A06242",
+      "titolo": "MINISTERO DEGLI AFFARI ESTERI E DELLA COOPERAZIONE INTERNAZIONALE - COMUNICATO Rilascio di exequatur",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06242/sg"
+    },
+    {
+      "codice": "26A06336",
+      "titolo": "COMUNICATO Limitazione delle funzioni del titolare dell'Agenzia consolare onoraria in Cheshunt (Regno Unito).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06336/sg"
+    },
+    {
+      "codice": "26A06335",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO Verifica, per l'anno 2025, del rispetto della data di trasmissione dei dati di consuntivo o preconsuntivo relativi all'esercizio 2025 alla Banca dati delle amministrazioni pubbliche (BDAP) e irrogazione delle relative sanzioni.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06335/sg"
+    },
+    {
+      "codice": "26G00240",
+      "titolo": "SUPPLEMENTI ORDINARI - DECRETO DEL PRESIDENTE DELLA REPUBBLICA 13 ottobre 2026, n. 225 Recepimento dell'accordo sindacale relativo al triennio 2025-2027 per il personale delle Forze armate.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00240/sg"
+    },
+    {
+      "codice": "26G00241",
+      "titolo": "(Suppl. Ordinario n. 44) - DECRETO DEL PRESIDENTE DELLA REPUBBLICA 13 ottobre 2026, n. 226 Recepimento degli accordi sindacali relativi al triennio 2025-2027 per il personale delle forze di polizia ad ordinamento civile e militare.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00241/sg"
+    }
+  ]
 }
