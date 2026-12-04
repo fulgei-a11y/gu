@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-04T11:01:14Z",
+ "aggiornato": "2026-12-04T18:01:17Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-04T18:01:17Z",
+   "nuovi": 2
+  },
   {
    "quando": "2026-12-04T11:01:14Z",
    "nuovi": 2
@@ -117,10 +121,6 @@
   {
    "quando": "2026-11-29T23:45:38Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-11-29T20:01:10Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-04T11:01:14Z"
+   "ultimaLettura": "2026-12-04T18:01:17Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 895,
-   "ultimaLettura": "2026-12-04T11:01:14Z"
+   "ultimaLettura": "2026-12-04T18:01:17Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-04T11:01:14Z"
+   "ultimaLettura": "2026-12-04T18:01:17Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-04T11:01:14Z"
+   "ultimaLettura": "2026-12-04T18:01:17Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1651,
-   "ultimaLettura": "2026-12-04T11:01:14Z"
+   "ultimaLettura": "2026-12-04T18:01:17Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,36 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1725,
-   "ultimaLettura": "2026-12-04T11:01:14Z"
+   "ultimaLettura": "2026-12-04T18:01:17Z"
   }
  ],
  "voci": [
+  {
+   "id": "d-OCD18-24002",
+   "fonte": "dossier",
+   "organo": "Studi - Difesa",
+   "materia": "",
+   "titolo": "Disposizioni per il rafforzamento e l'adeguamento della capacità di difesa nazionale",
+   "tipo": "Elementi per l'esame in Assemblea",
+   "data": "2026-12-04",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24002/disposizioni-rafforzamento-e-l-adeguamento-della-capacita-difesa-nazionale.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-04T18:01:17Z"
+  },
+  {
+   "id": "d-OCD18-24005",
+   "fonte": "dossier",
+   "organo": "Osservatorio sulla finanza pubblica e le politiche di bilancio",
+   "materia": "Economico",
+   "titolo": "Indicatori di bilancio dei Paesi UE: previsioni e valutazioni della Commissione nel Pacchetto d'autunno",
+   "tipo": "",
+   "data": "2026-12-04",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24005/indicatori-bilancio-paesi-ue-previsioni-e-valutazioni-della-commissione-nel-pacchetto-d-autunno.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-04T18:01:17Z"
+  },
   {
    "id": "c-1a06b8eeb9fc11",
    "fonte": "commissione",
