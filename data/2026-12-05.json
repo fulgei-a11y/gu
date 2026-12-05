@@ -1,14 +1,106 @@
 {
   "date": "2026-12-05",
   "giorno": "sabato",
-  "updatedAt": "2026-12-05T02:18:22Z",
+  "updatedAt": "2026-12-05T11:01:12Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "nessuna_legge_interesse",
   "numero_gu": "284",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-05&numeroGazzetta=284",
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/05/284/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 284 del 5 dicembre 2026 contiene principalmente provvedimenti amministrativi, decreti ministeriali relativi a corsi di specializzazione, determinazioni dell'AIFA e un'ordinanza della Protezione Civile, senza leggi, decreti-legge o decreti legislativi nelle materie di interesse principale.",
+  "modello": "gemini-2.5-flash",
   "schede": [],
-  "scartate": [],
+  "scartate": [
+    {
+      "codice_atto": "26A06354",
+      "materia": "Economico",
+      "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 7 ottobre 2026 - Assegnazione al Ministero della difesa di una quota del Fondo per far fronte ad esigenze indifferibili (FEI), per il finanziamento del contributo pari a 2.730.000,00 di euro per l'anno 2026, relativo all'atto aggiuntivo al Protocollo d'intesa «Tour mondiale Amerigo Vespucci 2023-2025».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06354/sg"
+    },
+    {
+      "codice_atto": "26A06337",
+      "materia": "Altro",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 - Abilitazione della «S.A.P.P. - Scuola dell'accademia di psicoterapia psicoanalitica» ad istituire e ad attivare un corso di specializzazione in psicoterapia nella sede di Ancona.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06337/sg"
+    },
+    {
+      "codice_atto": "26A06338",
+      "materia": "Altro",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 - Abilitazione della «Scuola di terapia cognitiva e comportamentale» ad istituire e ad attivare un corso di specializzazione in psicoterapia nella sede di Roma.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06338/sg"
+    },
+    {
+      "codice_atto": "26A06339",
+      "materia": "Altro",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 - Abilitazione della «Scuola di terapia cognitiva e comportamentale» ad istituire e ad attivare un corso di specializzazione in psicoterapia nella sede di Padova.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06339/sg"
+    },
+    {
+      "codice_atto": "26A06355",
+      "materia": "Economico",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI DIPARTIMENTO DELLA PROTEZIONE CIVILE - ORDINANZA 23 novembre 2026, n. 1226 - Disposizioni operative per il riparto e la concessione di contributi a favore dei soggetti privati e dei titolari delle attivita' economiche e produttive in relazione agli eventi calamitosi verificatisi negli anni 2022 e 2023.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06355/sg"
+    },
+    {
+      "codice_atto": "26A06272",
+      "materia": "Altro",
+      "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026, n. 1667/2026 - Classificazione del medicinale per uso umano «Ubeslo».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06272/sg"
+    },
+    {
+      "codice_atto": "26A06273",
+      "materia": "Altro",
+      "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026, n. 1668/2026 - Classificazione del medicinale per uso umano «Zokovea».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06273/sg"
+    }
+  ],
   "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "atti": [
+    {
+      "codice": "26A06354",
+      "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 7 ottobre 2026 Assegnazione al Ministero della difesa di una quota del Fondo per far fronte ad esigenze indifferibili (FEI), per il finanziamento del contributo a carico della Presidenza del Consiglio dei ministri, pari a 2.730.000,00 di euro per l'anno 2026, relativo all'atto aggiuntivo al Protocollo d'intesa «Tour mondiale Amerigo Vespucci 2023-2025».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06354/sg"
+    },
+    {
+      "codice": "26A06337",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 Abilitazione della «S.A.P.P. - Scuola dell'accademia di psicoterapia psicoanalitica» ad istituire e ad attivare, nella sede periferica di Ancona, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06337/sg"
+    },
+    {
+      "codice": "26A06338",
+      "titolo": "DECRETO 19 novembre 2026 Abilitazione della «Scuola di terapia cognitiva e comportamentale» ad istituire e ad attivare, nella sede periferica di Roma, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06338/sg"
+    },
+    {
+      "codice": "26A06339",
+      "titolo": "DECRETO 19 novembre 2026 Abilitazione della «Scuola di terapia cognitiva e comportamentale» ad istituire e ad attivare, nella sede periferica di Padova, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06339/sg"
+    },
+    {
+      "codice": "26A06355",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI DIPARTIMENTO DELLA PROTEZIONE CIVILE - ORDINANZA 23 novembre 2026 Disposizioni operative per il riparto e la concessione di contributi a favore dei soggetti privati e dei titolari delle attivita' economiche e produttive ai sensi dell'articolo 8 del decreto-legge 11 giugno 2024, n. 76, convertito, con modificazioni, dalla legge 8 agosto 2024, n. 111, in relazione agli eventi calamitosi verificatisi negli anni 2022 e 2023. (Ordinanza n. 1226).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06355/sg"
+    },
+    {
+      "codice": "26A06272",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di obicetrapib, «Ubeslo». (Determina n. 1667/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06272/sg"
+    },
+    {
+      "codice": "26A06273",
+      "titolo": "DETERMINA 20 novembre 2026 Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di ensitrelvir, «Zokovea». (Determina n. 1668/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06273/sg"
+    },
+    {
+      "codice": "26A06340",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Lyrica»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06340/sg"
+    },
+    {
+      "codice": "26A06341",
+      "titolo": "COMUNICATO Decadenza, per mancato rinnovo, dell'autorizzazione all'importazione parallela del medicinale per uso umano «Fluimucil Mucolitico».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06341/sg"
+    }
+  ]
 }
