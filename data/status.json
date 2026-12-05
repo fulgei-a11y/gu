@@ -1,9 +1,11 @@
 {
-  "ultimoControllo": "2026-12-05T00:46:07Z",
-  "ultimoSuccesso": "2026-12-05T00:46:07Z",
+  "ultimoControllo": "2026-12-05T01:42:10Z",
+  "ultimoSuccesso": "2026-12-05T01:42:10Z",
   "ok": true,
   "problemi": [],
-  "avvisi": [],
+  "avvisi": [
+    "Parlamento – II Commissione Giustizia: nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)"
+  ],
   "ultimaEdizione": "2026-12-04",
   "elaborate": [
     {
@@ -12,5 +14,5 @@
       "schede": 0
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/47456222638"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/47462545110"
 }
