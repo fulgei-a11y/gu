@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-06T19:01:15Z",
+ "aggiornato": "2026-12-06T20:01:10Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-06T20:01:10Z",
+   "nuovi": 0
+  },
   {
    "quando": "2026-12-06T19:01:15Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-02T08:22:19Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-01T20:01:55Z",
-   "nuovi": 3
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-06T19:01:15Z"
+   "ultimaLettura": "2026-12-06T20:01:10Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 895,
-   "ultimaLettura": "2026-12-06T19:01:15Z"
+   "ultimaLettura": "2026-12-06T20:01:10Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-06T19:01:15Z"
+   "ultimaLettura": "2026-12-06T20:01:10Z"
   },
   {
    "id": "comm6",
@@ -154,22 +154,22 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-06T19:01:15Z"
+   "ultimaLettura": "2026-12-06T20:01:10Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
-   "ok": true,
-   "trovati": 1651,
+   "ok": false,
+   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
    "ultimaLettura": "2026-12-06T19:01:15Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "ok": true,
-   "trovati": 1725,
+   "ok": false,
+   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
    "ultimaLettura": "2026-12-06T19:01:15Z"
   }
  ],
@@ -10380,8 +10380,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Contributo scritto UIL scuola",
@@ -10421,8 +10420,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Conferenza unificata",
@@ -10602,8 +10600,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Contributo scritto FLEPAR",
@@ -10683,8 +10680,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Contributo scritto Rete professioni tecniche",
@@ -10704,8 +10700,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Autorità nazionale anticorruzione (ANAC)",
@@ -10725,8 +10720,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Proposte emendative UNCEM",
@@ -10746,8 +10740,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Memoria Confagricoltura",
@@ -10767,8 +10760,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Memoria Unitaria CNI, CNAPPC e CNGeGL",
@@ -10828,8 +10820,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Documento Conferenza delle regioni",
@@ -10849,8 +10840,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Memoria CGIL",
@@ -10870,8 +10860,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "UGL",
@@ -10891,8 +10880,7 @@
    "fonte": "commissione",
    "organo": "V Bilancio",
    "commissioni": [
-    "V",
-    "VIII"
+    "V"
    ],
    "materia": "Economico",
    "titolo": "Memoria Salutequità",
