@@ -1,11 +1,13 @@
 {
-  "ultimoControllo": "2026-12-07T01:11:34Z",
+  "ultimoControllo": "2026-12-07T01:56:21Z",
   "ultimoSuccesso": "2026-12-06T20:05:51Z",
   "ok": false,
   "problemi": [
     "Il passaggio «Novità dal Parlamento» è terminato con: errore."
   ],
-  "avvisi": [],
+  "avvisi": [
+    "Il feed RSS della Gazzetta non ha risposto: il numero dell'edizione è stato stimato."
+  ],
   "ultimaEdizione": "2026-12-05",
   "elaborate": [
     {
@@ -14,5 +16,5 @@
       "schede": 0
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/47726411900"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/47731122657"
 }
