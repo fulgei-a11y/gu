@@ -1,14 +1,272 @@
 {
   "date": "2026-12-07",
   "giorno": "lunedì",
-  "updatedAt": "2026-12-07T11:01:17Z",
+  "updatedAt": "2026-12-07T18:01:22Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "con_schede",
   "numero_gu": "285",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-07&numeroGazzetta=285",
-  "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/07/285/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 285 del 7 dicembre 2026 contiene il decreto legislativo di recepimento della direttiva UE sulle norme IVA per l'era digitale e la ripubblicazione del testo coordinato del decreto-legge su istruttorie ambientali ed economia circolare.",
+  "modello": "gemini-2.5-flash",
+  "schede": [
+    {
+      "codice_atto": "26G00245",
+      "titolo": "Attuazione della direttiva (UE) 2025/516 sulle norme IVA per l'era digitale",
+      "riferimento": "DECRETO LEGISLATIVO 18 novembre 2026, n. 227",
+      "categoria": "Economico",
+      "iter": "In vigore dal 22/12/2026",
+      "contesto": "Recepimento della direttiva (UE) 2025/516 che modifica la direttiva 2006/112/CE per quanto riguarda le norme IVA per l'era digitale.",
+      "misure": [
+        "Art. 1, comma 1, lett. a): Modifiche all'articolo 6 del d.lgs. n. 10 del 2026, introducendo disposizioni sulle vendite a distanza intraunionali di gas, energia elettrica, calore o freddo fino al 30 giugno 2028.",
+        "Art. 1, comma 1, lett. p): Abrogazione degli articoli 9 e 40 a decorrere dal 30 giugno 2029.",
+        "Art. 2: Obbligo per il Ministero dell'economia e delle finanze di trasmettere alla Commissione europea una relazione sul funzionamento della disposizione dell'articolo 7, comma 1, lettera a), entro il 31 gennaio 2027.",
+        "Art. 5: Le disposizioni si applicano alle operazioni effettuate a partire dal 1° gennaio 2027."
+      ],
+      "chi_interessato": "Soggetti passivi IVA, operatori commerciali intracomunitari, Ministero dell'economia e delle finanze, Agenzia delle entrate, Agenzia delle dogane e dei monopoli.",
+      "decorrenza": "22/12/2026 (applicativo dal 01/01/2027)",
+      "perche_conta": "Aggiorna la normativa nazionale sull'imposta sul valore aggiunto adeguandola alle nuove regole europee per l'era digitale, incidendo sui regimi speciali e sulle vendite a distanza.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26G00245/sg",
+      "vigore": "22/12/2026"
+    },
+    {
+      "codice_atto": "26A06397",
+      "titolo": "Ripubblicazione del testo coordinato del decreto-legge 8 ottobre 2026, n. 177 su istruttorie ambientali ed economia circolare",
+      "riferimento": "TESTO COORDINATO DEL DECRETO-LEGGE 8 ottobre 2026, n. 177",
+      "categoria": "Energia e Ambiente",
+      "iter": "Legge di conversione n. 221 del 30 novembre 2026",
+      "contesto": "Ripubblicazione del testo del decreto-legge 8 ottobre 2026, n. 177, coordinato con la legge di conversione 30 novembre 2026, n. 221, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche.",
+      "misure": [
+        "Art. 1, comma 1: Modifiche al d.lgs. n. 152 del 2006 (Codice dell'ambiente) in materia di verifiche di assoggettabilità a VIA e coperture dei costi delle tariffe.",
+        "Art. 1, comma 1-bis: Introduzione dei commi da 7-bis a 7-quater all'art. 66 del d.lgs. n. 152 del 2006 per lo svolgimento integrato della VAS per i piani di bacino distrettuali.",
+        "Art. 1, comma 2: Autorizzazione di spesa di 500.000 euro per l'anno 2027 per il rafforzamento delle attività istruttorie del Ministero dell'ambiente e della sicurezza energetica relative alle autorizzazioni integrate ambientali (AIA)."
+      ],
+      "chi_interessato": "Ministero dell'ambiente e della sicurezza energetica, imprese soggette a VIA/VAS e AIA, autorità competenti per la tutela ambientale.",
+      "decorrenza": "In vigore secondo i termini della legge di conversione",
+      "perche_conta": "Definisce il quadro normativo definitivo convertito in legge in materia di semplificazione e rafforzamento delle istruttorie ambientali e di gestione dei piani climatici.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06397/sg"
+    }
+  ],
+  "scartate": [
+    {
+      "codice_atto": "26A06376",
+      "materia": "Energia e Ambiente",
+      "titolo": "DECRETI PRESIDENZIALI - DELIBERA DEL CONSIGLIO DEI MINISTRI 13 ottobre 2026 - Inserimento degli interventi relativi alla chiusura e post gestione del sito di discarica «CO.BE.MA» in Canosa di Puglia, tra i compiti attribuiti al Commissario unico.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06376/sg"
+    },
+    {
+      "codice_atto": "26A06398",
+      "materia": "Pubblica Amministrazione",
+      "titolo": "DELIBERA DEL CONSIGLIO DEI MINISTRI 9 novembre 2026 - Conferimento al Comune di Monreale, del titolo di «Capitale italiana del libro», per l'anno 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06398/sg"
+    },
+    {
+      "codice_atto": "26A06418",
+      "materia": "Protezione Civile",
+      "titolo": "DELIBERA DEL CONSIGLIO DEI MINISTRI 25 novembre 2026 - Dichiarazione dello stato di emergenza in conseguenza degli eccezionali eventi meteorologici verificatisi nei giorni dal 20 al 28 agosto 2026 nel territorio delle Province di Brescia, Bergamo e Cremona.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06418/sg"
+    },
+    {
+      "codice_atto": "26A06377",
+      "materia": "Agricoltura",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 6 novembre 2026 - Riconoscimento dell'idoneita' al Centro di saggio «Biofarm S.r.l.», in Ercolano...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06377/sg"
+    },
+    {
+      "codice_atto": "26A06342",
+      "materia": "Università",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 - Abilitazione all'Istituto «Associazione compagnia del sapere» ad istituire un corso di specializzazione in psicoterapia.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06342/sg"
+    },
+    {
+      "codice_atto": "26A06343",
+      "materia": "Università",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 - Autorizzazione all'Istituto «APSI» a spostare la sede principale.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06343/sg"
+    },
+    {
+      "codice_atto": "26A06344",
+      "materia": "Università",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 - Abilitazione all'Istituto «Logosomatica» ad istituire un corso di specializzazione in psicoterapia.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06344/sg"
+    },
+    {
+      "codice_atto": "26A06417",
+      "materia": "Giustizia",
+      "titolo": "MINISTERO DELLA GIUSTIZIA - DECRETO 17 novembre 2026 - Soppressione della quinta serie speciale della Gazzetta Ufficiale della Repubblica italiana, relativa ai contratti pubblici.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06417/sg"
+    },
+    {
+      "codice_atto": "26A06345",
+      "materia": "Economico",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 20 novembre 2026 - Scioglimento della societa' cooperativa «La Flora soc. coop. a r.l.»...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06345/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06385",
+      "categoria": "Energia e Ambiente",
+      "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 26 novembre 2026",
+      "sintesi": "Approvazione delle modifiche alla disciplina del mercato elettrico funzionali all'avvio del nuovo mercato per la negoziazione a lungo termine di energia elettrica da fonti rinnovabili (MPPA).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06385/sg"
+    },
+    {
+      "codice_atto": "26A06346",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELL'INTERNO - COMUNICATO",
+      "sintesi": "Approvazione delle modalita' di istanza per l'assegnazione del contributo agli enti locali per la spesa di progettazione e messa in sicurezza nel limite di 100 milioni per il 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06346/sg"
+    },
+    {
+      "codice_atto": "26A06387",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+      "sintesi": "Sospensione dei termini di presentazione delle domande di agevolazione per gli accordi per l'innovazione nella filiera automotive nei territori non ricadenti nel Mezzogiorno.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06387/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00245",
+      "titolo": "DECRETO LEGISLATIVO 18 novembre 2026, n. 227 Attuazione dell'articolo 2 della direttiva (UE) 2025/516 del Consiglio, dell'11 marzo 2025, che modifica la direttiva 2006/112/CE per quanto riguarda le norme IVA per l'era digitale.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26G00245/sg",
+      "tipo": "DECRETO LEGISLATIVO",
+      "vigore": "22/12/2026"
+    },
+    {
+      "codice": "26A06376",
+      "titolo": "DECRETI PRESIDENZIALI - DELIBERA DEL CONSIGLIO DEI MINISTRI 13 ottobre 2026 Inserimento degli interventi relativi alla chiusura e post gestione del sito di discarica «CO.BE.MA» in Canosa di Puglia, tra i compiti attribuiti al Commissario unico.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06376/sg"
+    },
+    {
+      "codice": "26A06398",
+      "titolo": "DELIBERA DEL CONSIGLIO DEI MINISTRI 9 novembre 2026 Conferimento al Comune di Monreale, del titolo di «Capitale italiana del libro», per l'anno 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06398/sg"
+    },
+    {
+      "codice": "26A06418",
+      "titolo": "DELIBERA DEL CONSIGLIO DEI MINISTRI 25 novembre 2026 Dichiarazione dello stato di emergenza in conseguenza degli eccezionali eventi meteorologici verificatisi nei giorni dal 20 al 28 agosto 2026 nel territorio delle Province di Brescia, Bergamo e Cremona.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06418/sg"
+    },
+    {
+      "codice": "26A06377",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 6 novembre 2026 Riconoscimento dell'idoneita' al Centro di saggio «Biofarm S.r.l.», in Ercolano ad effettuare prove ufficiali di campo, finalizzate alla produzione di dati di efficacia e alla determinazione dell'entita' dei residui di prodotti fitosanitari.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06377/sg"
+    },
+    {
+      "codice": "26A06342",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 Abilitazione all'Istituto «Associazione compagnia del sapere» ad istituire e ad attivare, nella sede principale di Aprilia, un corso di specializzazione in psicoterapia, con un numero massimo di allievi da ammettere a ciascun anno di corso pari a 15 unita' e, per l'intero corso, a 60 unita'.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06342/sg"
+    },
+    {
+      "codice": "26A06343",
+      "titolo": "DECRETO 19 novembre 2026 Autorizzazione all'Istituto «APSI - Accademia di psicoterapia sistemica integrata» a spostare la sede principale di Oppeano, con contestuale aumento del numero massimo annuale di allievi ammissibili da 12 a 20 e, per l'intero corso, da 48 a 80 unita'.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06343/sg"
+    },
+    {
+      "codice": "26A06344",
+      "titolo": "DECRETO 19 novembre 2026 Abilitazione all'Istituto «Logosomatica» ad istituire e ad attivare, nella sede principale di Fano, un corso di specializzazione in psicoterapia, con un numero massimo di allievi da ammettere a ciascun anno di corso pari a 20 unita' e, per l'intero corso, a 80 unita'.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06344/sg"
+    },
+    {
+      "codice": "26A06417",
+      "titolo": "MINISTERO DELLA GIUSTIZIA - DECRETO 17 novembre 2026 Soppressione della quinta serie speciale della Gazzetta Ufficiale della Repubblica italiana, relativa ai contratti pubblici.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06417/sg"
+    },
+    {
+      "codice": "26A06345",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 20 novembre 2026 Scioglimento della societa' cooperativa «La Flora soc. coop. a r.l.», in Canosa di Puglia e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06345/sg"
+    },
+    {
+      "codice": "26A06397",
+      "titolo": "TESTI COORDINATI E AGGIORNATI TESTO COORDINATO DEL - DECRETO-LEGGE 8 ottobre 2026, n. 177 Ripubblicazione del testo del decreto-legge 8 ottobre 2026 n. 177, coordinato con la legge di conversione 30 novembre 2026, n. 221, recante: «Disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche.», corredato delle relative note. (Testo coordinato pubblicato nella Gazzetta Ufficiale - Serie generale - n. 280 del 1º dicembre 2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06397/sg",
+      "tipo": "DECRETO-LEGGE"
+    },
+    {
+      "codice": "26A06348",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di liotironina sodica, «Liotir».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06348/sg"
+    },
+    {
+      "codice": "26A06349",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di carbamazepina, «Tegretol».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06349/sg"
+    },
+    {
+      "codice": "26A06350",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di fluconazolo, «Fluconazolo Noridem».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06350/sg"
+    },
+    {
+      "codice": "26A06378",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di esomeprazolo, «Esomeprazolo Aurobindo Pharma Italia».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06378/sg"
+    },
+    {
+      "codice": "26A06379",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di metilisotiazolinone, «Metilisotiazolinone Allergeaze».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06379/sg"
+    },
+    {
+      "codice": "26A06380",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di eltrombopag, «Eltrombopag Mylan».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06380/sg"
+    },
+    {
+      "codice": "26A06381",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di cabergolina, «Cabergolina Ratiopharm».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06381/sg"
+    },
+    {
+      "codice": "26A06382",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di desmopressina, «Desmopressina Sandoz».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06382/sg"
+    },
+    {
+      "codice": "26A06383",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ketoprofene, «Orudis».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06383/sg"
+    },
+    {
+      "codice": "26A06347",
+      "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO, TURISMO E AGRICOLTURA DI BOLZANO - COMUNICATO Provvedimento concernente i marchi di identificazione dei metalli preziosi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06347/sg"
+    },
+    {
+      "codice": "26A06385",
+      "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - COMUNICATO Decreto 26 novembre 2026. Approvazione delle modifiche alla disciplina del mercato elettrico funzionali all'avvio del nuovo mercato per la negoziazione a lungo termine di energia elettrica da fonti rinnovabili (c.d. MPPA), presentate dal Gestore dei mercati energetici.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06385/sg"
+    },
+    {
+      "codice": "26A06346",
+      "titolo": "MINISTERO DELL'INTERNO - COMUNICATO Approvazione delle modalita' di istanza per l'assegnazione del contributo agli enti locali a copertura delle spese di progettazione definitiva ed esecutiva relative ad interventi di messa in sicurezza del territorio a rischio idrogeologico, di messa in sicurezza ed efficientamento energetico delle scuole, degli edifici pubblici e del patrimonio degli enti locali, nonche' per investimenti di messa in sicurezza di strade nel limite di 100 milioni, per l'anno 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06346/sg"
+    },
+    {
+      "codice": "26A06386",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO Modifica dell'autorizzazione all'esercizio dell'attivita' fiduciaria e di organizzazione e revisione contabile di aziende della societa' «Euromobiliare fiduciaria S.p.A.», in Milano.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06386/sg"
+    },
+    {
+      "codice": "26A06387",
+      "titolo": "COMUNICATO Comunicato relativo al decreto 26 novembre 2026 - Accordi per l'innovazione nella filiera automotive. Sospensione dei termini di presentazione delle domande di agevolazione nei territori non ricadenti nelle aree del Mezzogiorno.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06387/sg"
+    },
+    {
+      "codice": "26A06388",
+      "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO Comunicato concernente l'approvazione delle modifiche allo statuto adottate dal Comitato dei delegati con delibera in data 26 novembre 2024.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06388/sg"
+    },
+    {
+      "codice": "26A06384",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - DIPARTIMENTO PER LE POLITICHE IN FAVORE DELLE PERSONE CON DISABILITA' - COMUNICATO Integrazione e rettifica del decreto 8 aprile 2026 di riconoscimento e conferma delle associazioni e degli enti legittimati ad agire in giudizio in difesa delle persone con disabilita' vittime di discriminazioni.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06384/sg"
+    }
+  ]
 }

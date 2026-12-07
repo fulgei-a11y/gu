@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-07T11:01:18Z",
+ "aggiornato": "2026-12-07T18:02:09Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-07T18:02:09Z",
+   "nuovi": 3
+  },
   {
    "quando": "2026-12-07T11:01:18Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-02T14:56:57Z",
    "nuovi": 10
-  },
-  {
-   "quando": "2026-12-02T11:01:17Z",
-   "nuovi": 1
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-07T11:01:18Z"
+   "ultimaLettura": "2026-12-07T18:02:09Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 895,
-   "ultimaLettura": "2026-12-07T11:01:18Z"
+   "ultimaLettura": "2026-12-07T18:02:09Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-07T11:01:18Z"
+   "ultimaLettura": "2026-12-07T18:02:09Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-07T11:01:18Z"
+   "ultimaLettura": "2026-12-07T18:02:09Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1651,
-   "ultimaLettura": "2026-12-07T11:01:18Z"
+   "ultimaLettura": "2026-12-07T18:02:09Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,49 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1725,
-   "ultimaLettura": "2026-12-07T11:01:18Z"
+   "ultimaLettura": "2026-12-07T18:02:09Z"
   }
  ],
  "voci": [
+  {
+   "id": "d-OCD18-23972",
+   "fonte": "dossier",
+   "organo": "Studi - Istituzioni",
+   "materia": "",
+   "titolo": "Codice dell'amministrazione digitale",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-07",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23972/codice-amministrazione-digitale.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-07T18:02:09Z"
+  },
+  {
+   "id": "d-OCD18-24003",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "DL 205-2026: Piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
+   "tipo": "",
+   "data": "2026-12-07",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24003/dl-205-2026-piano-straordinario-i-campi-flegrei-nonche-ulteriori-disposizioni-urgenti-protezione-civile.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-07T18:02:09Z"
+  },
+  {
+   "id": "d-OCD18-24004",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "DL 200-2026: Misure urgenti per assicurare la continuità delle funzioni dell'Autorità nazionale anticorruzione (ANAC)",
+   "tipo": "",
+   "data": "2026-12-07",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24004/dl-200-2026-misure-urgenti-assicurare-continuita-funzioni-autorita-nazionale-anticorruzione-anac.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-07T18:02:09Z"
+  },
   {
    "id": "d-OCD18-24002",
    "fonte": "dossier",
