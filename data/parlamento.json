@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-07T18:02:09Z",
+ "aggiornato": "2026-12-07T19:01:12Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-07T19:01:12Z",
+   "nuovi": 1
+  },
   {
    "quando": "2026-12-07T18:02:09Z",
    "nuovi": 3
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-02T15:32:09Z",
    "nuovi": 1
-  },
-  {
-   "quando": "2026-12-02T14:56:57Z",
-   "nuovi": 10
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-07T18:02:09Z"
+   "ultimaLettura": "2026-12-07T19:01:12Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 895,
-   "ultimaLettura": "2026-12-07T18:02:09Z"
+   "ultimaLettura": "2026-12-07T19:01:12Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-07T18:02:09Z"
+   "ultimaLettura": "2026-12-07T19:01:12Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-07T18:02:09Z"
+   "ultimaLettura": "2026-12-07T19:01:12Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1651,
-   "ultimaLettura": "2026-12-07T18:02:09Z"
+   "ultimaLettura": "2026-12-07T19:01:12Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,23 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1725,
-   "ultimaLettura": "2026-12-07T18:02:09Z"
+   "ultimaLettura": "2026-12-07T19:01:12Z"
   }
  ],
  "voci": [
+  {
+   "id": "d-OCD18-24006",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Legge di bilancio 2027 - Emendamenti del Governo 51.11, 66.103, 66.104, 66.105, 66.0160, 69.0310, 71.022, 77.0190, 84.0156, 86.0113, 86.0114, 86.0115, 94.5, 95.034, 102.035, 109.073, 109.074, 114.012, 118.024, 137.26",
+   "tipo": "",
+   "data": "2026-12-07",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24006/legge-bilancio-2027-emendamenti-del-governo-51-11-66-103-66-104-66-105-66-0160-69-0310-71-022-77-0190-84-0156-86-0113-86-0114-86.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-07T19:01:12Z"
+  },
   {
    "id": "d-OCD18-23972",
    "fonte": "dossier",
