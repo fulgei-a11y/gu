@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-09T11:01:18Z",
+ "aggiornato": "2026-12-09T18:02:40Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-09T18:02:40Z",
+   "nuovi": 7
+  },
   {
    "quando": "2026-12-09T11:01:18Z",
    "nuovi": 4
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-04T20:01:12Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-04T18:01:17Z",
-   "nuovi": 2
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-09T11:01:18Z"
+   "ultimaLettura": "2026-12-09T18:02:40Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 897,
-   "ultimaLettura": "2026-12-09T11:01:18Z"
+   "ultimaLettura": "2026-12-09T18:02:40Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-09T11:01:18Z"
+   "ultimaLettura": "2026-12-09T18:02:40Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-09T11:01:18Z"
+   "ultimaLettura": "2026-12-09T18:02:40Z"
   },
   {
    "id": "comm8",
@@ -162,18 +162,115 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1651,
-   "ultimaLettura": "2026-12-09T11:01:18Z"
+   "ultimaLettura": "2026-12-09T18:02:40Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
-   "trovati": 1725,
-   "ultimaLettura": "2026-12-09T11:01:18Z"
+   "trovati": 1726,
+   "ultimaLettura": "2026-12-09T18:02:40Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-b103a6f80e60ab",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Uil",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di rappresentanti di Federvini, di rappresentanti di CGIL, CISL, UIL e UGL, in videoconferenza, di rappresentanti di Confcommercio, in videoconferenza, e di rappresentanti di Confindustria Moda, in videoconferenza, nell’ambito dell’esame dello schema di decreto legislativo recante modifiche alla legge quadro per l’artigianato 8 agosto 1985, n. 443 (Atto 469).",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-09",
+   "ora": "16:45",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.109045.09-12-2026-16-45-20.180.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "",
+   "visto": "2026-12-09T18:02:40Z"
+  },
+  {
+   "id": "d-OCD18-23947",
+   "fonte": "dossier",
+   "organo": "Studi - Difesa",
+   "materia": "",
+   "titolo": "Programma pluriennale di A/R n. SMD 4/2026, relativo all'approvvigionamento di 20 piattaforme «Nuova Blindo Centauro» per le unità dell'Esercito italiano, comprensive di supporto logistico integrato decennale",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-09",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23947/programma-pluriennale-r-n-smd-4-2026-relativo-all-approvvigionamento-20-piattaforme-nuova-blindo-centauro-unita-esercito-italiano.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-09T18:02:40Z"
+  },
+  {
+   "id": "d-OCD18-24007",
+   "fonte": "dossier",
+   "organo": "Studi - Istituzioni",
+   "materia": "",
+   "titolo": "Disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
+   "tipo": "Elementi per la valutazione degli aspetti di legittimità costituzionale",
+   "data": "2026-12-09",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24007/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-09T18:02:40Z"
+  },
+  {
+   "id": "d-OCD18-24009",
+   "fonte": "dossier",
+   "organo": "Studi - Giustizia",
+   "materia": "Giustizia",
+   "titolo": "Disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
+   "tipo": "Elementi per l'esame in Assemblea",
+   "data": "2026-12-09",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24009/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-1.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-09T18:02:40Z"
+  },
+  {
+   "id": "d-OCD18-24008",
+   "fonte": "dossier",
+   "organo": "Rapporti con l'Unione europea",
+   "materia": "",
+   "titolo": "Consiglio europeo - Bruxelles, 17-18 dicembre 2026",
+   "tipo": "",
+   "data": "2026-12-09",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24008/consiglio-europeo-bruxelles-17-18-dicembre-2026.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-09T18:02:40Z"
+  },
+  {
+   "id": "d-OCD18-23890",
+   "fonte": "dossier",
+   "organo": "Studi - Trasporti",
+   "materia": "",
+   "titolo": "Disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
+   "tipo": "Elementi per l'esame in Assemblea",
+   "data": "2026-12-09",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23890/disposizioni-urgenti-e-misure-sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-09T18:02:40Z"
+  },
+  {
+   "id": "d-OCD18-24013",
+   "fonte": "dossier",
+   "organo": "Studi - Difesa",
+   "materia": "",
+   "titolo": "Disposizioni per il rafforzamento e l'adeguamento della capacità di difesa nazionale",
+   "tipo": "Elementi per l'esame in Assemblea",
+   "data": "2026-12-09",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24013/disposizioni-rafforzamento-e-l-adeguamento-della-capacita-difesa-nazionale.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-09T18:02:40Z"
+  },
   {
    "id": "c-77b5df75d77815",
    "fonte": "commissione",
@@ -298,7 +395,7 @@
    "titolo": "Disposizioni per il rafforzamento e l'adeguamento della capacità di difesa nazionale",
    "tipo": "Elementi per l'esame in Assemblea",
    "data": "2026-12-04",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24002/disposizioni-rafforzamento-e-l-adeguamento-della-capacita-difesa-nazionale.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24002/disposizioni-rafforzamento-e-l-adeguamento-della-capacita-difesa-nazionale-1.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-04T18:01:17Z"
@@ -356,7 +453,7 @@
    "titolo": "Disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
    "tipo": "Elementi per l'esame in Assemblea",
    "data": "2026-12-03",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23993/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23993/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-2.html",
    "atto": "",
    "senato": true,
    "visto": "2026-12-03T20:01:10Z"

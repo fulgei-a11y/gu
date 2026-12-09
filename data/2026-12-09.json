@@ -1,14 +1,201 @@
 {
   "date": "2026-12-09",
   "giorno": "mercoledì",
-  "updatedAt": "2026-12-09T11:01:17Z",
+  "updatedAt": "2026-12-09T18:01:15Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "con_schede",
   "numero_gu": "286",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-09&numeroGazzetta=286",
-  "schede": [],
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/09/286/sg/pdf",
+  "sintesi": "L'edizione del 9 dicembre 2026 della Gazzetta Ufficiale è caratterizzata dalla promulgazione della legge n. 228/2026, recante ampie misure per il consolidamento e lo sviluppo del settore agricolo, inclusi crediti d'imposta per la filiera del frumento, piani straordinari contro le fitopatie e sostegno all'allevamento bovino. Tra i provvedimenti ministeriali figurano operazioni sul debito pubblico da parte del MEF e aggiornamenti sui tassi agevolativi del MIMIT.",
+  "modello": "gemini-3.8-flash",
+  "schede": [
+    {
+      "codice_atto": "26G00246",
+      "titolo": "Misure di consolidamento e sviluppo del settore agricolo",
+      "riferimento": "LEGGE 27 novembre 2026, n. 228",
+      "categoria": "Economico",
+      "iter": "In vigore dal 24/12/2026",
+      "contesto": "Intervento legislativo organico a sostegno della produzione agricola nazionale, delle filiere agroalimentari strategiche e della gestione delle emergenze fitosanitarie.",
+      "misure": [
+        "Art. 1, commi 1-4: Incremento della dotazione del Fondo per la sovranità alimentare di 30 milioni di euro per il 2026 e 40 milioni per il 2027; autorizzata inoltre la spesa di 100 milioni di euro per il 2027, 150 milioni per il 2028 e 50 milioni per il 2029 a valere sul Fondo sviluppo e coesione (FSC 2021-2027) per investimenti a supporto della produzione agricola, filiere locali e vitelli autoctoni.",
+        "Art. 2: Credito d'imposta nel limite massimo complessivo di 10 milioni di euro per l'anno 2027 a favore delle imprese agroalimentari di trasformazione che stipulano contratti di filiera (durata da 3 a 5 anni) per l'acquisto di frumento italiano; l'agevolazione copre investimenti in macchinari e impianti dal 1° febbraio al 15 novembre 2027, con intensità dal 20% al 40% del valore.",
+        "Art. 3: Contributi agli imprenditori agricoli per sostenere la produzione della carne bovina nazionale (linea vacca-vitello e allevamento) nell'ambito di contratti di filiera, con stanziamento FSC di 50 milioni per il 2027, 200 milioni per il 2028 e 50 milioni per il 2029.",
+        "Art. 4: Finanziamento di 50 milioni di euro per ciascuno degli anni 2027, 2028 e 2029 (a valere su FSC) per l'imprenditoria agricola giovanile e femminile ex D.Lgs. n. 185/2000, ripartito in 65% mutui agevolati e 35% contributi a fondo perduto.",
+        "Art. 5, commi 1-5: Finanziamento del Piano olivicolo nazionale 2026-2030 con 50 milioni per il 2027, 200 milioni per il 2028 e 50 milioni per il 2029 per contrastare le fitopatie e tutelare il comparto.",
+        "Art. 5, comma 6: Divieto di espianto o eradicazione di piante di olivo destinate a oli DOP o IGP per fare spazio a impianti di produzione di energia da fonti rinnovabili (salvo reimpianto o trapianto in terreni limitrofi disciplinato da leggi regionali).",
+        "Art. 6: Proroga dal 30 giugno 2026 al 30 giugno 2028 (con facoltà di proroga) per le sperimentazioni sul deflusso ecologico e proroga al 31 dicembre 2028 per l'adeguamento delle derivazioni idriche ex art. 21-bis DL 21/2022.",
+        "Art. 7: Istituzione del Commissario straordinario nazionale per fronteggiare l'emergenza Xylella fastidiosa, in carica fino al 31 dicembre 2028, con poteri di coordinamento e adozione di ordinanze contingibili e urgenti.",
+        "Art. 8, comma 1: Sospensione di 12 mesi del pagamento della quota capitale delle rate di mutui e finanziamenti bancari in scadenza nel 2026 a favore delle imprese agricole, della pesca e dell'acquacoltura colpite nel 2025 da epizoozie e fitopatie."
+      ],
+      "chi_interessato": "Imprese agricole, zootecniche, ittiche e agroalimentari; giovani e donne imprenditori in agricoltura; istituti bancari e intermediari finanziari; sviluppatori di impianti rinnovabili.",
+      "decorrenza": "24 dicembre 2026",
+      "perche_conta": "Introduce ingenti risorse finanziarie pluriennali (principalmente a valere su risorse FSC), un credito d'imposta per la filiera cerealicola, protegge gli oliveti dall'installazione indiscriminata di rinnovabili e proroga le scadenze relative alle concessioni di derivazione e al deflusso ecologico.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/sg",
+      "vigore": "24/12/2026"
+    }
+  ],
   "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "altri_atti": [
+    {
+      "codice_atto": "26A06420",
+      "categoria": "Economico",
+      "titolo": "DECRETO 2 dicembre 2026 - Ministero dell'Economia e delle Finanze",
+      "sintesi": "Disciplina l'operazione di riacquisto di titoli di Stato mediante asta competitiva a valere sul Fondo ammortamento titoli di Stato e sul conto disponibilità.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06420/sg"
+    },
+    {
+      "codice_atto": "26A06407",
+      "categoria": "Economico",
+      "titolo": "COMUNICATO 30 novembre 2026 - Ministero delle Imprese e del Made in Italy",
+      "sintesi": "Aggiorna i tassi da applicare per le operazioni di attualizzazione e rivalutazione ai fini della concessione ed erogazione delle agevolazioni pubbliche alle imprese.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06407/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00246",
+      "titolo": "LEGGE 27 novembre 2026, n. 228 Misure di consolidamento e sviluppo del settore agricolo.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/sg",
+      "tipo": "LEGGE",
+      "vigore": "24/12/2026"
+    },
+    {
+      "codice": "26A06419",
+      "titolo": "DECRETI PRESIDENZIALI - DELIBERA DEL CONSIGLIO DEI MINISTRI 20 ottobre 2026 Conferimento al Comune di Bagnoregio in aggregazione con il Comune di Bolsena del titolo di «Capitale italiana dell'arte contemporanea» per l'anno 2028.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06419/sg"
+    },
+    {
+      "codice": "26A06420",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 2 dicembre 2026 Operazione di acquisto titoli a valere sul Fondo ammortamento dei titoli di Stato e sul conto disponibilita' effettuata mediante asta competitiva.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06420/sg"
+    },
+    {
+      "codice": "26A06363",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026 Abilitazione dell'Istituto «Centro clinico San Giorgio - Scuola di psicoterapia cognitiva ad indirizzo costruttivista relazionale» ad istituire e ad attivare, nella sede principale di Genova, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06363/sg"
+    },
+    {
+      "codice": "26A06364",
+      "titolo": "DECRETO 19 novembre 2026 Abilitazione della «Scuola di specializzazione in psicoterapia cognitiva di terza generazione integrata e neuroscienze (SPIN)» ad istituire e ad attivare, nella sede principale di Lecce, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06364/sg"
+    },
+    {
+      "codice": "26A06365",
+      "titolo": "DECRETO 19 novembre 2026 Abilitazione dell'«Istituto di psicoterapia integrata relazionale - EPB» ad istituire e ad attivare, nella sede principale di Seveso, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06365/sg"
+    },
+    {
+      "codice": "26A06366",
+      "titolo": "DECRETO 19 novembre 2026 Abilitazione del «Centro studi Meteoron S.r.l.» ad istituire e ad attivare, nella sede principale di Matera, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06366/sg"
+    },
+    {
+      "codice": "26A06367",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di doxazosina/finasteride, «Finarand».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06367/sg"
+    },
+    {
+      "codice": "26A06368",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di acido gadoxetico, «Primovist».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06368/sg"
+    },
+    {
+      "codice": "26A06369",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di rosuvastatina, «Rosuvastatina Pensa».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06369/sg"
+    },
+    {
+      "codice": "26A06389",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Effimia».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06389/sg"
+    },
+    {
+      "codice": "26A06400",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di carbetocina, «Carbetocina Ever Pharma».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06400/sg"
+    },
+    {
+      "codice": "26A06401",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di calcifediolo monoidrato, «Neodidro».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06401/sg"
+    },
+    {
+      "codice": "26A06402",
+      "titolo": "COMUNICATO Rinnovo dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ropivacaina cloridrato, «Ropivacaina Galenica Senese».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06402/sg"
+    },
+    {
+      "codice": "26A06403",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Naegoti».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06403/sg"
+    },
+    {
+      "codice": "26A06404",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Plerixafor EG».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06404/sg"
+    },
+    {
+      "codice": "26A06405",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Levosimendan EG».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06405/sg"
+    },
+    {
+      "codice": "26A06437",
+      "titolo": "COMUNICATO Avviso di pubblicazione di provvedimenti di classificazione e rimborsabilita', ed atti correlati, di specialita' medicinali sul portale «TrovaNormeFarmaco».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06437/sg"
+    },
+    {
+      "codice": "26A06421",
+      "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI PORDENONE - UDINE - COMUNICATO Provvedimenti concernenti i marchi di identificazione dei metalli preziosi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06421/sg"
+    },
+    {
+      "codice": "26A06416",
+      "titolo": "MINISTERO DEGLI AFFARI ESTERI E DELLA COOPERAZIONE INTERNAZIONALE - COMUNICATO Limitazione delle funzioni del titolare del Vice Consolato onorario in Antofagasta (Cile).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06416/sg"
+    },
+    {
+      "codice": "26A06408",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 23 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06408/sg"
+    },
+    {
+      "codice": "26A06409",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 24 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06409/sg"
+    },
+    {
+      "codice": "26A06410",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 25 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06410/sg"
+    },
+    {
+      "codice": "26A06411",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 26 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06411/sg"
+    },
+    {
+      "codice": "26A06412",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 27 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06412/sg"
+    },
+    {
+      "codice": "26A06413",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 30 novembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06413/sg"
+    },
+    {
+      "codice": "26A06406",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO Determinazione degli importi dei contributi degli operatori postali, per l'anno 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06406/sg"
+    },
+    {
+      "codice": "26A06407",
+      "titolo": "COMUNICATO Comunicato relativo al decreto 30 novembre 2026 - Aggiornamento del tasso da applicare per le operazioni di attualizzazione e rivalutazione ai fini della concessione ed erogazione delle agevolazioni a favore delle imprese.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06407/sg"
+    }
+  ]
 }
