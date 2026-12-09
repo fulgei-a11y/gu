@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-09T04:35:38Z",
+ "aggiornato": "2026-12-09T11:01:18Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-09T11:01:18Z",
+   "nuovi": 4
+  },
   {
    "quando": "2026-12-09T04:35:38Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-04T18:01:17Z",
    "nuovi": 2
-  },
-  {
-   "quando": "2026-12-04T11:01:14Z",
-   "nuovi": 2
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-09T04:35:38Z"
+   "ultimaLettura": "2026-12-09T11:01:18Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 895,
-   "ultimaLettura": "2026-12-09T04:35:38Z"
+   "trovati": 897,
+   "ultimaLettura": "2026-12-09T11:01:18Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-09T04:35:38Z"
+   "ultimaLettura": "2026-12-09T11:01:18Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-09T04:35:38Z"
+   "ultimaLettura": "2026-12-09T11:01:18Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1651,
-   "ultimaLettura": "2026-12-09T04:35:38Z"
+   "ultimaLettura": "2026-12-09T11:01:18Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,74 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1725,
-   "ultimaLettura": "2026-12-09T04:35:38Z"
+   "ultimaLettura": "2026-12-09T11:01:18Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-77b5df75d77815",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "A.G. 470 - Memoria Dammicco",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, nell’ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470), di Vittorio Raeli, Presidente della Sezione giurisdizionale regionale della Corte dei conti per l’Emilia-Romagna; Giacinto Dammicco, Procuratore regionale della Corte dei conti per la Campania; Roberto Benedetti, già presidente del Collegio dei revisori della Corte dei conti; Francesco Cardarelli, professore di diritto amministrativo e pubblico presso l’Università degli Studi di Roma “Foro Italico”",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-09",
+   "ora": "11:03",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.108916.09-12-2026-11-03-53.499.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "A.G. 470",
+   "visto": "2026-12-09T11:01:18Z"
+  },
+  {
+   "id": "c-efd6ce071d9580",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "AG 470 - Memoria Raeli",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, nell’ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470), di Vittorio Raeli, Presidente della Sezione giurisdizionale regionale della Corte dei conti per l’Emilia-Romagna; Giacinto Dammicco, Procuratore regionale della Corte dei conti per la Campania; Roberto Benedetti, già presidente del Collegio dei revisori della Corte dei conti; Francesco Cardarelli, professore di diritto amministrativo e pubblico presso l’Università degli Studi di Roma “Foro Italico”",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-09",
+   "ora": "10:44",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM01/Audizioni/leg19.com01.Audizioni.Memoria.PUBBLICO.ideGes.108916.09-12-2026-10-44-19.561.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "A.G. 470",
+   "visto": "2026-12-09T11:01:18Z"
+  },
+  {
+   "id": "d-OCD18-23974",
+   "fonte": "dossier",
+   "organo": "Studi - Ambiente",
+   "materia": "Energia e Ambiente",
+   "titolo": "Schema di decreto legislativo recante riforma del codice della protezione civile",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-09",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23974/schema-decreto-legislativo-recante-riforma-del-codice-della-protezione-civile.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-09T11:01:18Z"
+  },
+  {
+   "id": "d-OCD18-23928",
+   "fonte": "dossier",
+   "organo": "Studi - Istituzioni",
+   "materia": "",
+   "titolo": "Conversione in legge del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
+   "tipo": "Elementi per la valutazione degli aspetti di legittimità costituzionale",
+   "data": "2026-12-09",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23928/conversione-legge-del-decreto-legge-11-novembre-2026-n-205-recante-piano-straordinario-i-campi-flegrei-nonche-ulteriori.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-09T11:01:18Z"
+  },
   {
    "id": "d-OCD18-24006",
    "fonte": "dossier",
