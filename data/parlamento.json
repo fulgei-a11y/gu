@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-10T08:07:49Z",
+ "aggiornato": "2026-12-10T11:01:15Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-10T11:01:15Z",
+   "nuovi": 8
+  },
   {
    "quando": "2026-12-10T08:07:49Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-05T20:01:14Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-05T19:03:15Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-10T08:07:49Z"
+   "ultimaLettura": "2026-12-10T11:01:15Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 897,
-   "ultimaLettura": "2026-12-10T08:07:49Z"
+   "trovati": 904,
+   "ultimaLettura": "2026-12-10T11:01:15Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-10T08:07:49Z"
+   "ultimaLettura": "2026-12-10T11:01:15Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-10T08:07:49Z"
+   "ultimaLettura": "2026-12-10T11:01:15Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1651,
-   "ultimaLettura": "2026-12-10T08:07:49Z"
+   "ultimaLettura": "2026-12-10T11:01:15Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,156 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1726,
-   "ultimaLettura": "2026-12-10T08:07:49Z"
+   "ultimaLettura": "2026-12-10T11:01:15Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-10a7443ee576ad",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "AG. 470 - Memoria Benedetti",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di Vittorio Raeli, Presidente della Sezione giurisdizionale regionale della Corte dei conti per l'Emilia-Romagna, in videoconferenza, di Giacinto Dammicco, Procuratore regionale della Corte dei conti per la Campania, e di Roberto Benedetti, presidente del Collegio dei revisori della Corte dei conti, nell'ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-10",
+   "ora": "11:14",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.108916.10-12-2026-11-14-35.149.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "A.G. 470",
+   "visto": "2026-12-10T11:01:15Z"
+  },
+  {
+   "id": "c-a0f1e56f331104",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "AG. 470 - Memoria Polito",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di Adriano Gribaudo, magistrato della Corte dei conti, di Francesco Sucameli, magistrato della Corte dei conti, e di Maria Teresa Polito, Presidente onorario aggiunto della Corte dei conti, nell'ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-10",
+   "ora": "11:13",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.108933.10-12-2026-11-13-54.751.docx",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "A.G. 470",
+   "visto": "2026-12-10T11:01:15Z"
+  },
+  {
+   "id": "c-b265b6b31fe9fe",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "AG 470 - Memoria La Porta",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di Mario Esposito, professore di diritto costituzionale e pubblico presso l'Università Telematica «Pegaso», in videoconferenza, di Adriana La Porta, Presidente aggiunto della Sezione Regionale di Controllo della Corte dei conti per la Regione Siciliana, e di Innocenza Zaffina, Consigliere presso la Sezione giurisdizionale regionale della Corte dei conti per il Veneto, nell'ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-10",
+   "ora": "10:31",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM01/Audizioni/leg19.com01.Audizioni.Memoria.PUBBLICO.ideGes.108924.10-12-2026-10-31-01.015.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "A.G. 470",
+   "visto": "2026-12-10T11:01:15Z"
+  },
+  {
+   "id": "c-1cfc3ce612e81f",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "AG. 470 - Memoria Zaffina",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di Mario Esposito, professore di diritto costituzionale e pubblico presso l'Università Telematica «Pegaso», in videoconferenza, di Adriana La Porta, Presidente aggiunto della Sezione Regionale di Controllo della Corte dei conti per la Regione Siciliana, e di Innocenza Zaffina, Consigliere presso la Sezione giurisdizionale regionale della Corte dei conti per il Veneto, nell'ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-10",
+   "ora": "10:24",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.108924.10-12-2026-10-24-06.840.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "A.G. 470",
+   "visto": "2026-12-10T11:01:15Z"
+  },
+  {
+   "id": "c-04d05c908d76cb",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "A.G. 470 - Memoria Centrone (AMCC)",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, in videoconferenza, di Donato Centrone, Presidente dell'Associazione magistrati Corte dei conti (AMCC), nell'ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-10",
+   "ora": "09:45",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.108929.10-12-2026-09-45-40.340.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "A.G. 470",
+   "visto": "2026-12-10T11:01:15Z"
+  },
+  {
+   "id": "c-a71729e32fa133",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "A.G. 470 - Memoria Gribaudo",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di Adriano Gribaudo, magistrato della Corte dei conti, di Francesco Sucameli, magistrato della Corte dei conti, e di Maria Teresa Polito, Presidente onorario aggiunto della Corte dei conti, nell'ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-10",
+   "ora": "09:41",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.108933.10-12-2026-09-41-29.970.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "A.G. 470",
+   "visto": "2026-12-10T11:01:15Z"
+  },
+  {
+   "id": "c-d8777b6a0a2ae7",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "A.G. 470 - Memoria Sucameli",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di Adriano Gribaudo, magistrato della Corte dei conti, di Francesco Sucameli, magistrato della Corte dei conti, e di Maria Teresa Polito, Presidente onorario aggiunto della Corte dei conti, nell'ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-10",
+   "ora": "09:36",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.108933.10-12-2026-09-36-43.261.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "A.G. 470",
+   "visto": "2026-12-10T11:01:15Z"
+  },
+  {
+   "id": "d-OCD18-23980",
+   "fonte": "dossier",
+   "organo": "Studi - Cultura",
+   "materia": "",
+   "titolo": "Regolamento recante le procedure, i tempi e le modalità per la programmazione, lo sviluppo e la valutazione del sistema AFAM",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-10",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23980/regolamento-recante-procedure-i-tempi-e-modalita-programmazione-lo-sviluppo-e-valutazione-del-sistema-afam.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-10T11:01:15Z"
+  },
   {
    "id": "c-b103a6f80e60ab",
    "fonte": "commissione",
@@ -184,7 +330,7 @@
    "materia": "Economico",
    "titolo": "Uil",
    "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti di Federvini, di rappresentanti di CGIL, CISL, UIL e UGL, in videoconferenza, di rappresentanti di Confcommercio, in videoconferenza, e di rappresentanti di Confindustria Moda, in videoconferenza, nell’ambito dell’esame dello schema di decreto legislativo recante modifiche alla legge quadro per l’artigianato 8 agosto 1985, n. 443 (Atto 469).",
+   "contesto": "Audizione informale di rappresentanti di Federvini, di rappresentanti di CGIL, CISL, UIL e UGL, in videoconferenza, di rappresentanti di Confcommercio, in videoconferenza, e di rappresentanti di Confindustria Moda, in videoconferenza, nell'ambito dell'esame dello schema di decreto legislativo recante modifiche alla legge quadro per l'artigianato 8 agosto 1985, n. 443 (Atto 469)",
    "seduta": "Seduta del 09/12/2026",
    "data": "2026-12-09",
    "ora": "16:45",
@@ -281,7 +427,7 @@
    "materia": "Giustizia",
    "titolo": "A.G. 470 - Memoria Dammicco",
    "tipo": "Memoria",
-   "contesto": "Audizione informale, nell’ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470), di Vittorio Raeli, Presidente della Sezione giurisdizionale regionale della Corte dei conti per l’Emilia-Romagna; Giacinto Dammicco, Procuratore regionale della Corte dei conti per la Campania; Roberto Benedetti, già presidente del Collegio dei revisori della Corte dei conti; Francesco Cardarelli, professore di diritto amministrativo e pubblico presso l’Università degli Studi di Roma “Foro Italico”",
+   "contesto": "Audizione informale di Vittorio Raeli, Presidente della Sezione giurisdizionale regionale della Corte dei conti per l'Emilia-Romagna, in videoconferenza, di Giacinto Dammicco, Procuratore regionale della Corte dei conti per la Campania, e di Roberto Benedetti, presidente del Collegio dei revisori della Corte dei conti, nell'ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470)",
    "seduta": "Seduta del 09/12/2026",
    "data": "2026-12-09",
    "ora": "11:03",
@@ -300,7 +446,7 @@
    "materia": "Giustizia",
    "titolo": "AG 470 - Memoria Raeli",
    "tipo": "Memoria",
-   "contesto": "Audizione informale, nell’ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470), di Vittorio Raeli, Presidente della Sezione giurisdizionale regionale della Corte dei conti per l’Emilia-Romagna; Giacinto Dammicco, Procuratore regionale della Corte dei conti per la Campania; Roberto Benedetti, già presidente del Collegio dei revisori della Corte dei conti; Francesco Cardarelli, professore di diritto amministrativo e pubblico presso l’Università degli Studi di Roma “Foro Italico”",
+   "contesto": "Audizione informale di Vittorio Raeli, Presidente della Sezione giurisdizionale regionale della Corte dei conti per l'Emilia-Romagna, in videoconferenza, di Giacinto Dammicco, Procuratore regionale della Corte dei conti per la Campania, e di Roberto Benedetti, presidente del Collegio dei revisori della Corte dei conti, nell'ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470)",
    "seduta": "Seduta del 09/12/2026",
    "data": "2026-12-09",
    "ora": "10:44",
