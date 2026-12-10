@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-10T11:01:15Z",
+ "aggiornato": "2026-12-10T18:01:37Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-10T18:01:37Z",
+   "nuovi": 5
+  },
   {
    "quando": "2026-12-10T11:01:15Z",
    "nuovi": 8
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-05T23:53:15Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-05T20:01:14Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-10T11:01:15Z"
+   "ultimaLettura": "2026-12-10T18:01:37Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 904,
-   "ultimaLettura": "2026-12-10T11:01:15Z"
+   "ultimaLettura": "2026-12-10T18:01:37Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-10T11:01:15Z"
+   "ultimaLettura": "2026-12-10T18:01:37Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-10T11:01:15Z"
+   "ultimaLettura": "2026-12-10T18:01:37Z"
   },
   {
    "id": "comm8",
@@ -162,18 +162,95 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1651,
-   "ultimaLettura": "2026-12-10T11:01:15Z"
+   "ultimaLettura": "2026-12-10T18:01:37Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
-   "trovati": 1726,
-   "ultimaLettura": "2026-12-10T11:01:15Z"
+   "trovati": 1728,
+   "ultimaLettura": "2026-12-10T18:01:37Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-cde7fa31eff84f",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Confindustria Moda",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di rappresentanti di Federvini, di rappresentanti di CGIL, CISL, UIL e UGL, in videoconferenza, di rappresentanti di Confcommercio, in videoconferenza, e di rappresentanti di Confindustria Moda, in videoconferenza, nell'ambito dell'esame dello schema di decreto legislativo recante modifiche alla legge quadro per l'artigianato 8 agosto 1985, n. 443 (Atto 469)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-10",
+   "ora": "17:33",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.109045.10-12-2026-17-33-01.807.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "",
+   "visto": "2026-12-10T18:01:37Z"
+  },
+  {
+   "id": "c-bad6f51c64c9d2",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "CISL",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di rappresentanti di Federvini, di rappresentanti di CGIL, CISL, UIL e UGL, in videoconferenza, di rappresentanti di Confcommercio, in videoconferenza, e di rappresentanti di Confindustria Moda, in videoconferenza, nell'ambito dell'esame dello schema di decreto legislativo recante modifiche alla legge quadro per l'artigianato 8 agosto 1985, n. 443 (Atto 469)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-10",
+   "ora": "12:14",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.109045.10-12-2026-12-14-34.915.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "",
+   "visto": "2026-12-10T18:01:37Z"
+  },
+  {
+   "id": "d-OCD18-24019",
+   "fonte": "dossier",
+   "organo": "Studi - Trasporti",
+   "materia": "",
+   "titolo": "Disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca - Edizione provvisoria",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-10",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24019/disposizioni-urgenti-e-misure-sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca-edizione-provvisoria.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-10T18:01:37Z"
+  },
+  {
+   "id": "d-OCD18-24012",
+   "fonte": "dossier",
+   "organo": "Studi - Osservatorio legislativo e parlamentare",
+   "materia": "",
+   "titolo": "Sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
+   "tipo": "Elementi di valutazione sulla qualità del testo e su specificità, omogeneità e limiti di contenuto del decreto-legge",
+   "data": "2026-12-10",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24012/sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-10T18:01:37Z"
+  },
+  {
+   "id": "d-OCD18-23954",
+   "fonte": "dossier",
+   "organo": "Studi - Istituzioni",
+   "materia": "",
+   "titolo": "Sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
+   "tipo": "Elementi per la valutazione degli aspetti di legittimità costituzionale",
+   "data": "2026-12-10",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23954/sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca-1.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-10T18:01:37Z"
+  },
   {
    "id": "c-10a7443ee576ad",
    "fonte": "commissione",
