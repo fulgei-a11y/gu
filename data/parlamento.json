@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-11T08:57:34Z",
+ "aggiornato": "2026-12-11T09:37:45Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-11T09:37:45Z",
+   "nuovi": 1
+  },
   {
    "quando": "2026-12-11T08:57:34Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-06T18:01:18Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-06T11:01:14Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-11T08:57:34Z"
+   "ultimaLettura": "2026-12-11T09:37:45Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 904,
-   "ultimaLettura": "2026-12-11T08:57:34Z"
+   "ultimaLettura": "2026-12-11T09:37:45Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-11T08:57:34Z"
+   "ultimaLettura": "2026-12-11T09:37:45Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-11T08:57:34Z"
+   "ultimaLettura": "2026-12-11T09:37:45Z"
   },
   {
    "id": "comm8",
@@ -162,18 +162,37 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1651,
-   "ultimaLettura": "2026-12-11T08:57:34Z"
+   "ultimaLettura": "2026-12-11T09:37:45Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
-   "trovati": 1728,
-   "ultimaLettura": "2026-12-11T08:57:34Z"
+   "trovati": 1729,
+   "ultimaLettura": "2026-12-11T09:37:45Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-7d4e7bbd786e60",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Federvini",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di rappresentanti di Federvini, di rappresentanti di CGIL, CISL, UIL e UGL, in videoconferenza, di rappresentanti di Confcommercio, in videoconferenza, e di rappresentanti di Confindustria Moda, in videoconferenza, nell'ambito dell'esame dello schema di decreto legislativo recante modifiche alla legge quadro per l'artigianato 8 agosto 1985, n. 443 (Atto 469)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-11",
+   "ora": "10:32",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.109045.11-12-2026-10-32-01.503.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "",
+   "visto": "2026-12-11T09:37:45Z"
+  },
   {
    "id": "c-cde7fa31eff84f",
    "fonte": "commissione",
