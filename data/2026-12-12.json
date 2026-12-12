@@ -1,14 +1,111 @@
 {
   "date": "2026-12-12",
   "giorno": "sabato",
-  "updatedAt": "2026-12-12T11:01:17Z",
+  "updatedAt": "2026-12-12T18:01:13Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "nessuna_legge_interesse",
   "numero_gu": "289",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=289",
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/12/289/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 289 del 12 dicembre 2026 contiene decreti ministeriali e provvedimenti non legislativi relativi a tutela ambientale, procedure di liquidazione e gestione di eventi emergenziali.",
+  "modello": "gemini-2.5-flash",
   "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "scartate": [
+    {
+      "codice_atto": "26A06436",
+      "materia": "Energia e Ambiente",
+      "titolo": "DECRETO 3 novembre 2026 Istituzione dell'elenco dei boschi monumentali d'Italia...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06436/sg"
+    },
+    {
+      "codice_atto": "26A06480",
+      "materia": "Economico",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 4 dicembre 2026 Liquidazione coatta amministrativa...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06480/sg"
+    },
+    {
+      "codice_atto": "26A06395",
+      "materia": "Economico",
+      "titolo": "Allineamento della gestione delle residue famiglie percettrici del contributo di autonoma sistemazione...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06395/sg"
+    },
+    {
+      "codice_atto": "26A06396",
+      "materia": "Economico",
+      "titolo": "ORDINANZA 28 ottobre 2026 Approvazione del Piano speciale di ricostruzione - versione 3 errata corrige.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06396/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06432",
+      "categoria": "Energia e Ambiente",
+      "titolo": "COMUNICATO Modifiche al decreto 9 giugno 2025, attuativo delle disposizioni di cui all'articolo 4 del decreto 4 dicembre 2024, n. 421",
+      "sintesi": "Modifiche al decreto per la realizzazione di progetti esemplari per impianti a fonti rinnovabili e autoconsumo.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06432/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26A06436",
+      "titolo": "DECRETO 3 novembre 2026 Istituzione dell'elenco dei boschi monumentali d'Italia, definizione delle modalita' e delle procedure del loro censimento e riconoscimento nonche' delle misure di loro cura e tutela.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06436/sg"
+    },
+    {
+      "codice": "26A06480",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 4 dicembre 2026 Liquidazione coatta amministrativa della «Sistemcoop societa' cooperativa in liquidazione», in Massa e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06480/sg"
+    },
+    {
+      "codice": "26A06395",
+      "titolo": " stata sgomberata, in conseguenza degli eccezionali eventi meteorologici che, a partire dal giorno 1° maggio 2023, hanno colpito il territorio delle Province di Reggio-Emilia, Modena, Bologna, Ferrara, Ravenna, Forli-Cesena e Rimini ed in esecuzione di specifici provvedimenti delle competenti autorita', adottati a seguito dell'evento e allineamento della gestione delle residue famiglie percettrici del contributo di autonoma sistemazione a seguito degli eventi alluvionali di settembre e ottobre 2024, anche oltre la vigenza dei relativi stati di emergenza, a quella in corso per gli eventi 2023 r",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06395/sg"
+    },
+    {
+      "codice": "26A06396",
+      "titolo": "ORDINANZA 28 ottobre 2026 Approvazione del Piano speciale di ricostruzione - versione 3 errata corrige. (Ordinanza n. 66/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06396/sg"
+    },
+    {
+      "codice": "26A06481",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di metotrexato, «Reumaflex».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06481/sg"
+    },
+    {
+      "codice": "26A06482",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di escitalopram, «Escitalopram Teva».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06482/sg"
+    },
+    {
+      "codice": "26A06483",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di tapentadolo, «Tadomon».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06483/sg"
+    },
+    {
+      "codice": "26A06484",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di diclofenac dietilammonio, «Voltaren Emulgel».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06484/sg"
+    },
+    {
+      "codice": "26A06442",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - COMUNICATO Approvazione dello statuto dell'Agenzia per le erogazioni in agricoltura (AGEA)",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06442/sg"
+    },
+    {
+      "codice": "26A06431",
+      "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - COMUNICATO Passaggio dal demanio al patrimonio dello Stato di un ex casello e magazzino idraulico, in Legnago",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06431/sg"
+    },
+    {
+      "codice": "26A06432",
+      "titolo": "COMUNICATO Modifiche al decreto 9 giugno 2025, attuativo delle disposizioni di cui all'articolo 4 del decreto 4 dicembre 2024, n. 421, dedicato alla realizzazione di progetti esemplari finalizzati all'installazione di impianti per la produzione di energia da fonte rinnovabile, anche abbinati a sistemi di accumulo che rappresentino delle buone pratiche, con particolare riferimento a tutte le forme di autoconsumo dell'energia.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06432/sg"
+    },
+    {
+      "codice": "26A06466",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO Nomina del Segretario generale dell'Autorita' garante della concorrenza e del mercato.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/12/26A06466/sg"
+    }
+  ]
 }

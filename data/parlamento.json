@@ -128,8 +128,8 @@
    "id": "dossier",
    "nome": "Dossier di Camera e Senato",
    "url": "https://temi.camera.it/leg19/dossier.html",
-   "ok": true,
-   "trovati": 60,
+   "ok": false,
+   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
    "ultimaLettura": "2026-12-12T11:01:20Z"
   },
   {
@@ -137,7 +137,7 @@
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": false,
-   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
+   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
    "ultimaLettura": "2026-12-12T10:02:36Z"
   },
   {
@@ -145,15 +145,15 @@
    "nome": "V Commissione Bilancio",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": false,
-   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
+   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
    "ultimaLettura": "2026-12-12T10:02:36Z"
   },
   {
    "id": "comm6",
    "nome": "VI Commissione Finanze",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
-   "ok": true,
-   "trovati": 549,
+   "ok": false,
+   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
    "ultimaLettura": "2026-12-12T11:01:20Z"
   },
   {
@@ -161,15 +161,15 @@
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": false,
-   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
+   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
    "ultimaLettura": "2026-12-12T10:02:36Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "ok": true,
-   "trovati": 1729,
+   "ok": false,
+   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
    "ultimaLettura": "2026-12-12T11:01:20Z"
   }
  ],
