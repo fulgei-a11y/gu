@@ -1,12 +1,9 @@
 {
-  "ultimoControllo": "2026-12-12T09:17:48Z",
-  "ultimoSuccesso": "2026-12-12T09:17:48Z",
+  "ultimoControllo": "2026-12-12T10:06:47Z",
+  "ultimoSuccesso": "2026-12-12T10:06:47Z",
   "ok": true,
   "problemi": [],
-  "avvisi": [
-    "Parlamento – V Commissione Bilancio: nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
-    "Parlamento – VIII Commissione Ambiente: nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)"
-  ],
+  "avvisi": [],
   "ultimaEdizione": "2026-12-11",
   "elaborate": [
     {
@@ -15,5 +12,5 @@
       "schede": 0
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/48956441500"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/48960931135"
 }
