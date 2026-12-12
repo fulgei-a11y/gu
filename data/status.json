@@ -1,11 +1,13 @@
 {
-  "ultimoControllo": "2026-12-12T10:35:16Z",
-  "ultimoSuccesso": "2026-12-12T10:06:47Z",
-  "ok": false,
-  "problemi": [
-    "Il passaggio «Novità dal Parlamento» è terminato con: errore."
+  "ultimoControllo": "2026-12-12T11:07:31Z",
+  "ultimoSuccesso": "2026-12-12T11:07:31Z",
+  "ok": true,
+  "problemi": [],
+  "avvisi": [
+    "Parlamento – II Commissione Giustizia: nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
+    "Parlamento – V Commissione Bilancio: nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
+    "Parlamento – VIII Commissione Ambiente: nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)"
   ],
-  "avvisi": [],
   "ultimaEdizione": "2026-12-11",
   "elaborate": [
     {
@@ -14,5 +16,5 @@
       "schede": 0
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/48963165754"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/48966231685"
 }
