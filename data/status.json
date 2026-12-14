@@ -1,15 +1,17 @@
 {
-  "ultimoControllo": "2026-12-14T19:11:16Z",
+  "ultimoControllo": "2026-12-14T20:11:26Z",
   "ultimoSuccesso": "2026-12-14T19:11:16Z",
-  "ok": true,
-  "problemi": [],
+  "ok": false,
+  "problemi": [
+    "Il passaggio «Novità dal Parlamento» è terminato con: errore."
+  ],
   "avvisi": [
-    "Parlamento – Dossier di Camera e Senato: HTTPError: HTTP Error 403: Forbidden",
-    "Parlamento – II Commissione Giustizia: HTTPError: HTTP Error 403: Forbidden",
-    "Parlamento – V Commissione Bilancio: HTTPError: HTTP Error 403: Forbidden",
-    "Parlamento – VI Commissione Finanze: HTTPError: HTTP Error 403: Forbidden",
-    "Parlamento – VIII Commissione Ambiente: HTTPError: HTTP Error 403: Forbidden",
-    "Parlamento – X Commissione Attività produttive: HTTPError: HTTP Error 403: Forbidden",
+    "Parlamento – Dossier di Camera e Senato: HTTPError: HTTP Error 503: Service Unavailable",
+    "Parlamento – II Commissione Giustizia: HTTPError: HTTP Error 503: Service Unavailable",
+    "Parlamento – V Commissione Bilancio: HTTPError: HTTP Error 503: Service Unavailable",
+    "Parlamento – VI Commissione Finanze: HTTPError: HTTP Error 503: Service Unavailable",
+    "Parlamento – VIII Commissione Ambiente: HTTPError: HTTP Error 503: Service Unavailable",
+    "Parlamento – X Commissione Attività produttive: HTTPError: HTTP Error 503: Service Unavailable",
     "Il feed RSS della Gazzetta non ha risposto: il numero dell'edizione è stato stimato."
   ],
   "ultimaEdizione": "2026-12-12",
@@ -20,5 +22,5 @@
       "schede": 0
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/49367222285"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/49379533156"
 }
