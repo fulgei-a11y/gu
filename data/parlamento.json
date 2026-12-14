@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-14T11:01:18Z",
+ "aggiornato": "2026-12-14T18:01:20Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-14T18:01:20Z",
+   "nuovi": 7
+  },
   {
    "quando": "2026-12-14T11:01:18Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-10T11:01:15Z",
    "nuovi": 8
-  },
-  {
-   "quando": "2026-12-10T08:07:49Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-14T11:01:18Z"
+   "ultimaLettura": "2026-12-14T18:01:20Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 904,
-   "ultimaLettura": "2026-12-14T11:01:18Z"
+   "trovati": 905,
+   "ultimaLettura": "2026-12-14T18:01:20Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-14T11:01:18Z"
+   "ultimaLettura": "2026-12-14T18:01:20Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-14T11:01:18Z"
+   "ultimaLettura": "2026-12-14T18:01:20Z"
   },
   {
    "id": "comm8",
@@ -162,18 +162,121 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1652,
-   "ultimaLettura": "2026-12-14T11:01:18Z"
+   "ultimaLettura": "2026-12-14T18:01:20Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
-   "trovati": 1729,
-   "ultimaLettura": "2026-12-14T11:01:18Z"
+   "trovati": 1730,
+   "ultimaLettura": "2026-12-14T18:01:20Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-acfc0bda452317",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "CGIL",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di rappresentanti di Federvini, di rappresentanti di CGIL, CISL, UIL e UGL, in videoconferenza, di rappresentanti di Confcommercio, in videoconferenza, e di rappresentanti di Confindustria Moda, in videoconferenza, nell'ambito dell'esame dello schema di decreto legislativo recante modifiche alla legge quadro per l'artigianato 8 agosto 1985, n. 443 (Atto 469)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-14",
+   "ora": "17:46",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.109045.14-12-2026-17-46-42.936.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "",
+   "visto": "2026-12-14T18:01:20Z"
+  },
+  {
+   "id": "c-26233da0c26b9b",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "A.G. 470 - Memoria Carlino e Silvestri",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di Guido Carlino, Presidente della Corte dei conti, e di Pio Silvestri, Procuratore generale della Corte dei conti, nell'ambito dello schema di decreto legislativo recante riorganizzazione e riordino delle funzioni della Corte dei conti (Atto n. 470)",
+   "seduta": "Seduta del 09/12/2026",
+   "data": "2026-12-14",
+   "ora": "13:09",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.108920.14-12-2026-13-09-20.891.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "A.G. 470",
+   "visto": "2026-12-14T18:01:20Z"
+  },
+  {
+   "id": "d-OCD18-24031",
+   "fonte": "dossier",
+   "organo": "Rapporti con l'Unione europea",
+   "materia": "",
+   "titolo": "Regolamento su appalti pubblici e concessioni (Public Procurement Act)",
+   "tipo": "",
+   "data": "2026-12-14",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24031/regolamento-appalti-pubblici-e-concessioni-public-procurement-act.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-14T18:01:20Z"
+  },
+  {
+   "id": "d-OCD18-23996",
+   "fonte": "dossier",
+   "organo": "Studi - Attività produttive",
+   "materia": "Economico",
+   "titolo": "Riordino delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico per l'installazione di strutture amovibili (dehors)",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-14",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23996/riordino-disposizioni-concernenti-concessione-spazi-e-aree-pubblici-interesse-culturale-o-paesaggistico-l-installazione-strutture.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-14T18:01:20Z"
+  },
+  {
+   "id": "d-OCD18-24015",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Schema di decreto legislativo recante codice delle relazioni internazionali",
+   "tipo": "",
+   "data": "2026-12-14",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24015/schema-decreto-legislativo-recante-codice-relazioni-internazionali.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-14T18:01:20Z"
+  },
+  {
+   "id": "d-OCD18-24016",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Schema di decreto legislativo recante disposizioni in materia di semplificazione, aggiornamento e riassetto del codice dell'amministrazione digitale",
+   "tipo": "",
+   "data": "2026-12-14",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24016/schema-decreto-legislativo-recante-disposizioni-materia-semplificazione-aggiornamento-e-riassetto-del-codice-amministrazione-digitale.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-14T18:01:20Z"
+  },
+  {
+   "id": "d-OCD18-23967",
+   "fonte": "dossier",
+   "organo": "Studi - Affari esteri",
+   "materia": "",
+   "titolo": "Codice delle relazioni internazionali",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-10",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23967/codice-relazioni-internazionali.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-14T18:01:20Z"
+  },
   {
    "id": "c-e1a99bfd8e2e92",
    "fonte": "commissione",
@@ -281,10 +384,10 @@
    "fonte": "dossier",
    "organo": "Studi - Trasporti",
    "materia": "",
-   "titolo": "Disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca - Edizione provvisoria",
+   "titolo": "Disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
    "tipo": "Schede di lettura",
    "data": "2026-12-10",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24019/disposizioni-urgenti-e-misure-sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca-edizione-provvisoria.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24019/disposizioni-urgenti-e-misure-sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca.html",
    "atto": "",
    "senato": true,
    "visto": "2026-12-10T18:01:37Z"
@@ -540,7 +643,7 @@
    "titolo": "Disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
    "tipo": "Elementi per l'esame in Assemblea",
    "data": "2026-12-09",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23890/disposizioni-urgenti-e-misure-sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23890/disposizioni-urgenti-e-misure-sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca-1.html",
    "atto": "",
    "senato": true,
    "visto": "2026-12-09T18:02:40Z"
