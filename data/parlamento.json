@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-15T08:08:15Z",
+ "aggiornato": "2026-12-15T13:44:40Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-15T13:44:40Z",
+   "nuovi": 2
+  },
   {
    "quando": "2026-12-15T08:08:15Z",
    "nuovi": 4
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-10T19:02:18Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-10T18:01:37Z",
-   "nuovi": 5
   }
  ],
  "fonti": [
@@ -128,52 +128,84 @@
    "id": "dossier",
    "nome": "Dossier di Camera e Senato",
    "url": "https://temi.camera.it/leg19/dossier.html",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-15T08:08:15Z"
+   "ok": true,
+   "trovati": 60,
+   "ultimaLettura": "2026-12-15T13:44:40Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-15T08:08:15Z"
+   "ok": true,
+   "trovati": 906,
+   "ultimaLettura": "2026-12-15T13:44:40Z"
   },
   {
    "id": "comm5",
    "nome": "V Commissione Bilancio",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-15T08:08:15Z"
+   "ok": true,
+   "trovati": 764,
+   "ultimaLettura": "2026-12-15T13:44:40Z"
   },
   {
    "id": "comm6",
    "nome": "VI Commissione Finanze",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-15T08:08:15Z"
+   "ok": true,
+   "trovati": 549,
+   "ultimaLettura": "2026-12-15T13:44:40Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-15T08:08:15Z"
+   "ok": true,
+   "trovati": 1652,
+   "ultimaLettura": "2026-12-15T13:44:40Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-15T08:08:15Z"
+   "ok": true,
+   "trovati": 1730,
+   "ultimaLettura": "2026-12-15T13:44:40Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-4b04cf637ae9f0",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C.3127 - Memoria avv. Vincenzo Pillitteri",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”, di Marco Gambardella, professore di diritto penale presso l’Università degli Studi di Roma “Sapienza”, Enrico Infante, Procuratore della Repubblica presso il Tribunale di Foggia, Stefano Pesci, Procuratore aggiunto della Repubblica presso il Tribunale di Roma e Vincenzo Pillitteri, avvocato",
+   "seduta": "Seduta del 15/12/2026",
+   "data": "2026-12-15",
+   "ora": "14:36",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109277.15-12-2026-14-36-57.474.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-15T13:44:40Z"
+  },
+  {
+   "id": "d-OCD18-23966",
+   "fonte": "dossier",
+   "organo": "Studi - Istituzioni",
+   "materia": "",
+   "titolo": "Disposizioni in materia di elettorato attivo e di tenuta e aggiornamento delle liste elettorali nonché in materia di commissione elettorale comunale e commissione elettorale circondariale",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-15",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23966/disposizioni-materia-elettorato-attivo-e-tenuta-e-aggiornamento-liste-elettorali-nonche-materia-commissione-elettorale-comunale-e.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-15T13:44:40Z"
+  },
   {
    "id": "d-OCD18-24032",
    "fonte": "dossier",
