@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-15T18:01:18Z",
+ "aggiornato": "2026-12-15T19:01:19Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-15T19:01:19Z",
+   "nuovi": 1
+  },
   {
    "quando": "2026-12-15T18:01:18Z",
    "nuovi": 2
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-11T10:00:01Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-11T09:37:45Z",
-   "nuovi": 1
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-15T18:01:18Z"
+   "ultimaLettura": "2026-12-15T19:01:19Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 906,
-   "ultimaLettura": "2026-12-15T18:01:18Z"
+   "trovati": 907,
+   "ultimaLettura": "2026-12-15T19:01:19Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-15T18:01:18Z"
+   "ultimaLettura": "2026-12-15T19:01:19Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-15T18:01:18Z"
+   "ultimaLettura": "2026-12-15T19:01:19Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1652,
-   "ultimaLettura": "2026-12-15T18:01:18Z"
+   "ultimaLettura": "2026-12-15T19:01:19Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,29 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1730,
-   "ultimaLettura": "2026-12-15T18:01:18Z"
+   "ultimaLettura": "2026-12-15T19:01:19Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-f9bd113efdee1d",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Memoria Associazione dei Componenti degli Organismi di Vigilanza (AODV)",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali di rappresentanti di Confapi, Legacoop, Confcooperative, Associazione dei Componenti degli Organismi di Vigilanza (AODV), nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”.",
+   "seduta": "Seduta del 15/12/2026",
+   "data": "2026-12-15",
+   "ora": "19:05",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109273.15-12-2026-19-05-08.477.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-15T19:01:19Z"
+  },
   {
    "id": "d-OCD18-24029",
    "fonte": "dossier",
