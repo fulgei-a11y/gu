@@ -1,13 +1,156 @@
 {
   "date": "2026-12-14",
   "giorno": "lunedì",
-  "updatedAt": "2026-12-14T20:02:19Z",
+  "updatedAt": "2026-12-15T08:07:59Z",
   "version": 2,
-  "stato": "non_disponibile",
-  "numero_gu": "",
-  "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "Edizione non ancora pubblicata o non raggiungibile al momento del controllo: verrà ricontrollata automaticamente."
+  "stato": "con_schede",
+  "numero_gu": "290",
+  "verificato": true,
+  "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-14&numeroGazzetta=290",
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/14/290/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 290 del 14 dicembre 2026 contiene un importante decreto legislativo in materia ambientale di recepimento della normativa UE sulla qualità dell'aria, oltre a decreti ministeriali economici e ambientali.",
+  "modello": "gemini-2.5-flash",
+  "schede": [
+    {
+      "codice_atto": "26G00247",
+      "titolo": "Attuazione della direttiva (UE) 2024/2881 sulla qualità dell'aria ambiente e per un'aria più pulita in Europa",
+      "riferimento": "DECRETO LEGISLATIVO 11 novembre 2026, n. 229",
+      "categoria": "Energia e Ambiente",
+      "iter": "In vigore dal 29/12/2026",
+      "contesto": "Il decreto dà attuazione alla direttiva (UE) 2024/2881 istituendo un quadro normativo unitario per la valutazione e la gestione della qualità dell'aria.",
+      "misure": [
+        "Art. 1: Fissa gli obiettivi di qualità dell'aria per prevenire o ridurre gli effetti nocivi sulla salute e sull'ambiente, stabilendo valori limite, livelli critici, soglie di informazione e allarme.",
+        "Art. 2: Definisce i termini tecnici in materia di aria ambiente, inquinanti, particolato (PM10, PM2,5), zone e indicatori di esposizione.",
+        "Art. 3: Istituisce presso il Ministero dell'ambiente e della sicurezza energetica il Coordinamento tra Stato, regioni, province autonome, UPI, ANCI e altri enti tecnici come ISPRA, ENEA e ISS."
+      ],
+      "chi_interessato": "Ministero dell'ambiente, regioni, province autonome, enti locali, ISPRA, ENEA, operatori economici e cittadini.",
+      "decorrenza": "29/12/2026",
+      "perche_conta": "Aggiorna la normativa italiana sulla qualità dell'aria in conformità ai più recenti standard europei e scientifici dell'OMS.",
+      "fonte_testo": "primo articolo",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26G00247/sg",
+      "vigore": "29/12/2026"
+    }
+  ],
+  "scartate": [
+    {
+      "codice_atto": "26A06443",
+      "materia": "Università e Ricerca",
+      "titolo": "DECRETO 19 ottobre 2026 - Ammissione al finanziamento e contestuale impegno delle attività di ricerca - CETPartnership Joint Call 2023",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06443/sg"
+    },
+    {
+      "codice_atto": "26A06444",
+      "materia": "Università e Ricerca",
+      "titolo": "DECRETO 19 ottobre 2026 - Ammissione al finanziamento e contestuale impegno delle attività di ricerca - European Partnership Water4all 2023",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06444/sg"
+    },
+    {
+      "codice_atto": "26A06445",
+      "materia": "Università e Ricerca",
+      "titolo": "DECRETO 23 ottobre 2026 - Ammissione al finanziamento e contestuale impegno delle attività di ricerca - European Partnership E4H JTC4 NanotechMec",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06445/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06486",
+      "categoria": "Energia e Ambiente",
+      "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 5 novembre 2026",
+      "sintesi": "Designazione di quattro zone speciali di conservazione (ZSC) della regione biogeografica mediterranea nella Regione Siciliana.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06486/sg"
+    },
+    {
+      "codice_atto": "26A06462",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 3 dicembre 2026",
+      "sintesi": "Modalità di pagamento dell'accisa su alcuni prodotti, relative alle immissioni in consumo avvenute dal 1° al 15 dicembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06462/sg"
+    },
+    {
+      "codice_atto": "26A06522",
+      "categoria": "Economico",
+      "titolo": "BANCA D'ITALIA - PROVVEDIMENTO 10 dicembre 2026",
+      "sintesi": "Transizione al nuovo regime delle succursali di banche di Stato terzo.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06522/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00247",
+      "titolo": "DECRETO LEGISLATIVO 11 novembre 2026, n. 229 Attuazione della direttiva (UE) 2024/2881 del Parlamento europeo e del Consiglio, del 23 ottobre 2024, relativa alla qualita' dell'aria ambiente e per un'aria piu' pulita in Europa.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26G00247/sg",
+      "tipo": "DECRETO LEGISLATIVO",
+      "vigore": "29/12/2026"
+    },
+    {
+      "codice": "26A06486",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 5 novembre 2026 Designazione di quattro zone speciali di conservazione (ZSC) della regione biogeografica mediterranea, insistenti nel territorio della Regione Siciliana.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06486/sg"
+    },
+    {
+      "codice": "26A06462",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 3 dicembre 2026 Modalita' di pagamento dell'accisa su alcuni prodotti, relative alle immissioni in consumo avvenute nel periodo dal 1° al 15 del mese di dicembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06462/sg"
+    },
+    {
+      "codice": "26A06443",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 ottobre 2026 Ammissione al finanziamento e contestuale impegno delle attivita' di ricerca - CETPartnership Joint Call 2023. (Decreto n. 463/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06443/sg"
+    },
+    {
+      "codice": "26A06444",
+      "titolo": "DECRETO 19 ottobre 2026 Ammissione al finanziamento e contestuale impegno delle attivita' di ricerca - European Partnership Water4all 2023 (W4A). (Decreto n. 459/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06444/sg"
+    },
+    {
+      "codice": "26A06445",
+      "titolo": "DECRETO 23 ottobre 2026 Ammissione al finanziamento e contestuale impegno delle attivita' di ricerca - European Partnership E4H JTC4 NanotechMec. (Decreto n. 472/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06445/sg"
+    },
+    {
+      "codice": "26A06487",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' AGENZIA ITALIANA DEL FARMACO - DETERMINA 2 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Brukinsa». (Determina n. 62/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06487/sg"
+    },
+    {
+      "codice": "26A06522",
+      "titolo": "BANCA D'ITALIA - PROVVEDIMENTO 10 dicembre 2026 Transizione al nuovo regime delle succursali di banche di Stato terzo.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06522/sg"
+    },
+    {
+      "codice": "26A06433",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Revoca dell'autorizzazione alla produzione di medicinali per uso umano rilasciata alla societa' Eurofins Biolab S.r.l., in Poggibonsi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06433/sg"
+    },
+    {
+      "codice": "26A06485",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Sitagliptin Grindeks».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06485/sg"
+    },
+    {
+      "codice": "26A06488",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'importazione parallela del medicinale per uso umano «Limpidex»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06488/sg"
+    },
+    {
+      "codice": "26A06489",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di apremilast, «Apremilast Cipla».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06489/sg"
+    },
+    {
+      "codice": "26A06490",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di tixocortolo-21-pivalato, «Tixocortolo-21-Pivalato Allergeaze».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06490/sg"
+    },
+    {
+      "codice": "26A06446",
+      "titolo": "MINISTERO DEGLI AFFARI ESTERI E DELLA COOPERAZIONE INTERNAZIONALE - COMUNICATO Limitazione delle funzioni del titolare del vice Consolato onorario in London (Ontario, Canada)",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06446/sg"
+    },
+    {
+      "codice": "26A06457",
+      "titolo": "COMUNICATO Cerimonia di presentazione di lettere credenziali",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26A06457/sg"
+    }
+  ]
 }

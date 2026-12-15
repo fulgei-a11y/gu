@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-14T18:01:20Z",
+ "aggiornato": "2026-12-15T08:08:15Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-15T08:08:15Z",
+   "nuovi": 4
+  },
   {
    "quando": "2026-12-14T18:01:20Z",
    "nuovi": 7
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-10T18:01:37Z",
    "nuovi": 5
-  },
-  {
-   "quando": "2026-12-10T11:01:15Z",
-   "nuovi": 8
   }
  ],
  "fonti": [
@@ -128,52 +128,104 @@
    "id": "dossier",
    "nome": "Dossier di Camera e Senato",
    "url": "https://temi.camera.it/leg19/dossier.html",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-14T18:01:20Z"
+   "ok": true,
+   "trovati": 60,
+   "ultimaLettura": "2026-12-15T08:08:15Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-14T18:01:20Z"
+   "ok": true,
+   "trovati": 905,
+   "ultimaLettura": "2026-12-15T08:08:15Z"
   },
   {
    "id": "comm5",
    "nome": "V Commissione Bilancio",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-14T18:01:20Z"
+   "ok": true,
+   "trovati": 764,
+   "ultimaLettura": "2026-12-15T08:08:15Z"
   },
   {
    "id": "comm6",
    "nome": "VI Commissione Finanze",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-14T18:01:20Z"
+   "ok": true,
+   "trovati": 549,
+   "ultimaLettura": "2026-12-15T08:08:15Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-14T18:01:20Z"
+   "ok": true,
+   "trovati": 1652,
+   "ultimaLettura": "2026-12-15T08:08:15Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-14T18:01:20Z"
+   "ok": true,
+   "trovati": 1730,
+   "ultimaLettura": "2026-12-15T08:08:15Z"
   }
  ],
  "voci": [
+  {
+   "id": "d-OCD18-24032",
+   "fonte": "dossier",
+   "organo": "Studi - Giustizia",
+   "materia": "Giustizia",
+   "titolo": "Disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-14",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24032/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-15T08:08:15Z"
+  },
+  {
+   "id": "d-OCD18-24024",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "DL 193-2026: Disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
+   "tipo": "",
+   "data": "2026-12-14",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24024/dl-193-2026-disposizioni-urgenti-e-misure-sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-15T08:08:15Z"
+  },
+  {
+   "id": "d-OCD18-24028",
+   "fonte": "dossier",
+   "organo": "Studi - Difesa",
+   "materia": "",
+   "titolo": "Programma pluriennale di A/R n. SMD 3/2026, relativo all'implementazione, potenziamento e aggiornamento di una capacità di Space Situational Awareness",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-14",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24028/programma-pluriennale-r-n-smd-3-2026-relativo-all-implementazione-potenziamento-e-aggiornamento-capacita-space-situational-awareness.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-15T08:08:15Z"
+  },
+  {
+   "id": "d-OCD18-23984",
+   "fonte": "dossier",
+   "organo": "Studi - Agricoltura",
+   "materia": "",
+   "titolo": "Introduzione di un sistema di rintracciabilità dell'origine delle carni bovine impiegate negli alimenti destinati alla somministrazione o alla vendita da asporto e obblighi di informazione nei riguardi del consumatore",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-14",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23984/introduzione-sistema-rintracciabilita-origine-carni-bovine-impiegate-negli-alimenti-destinati-alla-somministrazione-o-alla-vendita.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-15T08:08:15Z"
+  },
   {
    "id": "c-acfc0bda452317",
    "fonte": "commissione",
@@ -604,7 +656,7 @@
    "titolo": "Disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
    "tipo": "Elementi per la valutazione degli aspetti di legittimità costituzionale",
    "data": "2026-12-09",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24007/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-1.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24007/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-2.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-09T18:02:40Z"
@@ -617,7 +669,7 @@
    "titolo": "Disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
    "tipo": "Elementi per l'esame in Assemblea",
    "data": "2026-12-09",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24009/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24009/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-1.html",
    "atto": "",
    "senato": true,
    "visto": "2026-12-09T18:02:40Z"
@@ -843,7 +895,7 @@
    "titolo": "Disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
    "tipo": "Elementi per l'esame in Assemblea",
    "data": "2026-12-03",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23993/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-2.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23993/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-3.html",
    "atto": "",
    "senato": true,
    "visto": "2026-12-03T20:01:10Z"
