@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-16T09:08:24Z",
+ "aggiornato": "2026-12-16T11:01:11Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-16T11:01:11Z",
+   "nuovi": 1
+  },
   {
    "quando": "2026-12-16T09:08:24Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-12T09:13:17Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-11T20:01:17Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,50 +130,63 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-16T09:08:24Z"
+   "ultimaLettura": "2026-12-16T11:01:11Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "ok": true,
-   "trovati": 911,
+   "ok": false,
+   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
    "ultimaLettura": "2026-12-16T09:08:24Z"
   },
   {
    "id": "comm5",
    "nome": "V Commissione Bilancio",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "ok": true,
-   "trovati": 764,
+   "ok": false,
+   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
    "ultimaLettura": "2026-12-16T09:08:24Z"
   },
   {
    "id": "comm6",
    "nome": "VI Commissione Finanze",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
-   "ok": true,
-   "trovati": 549,
+   "ok": false,
+   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
    "ultimaLettura": "2026-12-16T09:08:24Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
-   "ok": true,
-   "trovati": 1652,
+   "ok": false,
+   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
    "ultimaLettura": "2026-12-16T09:08:24Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "ok": true,
-   "trovati": 1730,
+   "ok": false,
+   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
    "ultimaLettura": "2026-12-16T09:08:24Z"
   }
  ],
  "voci": [
+  {
+   "id": "d-OCD18-24039",
+   "fonte": "dossier",
+   "organo": "Studi - Attività produttive",
+   "materia": "Economico",
+   "titolo": "Disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-16",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24039/disposizioni-urgenti-riduzione-del-costo-energia-elettrica-e-del-gas.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-16T11:01:11Z"
+  },
   {
    "id": "c-16af9e0692351f",
    "fonte": "commissione",
