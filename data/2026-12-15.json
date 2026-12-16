@@ -1,14 +1,231 @@
 {
   "date": "2026-12-15",
   "giorno": "martedì",
-  "updatedAt": "2026-12-15T20:01:15Z",
+  "updatedAt": "2026-12-16T04:54:39Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "con_schede",
   "numero_gu": "291",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-15&numeroGazzetta=291",
-  "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/15/291/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 291 del 15 dicembre 2026 pubblica la legge di conversione del decreto-legge ex ILVA con relative modifiche e il testo coordinato, un decreto legislativo sui vigili del fuoco in supplemento ordinario, oltre a vari decreti ministeriali, ordinanze sui termovalorizzatori e determinazioni AIFA.",
+  "modello": "gemini-2.5-flash",
+  "schede": [
+    {
+      "codice_atto": "26G00248",
+      "titolo": "Conversione in legge del DL ex ILVA e rilancio industriale",
+      "riferimento": "LEGGE 14 dicembre 2026, n. 230",
+      "categoria": "Economico",
+      "iter": "In vigore dal 16/12/2026",
+      "contesto": "Conversione in legge con modificazioni del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio.",
+      "misure": [
+        "Art. 1 (modifiche in sede di conversione): inseriti chiarimenti sulla perimetrazione dell'indotto tramite certificazione dei commissari straordinari, obbligo di informativa alla regione, possibilità per i lavoratori di rivolgersi ai centri per l'impiego per il supporto al SIISL e aggiornamento dei fondi di copertura.",
+        "Art. 5 (modifiche): previsione del supporto tecnico-operativo di Invitalia, ridefinizione delle aree di intervento nel territorio di Taranto e provincia, e promozione di accordi per lo sviluppo territoriale da parte del Commissario straordinario.",
+        "Art. 6 (modifiche): impegno delle imprese ad assumere in via prioritaria, compatibilmente con le professionalità, i lavoratori di ILVA S.p.A. e Acciaierie d'Italia S.p.A.",
+        "Art. 7 (modifiche): intesa con la regione Puglia per i decreti interministeriali.",
+        "Art. 9 (modifiche): incremento a 2 milioni di euro annui a decorrere dal 2027 per gli interventi."
+      ],
+      "chi_interessato": "Lavoratori dipendenti delle imprese dell'indotto di stabilimenti di interesse strategico nazionale, lavoratori di Adi Servizi Marittimi in amministrazione straordinaria, imprese e enti territoriali di Taranto.",
+      "decorrenza": "16/12/2026",
+      "perche_conta": "Ridefinisce gli ammortizzatori sociali e le tutele per i lavoratori dell'indotto ex ILVA e potenzia gli strumenti per il rilancio industriale e ambientale del territorio di Taranto.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/sg",
+      "vigore": "16/12/2026"
+    },
+    {
+      "codice_atto": "26G00251",
+      "titolo": "Disciplina del personale del Corpo nazionale dei vigili del fuoco",
+      "riferimento": "DECRETO LEGISLATIVO 15 dicembre 2026, n. 231",
+      "categoria": "Economico",
+      "iter": "In vigore dal 30/12/2026",
+      "contesto": "Pubblicato in Supplemento Ordinario n. 45/L, reca la disciplina in materia di funzioni, compiti e rapporto di impiego del personale del Corpo nazionale dei vigili del fuoco.",
+      "misure": [
+        "Definizione organica delle funzioni, dei compiti e del rapporto di impiego del personale del Corpo nazionale dei vigili del fuoco."
+      ],
+      "chi_interessato": "Personale del Corpo nazionale dei vigili del fuoco, Ministero dell'Interno, pubblica amministrazione.",
+      "decorrenza": "30/12/2026",
+      "perche_conta": "Riforma e riordina lo stato giuridico e le funzioni del personale dei vigili del fuoco.",
+      "fonte_testo": "solo titolo",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00251/sg",
+      "vigore": "30/12/2026"
+    }
+  ],
+  "scartate": [
+    {
+      "codice_atto": "26A06491",
+      "materia": "Agricoltura",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 9 dicembre 2026 Rinnovo e modifica del decreto 1° giugno 2022 concernente il rinnovo dell'autorizzazione al laboratorio INNOVHUB - Stazioni sperimentali per l'industria S.r.l. - Area SSOG, in Milano, al rilascio dei certificati di analisi nel settore oleicolo.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06491/sg"
+    },
+    {
+      "codice_atto": "26A06447",
+      "materia": "Università e Ricerca",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 29 ottobre 2026 Ammissione al finanziamento e contestuale impegno delle attivita' di ricerca European Partnership - EP PerMed 2024.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06447/sg"
+    },
+    {
+      "codice_atto": "26A06448",
+      "materia": "Università e Ricerca",
+      "titolo": "DECRETO 19 ottobre 2026 Ammissione al finanziamento e contestuale impegno delle attivita' di ricerca European Partnership - Biodiversa + Call 2023.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06448/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06595",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 14 dicembre 2026",
+      "sintesi": "Determinazione del saggio degli interessi legali per l'anno 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06595/sg"
+    },
+    {
+      "codice_atto": "26A06521",
+      "categoria": "Energia e Ambiente",
+      "titolo": "ORDINANZA 5 dicembre 2026, n. 3/2026",
+      "sintesi": "Realizzazione del termovalorizzatore di Palermo e del termovalorizzatore di Catania con esercizio dei poteri derogatori ai fini dell'approvazione del PFTE e ulteriori deroghe.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06521/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00248",
+      "titolo": "LEGGE 14 dicembre 2026, n. 230 Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/sg",
+      "tipo": "LEGGE",
+      "vigore": "16/12/2026"
+    },
+    {
+      "codice": "26A06491",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 9 dicembre 2026 Rinnovo e modifica del decreto 1° giugno 2022, prot. 3 giugno 2022 concernente il rinnovo dell'autorizzazione al laboratorio INNOVHUB - Stazioni sperimentali per l'industria S.r.l. - Area SSOG, in Milano, al rilascio dei certificati di analisi nel settore oleicolo.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06491/sg"
+    },
+    {
+      "codice": "26A06595",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 14 dicembre 2026 Determinazione del saggio degli interessi legali per l'anno 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06595/sg"
+    },
+    {
+      "codice": "26A06447",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 29 ottobre 2026 Ammissione al finanziamento e contestuale impegno delle attivita' di ricerca European Partnership - EP PerMed 2024. (Decreto n. 482/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06447/sg"
+    },
+    {
+      "codice": "26A06448",
+      "titolo": "DECRETO 19 ottobre 2026 Ammissione al finanziamento e contestuale impegno delle attivita' di ricerca European Partnership - Biodiversa + Call 2023. (Decreto n. 475/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06448/sg"
+    },
+    {
+      "codice": "26A06521",
+      "titolo": "ORDINANZA 5 dicembre 2026 Realizzazione del termovalorizzatore di Palermo e realizzazione del termovalorizzatore di Catania. Esercizio dei poteri derogatori ai fini dell'approvazione del PFTE. Ulteriori deroghe. (Ordinanza n. 3/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06521/sg"
+    },
+    {
+      "codice": "26A06493",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' AGENZIA ITALIANA DEL FARMACO - DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Adcetris». (Determina n. 63/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06493/sg"
+    },
+    {
+      "codice": "26A06494",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Giotrif». (Determina n. 64/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06494/sg"
+    },
+    {
+      "codice": "26A06495",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Imfinzi». (Determina n. 65/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06495/sg"
+    },
+    {
+      "codice": "26A06496",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Keytruda». (Determina n. 66/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06496/sg"
+    },
+    {
+      "codice": "26A06497",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Opdivo». (Determina n. 67/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06497/sg"
+    },
+    {
+      "codice": "26A06498",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Yervoy». (Determina n. 68/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06498/sg"
+    },
+    {
+      "codice": "26A06499",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Tafinlar». (Determina n. 69/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06499/sg"
+    },
+    {
+      "codice": "26A06500",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Mekinist». (Determina n. 70/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06500/sg"
+    },
+    {
+      "codice": "26A06560",
+      "titolo": "TESTI COORDINATI E AGGIORNATI TESTO COORDINATO DEL - DECRETO-LEGGE 16 ottobre 2026, n. 185 Testo del decreto-legge 16 ottobre 2026, n. 185 (in Gazzetta Ufficiale - Serie generale - n. 241 del 16 ottobre 2026), coordinato con la legge di conversione 14 dicembre 2026, n. 230 (in questa stessa Gazzetta Ufficiale alla pag. 1), recante: «Misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06560/sg",
+      "tipo": "DECRETO-LEGGE"
+    },
+    {
+      "codice": "26A06449",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'importazione parallela del medicinale per uso umano «Benzac»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06449/sg"
+    },
+    {
+      "codice": "26A06450",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Cabazitaxel Tillomed».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06450/sg"
+    },
+    {
+      "codice": "26A06451",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Effimia»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06451/sg"
+    },
+    {
+      "codice": "26A06452",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Congescor»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06452/sg"
+    },
+    {
+      "codice": "26A06547",
+      "titolo": "COMUNICATO Avviso di pubblicazione di provvedimenti di classificazione e rimborsabilita', ed atti correlati, di specialita' medicinali sul portale «TrovaNormeFarmaco».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06547/sg"
+    },
+    {
+      "codice": "26A06545",
+      "titolo": "AUTORITA' NAZIONALE ANTICORRUZIONE - COMUNICATO Aggiornamento delle Linee guida n. 1 in tema di divieto di pantouflage",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06545/sg"
+    },
+    {
+      "codice": "26A06548",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 1° dicembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06548/sg"
+    },
+    {
+      "codice": "26A06549",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 2 dicembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06549/sg"
+    },
+    {
+      "codice": "26A06550",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 3 dicembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06550/sg"
+    },
+    {
+      "codice": "26A06551",
+      "titolo": "COMUNICATO Cambi di riferimento rilevati a titolo indicativo del giorno 4 dicembre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06551/sg"
+    },
+    {
+      "codice": "26A06492",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO Avviso pubblico per la selezione di iniziative imprenditoriali nel territorio del Comune di Brindisi e nei comuni della Provincia di Brindisi tramite ricorso al regime di aiuto di cui alla legge n. 181/1989.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06492/sg"
+    },
+    {
+      "codice": "26G00251",
+      "titolo": "SUPPLEMENTI ORDINARI - DECRETO LEGISLATIVO 15 dicembre 2026, n. 231 Disciplina in materia di funzioni, compiti e rapporto di impiego del personale del Corpo nazionale dei vigili del fuoco.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00251/sg",
+      "tipo": "DECRETO LEGISLATIVO",
+      "vigore": "30/12/2026"
+    }
+  ]
 }

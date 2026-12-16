@@ -1,23 +1,7 @@
 {
-  "generato": "2026-12-15T20:09:28Z",
-  "oggi": "2026-12-15",
+  "generato": "2026-12-16T04:56:34Z",
+  "oggi": "2026-12-16",
   "decreti_legge": [
-    {
-      "numero": 185,
-      "anno": 2026,
-      "data_dl": "2026-10-16",
-      "riferimento": "Decreto-legge 16 ottobre 2026, n. 185",
-      "titolo": "Misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
-      "pubblicazione": "2026-10-16",
-      "numero_gu": "241",
-      "vigore": "2026-10-17",
-      "scadenza": "2026-12-15",
-      "categoria": "Economico",
-      "scheda": 0,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/16/26G00208/sg",
-      "stato": "in_conversione",
-      "giorni_mancanti": 0
-    },
     {
       "numero": 190,
       "anno": 2026,
@@ -32,7 +16,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/22/26G00214/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 6
+      "giorni_mancanti": 5
     },
     {
       "numero": 193,
@@ -48,7 +32,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 7
+      "giorni_mancanti": 6
     },
     {
       "numero": 200,
@@ -64,7 +48,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/06/26G00223/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 21
+      "giorni_mancanti": 20
     },
     {
       "numero": 205,
@@ -80,7 +64,7 @@
       "scheda": 1,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 26
+      "giorni_mancanti": 25
     },
     {
       "numero": 207,
@@ -96,7 +80,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/13/26G00227/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 28
+      "giorni_mancanti": 27
     },
     {
       "numero": 220,
@@ -112,7 +96,29 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 45
+      "giorni_mancanti": 44
+    },
+    {
+      "numero": 185,
+      "anno": 2026,
+      "data_dl": "2026-10-16",
+      "riferimento": "Decreto-legge 16 ottobre 2026, n. 185",
+      "titolo": "Misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
+      "pubblicazione": "2026-10-16",
+      "numero_gu": "241",
+      "vigore": "2026-10-17",
+      "scadenza": "2026-12-15",
+      "categoria": "Economico",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/16/26G00208/sg",
+      "stato": "convertito",
+      "conversione": {
+        "legge": "LEGGE 14 dicembre 2026, n. 230",
+        "data_gu": "2026-12-15",
+        "numero_gu": "291",
+        "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/sg"
+      },
+      "giorni_mancanti": -1
     },
     {
       "numero": 177,
@@ -134,7 +140,7 @@
         "numero_gu": "280",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg"
       },
-      "giorni_mancanti": -8
+      "giorni_mancanti": -9
     },
     {
       "numero": 170,
@@ -156,7 +162,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg"
       },
-      "giorni_mancanti": -16
+      "giorni_mancanti": -17
     },
     {
       "numero": 168,
@@ -179,7 +185,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg"
       },
-      "giorni_mancanti": -17
+      "giorni_mancanti": -18
     },
     {
       "numero": 167,
@@ -202,7 +208,7 @@
         "numero_gu": "271",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/20/26G00232/sg"
       },
-      "giorni_mancanti": -18
+      "giorni_mancanti": -19
     },
     {
       "numero": 162,
@@ -225,7 +231,7 @@
         "numero_gu": "267",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/16/26G00226/sg"
       },
-      "giorni_mancanti": -29
+      "giorni_mancanti": -30
     },
     {
       "numero": 157,
@@ -248,7 +254,7 @@
         "numero_gu": "261",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/09/26G00222/sg"
       },
-      "giorni_mancanti": -36
+      "giorni_mancanti": -37
     },
     {
       "numero": 154,
@@ -271,7 +277,7 @@
         "numero_gu": "249",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/26/26G00212/sg"
       },
-      "giorni_mancanti": -49
+      "giorni_mancanti": -50
     },
     {
       "numero": 153,
@@ -314,7 +320,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00193/sg"
       },
-      "giorni_mancanti": -70
+      "giorni_mancanti": -71
     },
     {
       "numero": 144,
@@ -337,7 +343,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00194/sg"
       },
-      "giorni_mancanti": -70
+      "giorni_mancanti": -71
     },
     {
       "numero": 139,
@@ -506,6 +512,15 @@
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/24/26G00235/sg"
     },
     {
+      "data": "2026-12-16",
+      "riferimento": "LEGGE 14 dicembre 2026, n. 230",
+      "titolo": "Conversione in legge del DL ex ILVA e rilancio industriale",
+      "categoria": "Economico",
+      "edizione": "2026-12-15",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/sg"
+    },
+    {
       "data": "2026-12-17",
       "riferimento": "LEGGE 18 novembre 2026, n. 222",
       "titolo": "Istituzione di spazi adibiti all'allattamento e alla cura dei neonati presso istituti e luoghi della cultura",
@@ -540,6 +555,15 @@
       "edizione": "2026-12-14",
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26G00247/sg"
+    },
+    {
+      "data": "2026-12-30",
+      "riferimento": "DECRETO LEGISLATIVO 15 dicembre 2026, n. 231",
+      "titolo": "Disciplina del personale del Corpo nazionale dei vigili del fuoco",
+      "categoria": "Economico",
+      "edizione": "2026-12-15",
+      "scheda": 1,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00251/sg"
     }
   ]
 }

@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-16",
+    "giorno": "mercoledì",
+    "numero_gu": "292",
+    "stato": "non_disponibile",
+    "schede": 0,
+    "updatedAt": "2026-12-16T04:54:08Z"
+  },
+  {
     "date": "2026-12-15",
     "giorno": "martedì",
     "numero_gu": "291",
-    "stato": "non_disponibile",
-    "schede": 0,
-    "updatedAt": "2026-12-15T20:01:15Z"
+    "stato": "con_schede",
+    "schede": 2,
+    "updatedAt": "2026-12-16T04:54:39Z"
   },
   {
     "date": "2026-12-14",
