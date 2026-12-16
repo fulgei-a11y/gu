@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-16T08:23:58Z",
+ "aggiornato": "2026-12-16T08:54:35Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-16T08:54:35Z",
+   "nuovi": 4
+  },
   {
    "quando": "2026-12-16T08:23:58Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-11T19:01:25Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-11T18:01:14Z",
-   "nuovi": 2
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-16T08:23:58Z"
+   "ultimaLettura": "2026-12-16T08:54:35Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 907,
-   "ultimaLettura": "2026-12-16T08:23:58Z"
+   "trovati": 911,
+   "ultimaLettura": "2026-12-16T08:54:35Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-16T08:23:58Z"
+   "ultimaLettura": "2026-12-16T08:54:35Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-16T08:23:58Z"
+   "ultimaLettura": "2026-12-16T08:54:35Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1652,
-   "ultimaLettura": "2026-12-16T08:23:58Z"
+   "ultimaLettura": "2026-12-16T08:54:35Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,86 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1730,
-   "ultimaLettura": "2026-12-16T08:23:58Z"
+   "ultimaLettura": "2026-12-16T08:54:35Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-16af9e0692351f",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 Memoria Astorina Marino",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali di Pierpaolo Astorina Marino, professore di diritto penale presso l’Università degli Studi di Bergamo, Maria Bruccoleri, avvocato, Lorenzo Meazza, avvocato, Michele Pansarella, avvocato, di rappresentanti dell’Associazione italiana giovani avvocati (AIGA) e di rappresentanti dell’Unione camere penali italiane (UCPI), nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”",
+   "seduta": "Seduta del 16/12/2026",
+   "data": "2026-12-16",
+   "ora": "09:34",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109360.16-12-2026-09-34-32.065.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-16T08:54:35Z"
+  },
+  {
+   "id": "c-6ac4044e5c7d27",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 Memoria UCPI",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali di Pierpaolo Astorina Marino, professore di diritto penale presso l’Università degli Studi di Bergamo, Maria Bruccoleri, avvocato, Lorenzo Meazza, avvocato, Michele Pansarella, avvocato, di rappresentanti dell’Associazione italiana giovani avvocati (AIGA) e di rappresentanti dell’Unione camere penali italiane (UCPI), nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”",
+   "seduta": "Seduta del 16/12/2026",
+   "data": "2026-12-16",
+   "ora": "09:34",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109360.16-12-2026-09-34-32.097.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-16T08:54:35Z"
+  },
+  {
+   "id": "c-917b3b5d92386c",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 Memoria Lorenzo Meazza",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali di Pierpaolo Astorina Marino, professore di diritto penale presso l’Università degli Studi di Bergamo, Maria Bruccoleri, avvocato, Lorenzo Meazza, avvocato, Michele Pansarella, avvocato, di rappresentanti dell’Associazione italiana giovani avvocati (AIGA) e di rappresentanti dell’Unione camere penali italiane (UCPI), nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”",
+   "seduta": "Seduta del 16/12/2026",
+   "data": "2026-12-16",
+   "ora": "09:34",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109360.16-12-2026-09-34-32.115.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-16T08:54:35Z"
+  },
+  {
+   "id": "c-d806c40a17d0e8",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 Memoria Michele Pansarella",
+   "tipo": "Memoria",
+   "contesto": "Audizioni informali di Pierpaolo Astorina Marino, professore di diritto penale presso l’Università degli Studi di Bergamo, Maria Bruccoleri, avvocato, Lorenzo Meazza, avvocato, Michele Pansarella, avvocato, di rappresentanti dell’Associazione italiana giovani avvocati (AIGA) e di rappresentanti dell’Unione camere penali italiane (UCPI), nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”",
+   "seduta": "Seduta del 16/12/2026",
+   "data": "2026-12-16",
+   "ora": "09:34",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109360.16-12-2026-09-34-32.137.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-16T08:54:35Z"
+  },
   {
    "id": "d-OCD18-24038",
    "fonte": "dossier",
