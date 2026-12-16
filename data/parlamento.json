@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-16T11:01:11Z",
+ "aggiornato": "2026-12-16T19:01:19Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-16T19:01:19Z",
+   "nuovi": 15
+  },
   {
    "quando": "2026-12-16T11:01:11Z",
    "nuovi": 1
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-12T10:02:36Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-12T09:13:17Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -128,52 +128,313 @@
    "id": "dossier",
    "nome": "Dossier di Camera e Senato",
    "url": "https://temi.camera.it/leg19/dossier.html",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-16T11:01:11Z"
+   "ok": true,
+   "trovati": 60,
+   "ultimaLettura": "2026-12-16T19:01:19Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-16T09:08:24Z"
+   "ok": true,
+   "trovati": 917,
+   "ultimaLettura": "2026-12-16T19:01:19Z"
   },
   {
    "id": "comm5",
    "nome": "V Commissione Bilancio",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-16T09:08:24Z"
+   "ok": true,
+   "trovati": 764,
+   "ultimaLettura": "2026-12-16T19:01:19Z"
   },
   {
    "id": "comm6",
    "nome": "VI Commissione Finanze",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-16T09:08:24Z"
+   "ok": true,
+   "trovati": 549,
+   "ultimaLettura": "2026-12-16T19:01:19Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-16T09:08:24Z"
+   "ok": true,
+   "trovati": 1654,
+   "ultimaLettura": "2026-12-16T19:01:19Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-16T09:08:24Z"
+   "ok": true,
+   "trovati": 1733,
+   "ultimaLettura": "2026-12-16T19:01:19Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-67b000034a8cef",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Federalberghi",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-16",
+   "ora": "18:19",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.16-12-2026-18-19-45.796.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "c-45d88e32295edb",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Confesercenti",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-16",
+   "ora": "17:15",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.16-12-2026-17-15-03.354.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "c-e1feeec97c288d",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Associazione nazionale comuni italiani (ANCI)",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-16",
+   "ora": "15:54",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.16-12-2026-15-54-35.717.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "c-d1499bb607d4b9",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Memoria Legacoop",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti di Confapi, di Legacoop, di Confcooperative e dell'Associazione dei Componenti degli Organismi di Vigilanza (AODV), nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
+   "seduta": "Seduta del 15/12/2026",
+   "data": "2026-12-16",
+   "ora": "15:28",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109273.16-12-2026-15-28-00.607.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "c-d9e87b267b0190",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Memoria Confapi",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti di Confapi, di Legacoop, di Confcooperative e dell'Associazione dei Componenti degli Organismi di Vigilanza (AODV), nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
+   "seduta": "Seduta del 15/12/2026",
+   "data": "2026-12-16",
+   "ora": "15:28",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109273.16-12-2026-15-28-00.632.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "c-286f4b8b87feeb",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Memoria Confindustria",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”, di rappresentanti di Confindustria",
+   "seduta": "Seduta del 16/12/2026",
+   "data": "2026-12-16",
+   "ora": "15:25",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109515.16-12-2026-15-25-58.431.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "c-56fb83dafe595a",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Memoria CGIL",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”, di rappresentanti di CGIL",
+   "seduta": "Seduta del 16/12/2026",
+   "data": "2026-12-16",
+   "ora": "15:22",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109509.16-12-2026-15-22-09.859.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "c-cad0792e1064ff",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "Coldiretti",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di rappresentanti di Coldiretti, in videoconferenza, di rappresentanti della Confederazione nazionale dell’artigianato e della piccola e media impresa (CNA) e di Confartigianato imprese, di rappresentanti del CNR, di rappresentanti dell’Autorità di bacino distrettuale dell'Appennino Settentrionale, in videoconferenza, di rappresentanti dell’Autorità di bacino distrettuale delle Alpi Orientali, in videoconferenza, di rappresentanti dell’Istituto superiore per la protezione e la ricerca ambientale (ISPRA), nell’ambito dell’esame dello schema di decreto legislativo recante rif",
+   "seduta": "Seduta del 16/12/2026",
+   "data": "2026-12-16",
+   "ora": "15:15",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.109492.16-12-2026-15-15-54.864.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "c-61919bf6d98d66",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "Autorità di bacino distrettuale dell’Appennino Settentrionale",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di rappresentanti di Coldiretti, in videoconferenza, di rappresentanti della Confederazione nazionale dell’artigianato e della piccola e media impresa (CNA) e di Confartigianato imprese, di rappresentanti del CNR, di rappresentanti dell’Autorità di bacino distrettuale dell'Appennino Settentrionale, in videoconferenza, di rappresentanti dell’Autorità di bacino distrettuale delle Alpi Orientali, in videoconferenza, di rappresentanti dell’Istituto superiore per la protezione e la ricerca ambientale (ISPRA), nell’ambito dell’esame dello schema di decreto legislativo recante rif",
+   "seduta": "Seduta del 16/12/2026",
+   "data": "2026-12-16",
+   "ora": "15:15",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.109492.16-12-2026-15-15-54.885.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "c-d8ee91aef8f883",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Memoria CONFAPI",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di Enrico Infante, procuratore della Repubblica presso il tribunale di Foggia, in videoconferenza, di Marco Gambardella, professore di diritto penale presso l'Università degli Studi di Roma «Sapienza», di Stefano Pesci, procuratore aggiunto della Repubblica presso il tribunale di Roma, in videoconferenza, e di Vincenzo Pillitteri, avvocato, nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
+   "seduta": "Seduta del 15/12/2026",
+   "data": "2026-12-16",
+   "ora": "12:11",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109277.16-12-2026-12-11-04.495.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "c-5b2103ec300f3a",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Contributo scritto Sicignano",
+   "tipo": "Contributo scritto",
+   "contesto": "A.C. 3127-2952 - \"Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231\" (3127)",
+   "seduta": "",
+   "data": "2026-12-16",
+   "ora": "12:04",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Progettodilegge/leg19.com02.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.106780.16-12-2026-12-04-31.540.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "d-OCD18-24040",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Schema di decreto legislativo recante codice per le disabilità",
+   "tipo": "",
+   "data": "2026-12-16",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24040/schema-decreto-legislativo-recante-codice-disabilita.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "d-OCD18-24042",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Schema di decreto legislativo recante disposizioni in materia di elettorato attivo e di tenuta e aggiornamento delle liste elettorali nonché in materia di commissione elettorale comunale e commissione elettorale circondariale",
+   "tipo": "",
+   "data": "2026-12-16",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24042/schema-decreto-legislativo-recante-disposizioni-materia-elettorato-attivo-e-tenuta-e-aggiornamento-liste-elettorali-nonche-materia.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "d-OCD18-24044",
+   "fonte": "dossier",
+   "organo": "Studi - Osservatorio legislativo e parlamentare",
+   "materia": "",
+   "titolo": "Legge di delegazione europea 2026",
+   "tipo": "Elementi per l'esame in Assemblea",
+   "data": "2026-12-16",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24044/legge-delegazione-europea-2026.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-16T19:01:19Z"
+  },
+  {
+   "id": "d-OCD18-24035",
+   "fonte": "dossier",
+   "organo": "Rapporti con l'Unione europea",
+   "materia": "",
+   "titolo": "Elementi per la verifica di sussidiarietà - Il pacchetto sulla tutela dei consumatori",
+   "tipo": "",
+   "data": "2026-12-15",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24035/elementi-verifica-sussidiarieta-pacchetto-sulla-tutela-consumatori.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-16T19:01:19Z"
+  },
   {
    "id": "d-OCD18-24039",
    "fonte": "dossier",
@@ -286,7 +547,7 @@
    "materia": "Giustizia",
    "titolo": "C. 3127 - Memoria Associazione dei Componenti degli Organismi di Vigilanza (AODV)",
    "tipo": "Memoria",
-   "contesto": "Audizioni informali di rappresentanti di Confapi, Legacoop, Confcooperative, Associazione dei Componenti degli Organismi di Vigilanza (AODV), nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”.",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti di Confapi, di Legacoop, di Confcooperative e dell'Associazione dei Componenti degli Organismi di Vigilanza (AODV), nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
    "seduta": "Seduta del 15/12/2026",
    "data": "2026-12-15",
    "ora": "19:05",
@@ -331,7 +592,7 @@
    "materia": "Giustizia",
    "titolo": "C.3127 - Memoria avv. Vincenzo Pillitteri",
    "tipo": "Memoria",
-   "contesto": "Audizioni informali nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”, di Marco Gambardella, professore di diritto penale presso l’Università degli Studi di Roma “Sapienza”, Enrico Infante, Procuratore della Repubblica presso il Tribunale di Foggia, Stefano Pesci, Procuratore aggiunto della Repubblica presso il Tribunale di Roma e Vincenzo Pillitteri, avvocato",
+   "contesto": "Audizione informale di Enrico Infante, procuratore della Repubblica presso il tribunale di Foggia, in videoconferenza, di Marco Gambardella, professore di diritto penale presso l'Università degli Studi di Roma «Sapienza», di Stefano Pesci, procuratore aggiunto della Repubblica presso il tribunale di Roma, in videoconferenza, e di Vincenzo Pillitteri, avvocato, nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
    "seduta": "Seduta del 15/12/2026",
    "data": "2026-12-15",
    "ora": "14:36",
@@ -11570,172 +11831,6 @@
    "data": "2026-09-11",
    "ora": "10:43",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.99601.11-09-2026-10-43-43.091.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-879394e118a30f",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Memoria Confagricoltura",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, in videoconferenza, di rappresentanti di Coldiretti, Confagricoltura e CIA-Agricoltori italiani, nell'ambito dell'esame del disegno di legge C. 3083, di conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile",
-   "seduta": "Seduta del 08/09/2026",
-   "data": "2026-09-11",
-   "ora": "09:58",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.99522.11-09-2026-09-58-03.175.docx",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-a2c37994f8522c",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Memoria Unitaria CNI, CNAPPC e CNGeGL",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti del Consiglio nazionale geometri e geometri laureati, del Consiglio nazionale architetti, pianificatori, paesaggisti e conservatori e del Consiglio nazionale degli ingegneri, in videoconferenza, nell'ambito dell'esame del disegno di legge C. 3083, di conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile",
-   "seduta": "Seduta del 08/09/2026",
-   "data": "2026-09-11",
-   "ora": "09:11",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.99554.11-09-2026-09-11-53.730.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-81a9d830e87657",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "Banca Monte dei Paschi di Siena",
-   "tipo": "Memoria",
-   "contesto": "Indagine conoscitiva sulla capacità competitiva del sistema Italia, sulle dinamiche del PIL nel periodo 1992-2025 in rapporto alla media UE e sulle leve di intervento sui settori produttivi per sostenere la crescita economica. Audizione, in videoconferenza, di Luca Mannucci, responsabile consulenza e gestione patrimoniale di Banca Monte dei Paschi di Siena S.p.A., e Fabio Noacco, responsabile strategie macroeconomiche Mediobanca – Gruppo Monte dei Paschi di Siena S.p.A.",
-   "seduta": "Seduta del 10/09/2026",
-   "data": "2026-09-10",
-   "ora": "14:41",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.99801.10-09-2026-14-41-43.907.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-31f5e0e84c4562",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "Assicurazioni Generali S.p.A.",
-   "tipo": "Memoria",
-   "contesto": "Indagine conoscitiva sulla capacità competitiva del sistema Italia, sulle dinamiche del PIL nel periodo 1992-2025 in rapporto alla media UE e sulle leve di intervento sui settori produttivi per sostenere la crescita economica. Audizione di Massimo Di Tria, responsabile investimenti Country Italia di Assicurazioni Generali S.p.A.",
-   "seduta": "Seduta del 10/09/2026",
-   "data": "2026-09-10",
-   "ora": "12:49",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100099.10-09-2026-12-49-00.082.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-c3ece1bd057568",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Documento Conferenza delle regioni",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, in videoconferenza, nell'ambito dell'esame del disegno di legge C. 3083, di conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile, di rappresentanti della Conferenza delle regioni e delle province autonome",
-   "seduta": "Seduta del 09/09/2026",
-   "data": "2026-09-10",
-   "ora": "12:47",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.99593.10-09-2026-12-47-45.989.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-153ec759795254",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Memoria CGIL",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, nell'ambito dell'esame del disegno di legge C. 3083, di conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile, di rappresentanti di CGIL, CISL e UIL, di rappresentanti di UGL, in videoconferenza, di rappresentanti di CISAL e USB e di rappresentanti di Gilda degli insegnanti, in videoconferenza",
-   "seduta": "Seduta del 09/09/2026",
-   "data": "2026-09-10",
-   "ora": "12:07",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.99629.10-09-2026-12-07-49.533.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-b8987e62caf897",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "UGL",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, nell'ambito dell'esame del disegno di legge C. 3083, di conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile, di rappresentanti di CGIL, CISL e UIL, di rappresentanti di UGL, in videoconferenza, di rappresentanti di CISAL e USB e di rappresentanti di Gilda degli insegnanti, in videoconferenza",
-   "seduta": "Seduta del 09/09/2026",
-   "data": "2026-09-10",
-   "ora": "11:23",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.99629.10-09-2026-11-23-11.865.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-9c445c72c2429f",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Memoria Salutequità",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti di Salutequitá, nell'ambito dell'esame del disegno di legge C. 3083, di conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile",
-   "seduta": "Seduta del 08/09/2026",
-   "data": "2026-09-10",
-   "ora": "10:50",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.99547.10-09-2026-10-50-18.041.pdf",
    "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "atto": "C. 3083",
    "visto": "2026-10-10T14:59:48Z",
