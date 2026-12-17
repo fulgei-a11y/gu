@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-17T11:01:15Z",
+ "aggiornato": "2026-12-17T17:00:00Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-17T17:00:00Z",
+   "nuovi": 3
+  },
   {
    "quando": "2026-12-17T11:01:15Z",
    "nuovi": 7
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-13T08:24:40Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-13T07:55:14Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-17T11:01:15Z"
+   "ultimaLettura": "2026-12-17T17:00:00Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 917,
-   "ultimaLettura": "2026-12-17T11:01:15Z"
+   "trovati": 918,
+   "ultimaLettura": "2026-12-17T17:00:00Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-17T11:01:15Z"
+   "ultimaLettura": "2026-12-17T17:00:00Z"
   },
   {
    "id": "comm6",
@@ -154,15 +154,15 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-17T11:01:15Z"
+   "ultimaLettura": "2026-12-17T17:00:00Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
-   "trovati": 1655,
-   "ultimaLettura": "2026-12-17T11:01:15Z"
+   "trovati": 1656,
+   "ultimaLettura": "2026-12-17T17:00:00Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,61 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1734,
-   "ultimaLettura": "2026-12-17T11:01:15Z"
+   "ultimaLettura": "2026-12-17T17:00:00Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-ba44e62f36ab9b",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "Confesercenti",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-17",
+   "ora": "15:48",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.17-12-2026-15-48-19.154.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-17T17:00:00Z"
+  },
+  {
+   "id": "c-cf18db1fc1886a",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Contributo scritto CNDEC",
+   "tipo": "Contributo scritto",
+   "contesto": "A.C. 3127-2952 - \"Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231\" (3127)",
+   "seduta": "",
+   "data": "2026-12-17",
+   "ora": "14:07",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Progettodilegge/leg19.com02.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.106780.17-12-2026-14-07-42.159.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-17T17:00:00Z"
+  },
+  {
+   "id": "d-OCD18-24052",
+   "fonte": "dossier",
+   "organo": "Controllo parlamentare",
+   "materia": "",
+   "titolo": "Le nomine negli enti pubblici - Monitoraggio e controllo - XIX Dicembre 2026",
+   "tipo": "",
+   "data": "2026-12-17",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24052/le-nomine-negli-enti-pubblici-monitoraggio-e-controllo-xix-dicembre-2026.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-17T17:00:00Z"
+  },
   {
    "id": "c-fe99e639a342db",
    "fonte": "commissione",
@@ -1001,7 +1052,7 @@
    "titolo": "Sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
    "tipo": "Elementi di valutazione sulla qualità del testo e su specificità, omogeneità e limiti di contenuto del decreto-legge",
    "data": "2026-12-10",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24012/sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24012/sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca-1.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-10T18:01:37Z"
@@ -11736,66 +11787,6 @@
    "data": "2026-09-16",
    "ora": "11:52",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100172.16-09-2026-11-52-26.354.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-b466e197f25717",
-   "fonte": "commissione",
-   "organo": "VIII Ambiente",
-   "commissioni": [
-    "VIII"
-   ],
-   "materia": "Energia e Ambiente",
-   "titolo": "WWF",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, nell'ambito dell'esame, in sede referente, delle proposte di legge C. 2618 Roggiani, C. 2728 Ilaria Fontana e C. 2741 Milani, recanti disposizioni in materia di sistemi di riutilizzo e di deposito cauzionale e restituzione per specifiche tipologie di imballaggi, di rappresentanti dell'Alleanza italiana per lo sviluppo sostenibile (ASVIS), di Confesercenti, in videoconferenza, di Giacimenti urbani APS, in videoconferenza, di Legambiente, in videoconferenza e di WWF Italia, in videoconferenza",
-   "seduta": "Seduta del 09/09/2026",
-   "data": "2026-09-16",
-   "ora": "09:39",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.99732.16-09-2026-09-39-43.961.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
-   "atto": "C. 2618",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-2387a2dce6ebe2",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "Prof. Saraceno",
-   "tipo": "Memoria",
-   "contesto": "Indagine conoscitiva sulla capacità competitiva del sistema Italia, sulle dinamiche del PIL nel periodo 1992-2025 in rapporto alla media UE e sulle leve di intervento sui settori produttivi per sostenere la crescita economica. Audizione, in videoconferenza, di Francesco Saraceno, professore di macroeconomia internazionale ed europea presso l'Università Sciences Po di Parigi",
-   "seduta": "Seduta del 15/09/2026",
-   "data": "2026-09-15",
-   "ora": "13:07",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100176.15-09-2026-13-07-17.590.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-ae3c2ac21a0216",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "Osservatorio dei Conti pubblici (OCPI)",
-   "tipo": "Memoria",
-   "contesto": "Indagine conoscitiva sulla capacità competitiva del sistema Italia, sulle dinamiche del PIL nel periodo 1992-2025 in rapporto alla media UE e sulle leve di intervento sui settori produttivi per sostenere la crescita economica. Audizione di Giampaolo Galli, direttore scientifico dell'Osservatorio sui conti pubblici italiani",
-   "seduta": "Seduta del 15/09/2026",
-   "data": "2026-09-15",
-   "ora": "12:07",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100168.15-09-2026-12-07-58.177.pdf",
    "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "",
    "visto": "2026-10-10T14:59:48Z",
