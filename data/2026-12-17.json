@@ -1,14 +1,201 @@
 {
   "date": "2026-12-17",
   "giorno": "giovedì",
-  "updatedAt": "2026-12-17T16:59:58Z",
+  "updatedAt": "2026-12-17T18:01:13Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "nessuna_legge_interesse",
   "numero_gu": "293",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=293",
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/17/293/sg/pdf",
+  "sintesi": "L'edizione della Gazzetta Ufficiale n. 293 del 17 dicembre 2026 contiene decreti presidenziali di scioglimento di consigli comunali, un DPCM sul riparto di risorse per assunzioni nei comuni del cratere sismico, determinazioni AIFA e provvedimenti di enti locali e ministeriali.",
+  "modello": "gemini-2.5-flash",
   "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "scartate": [
+    {
+      "codice_atto": "26G00250",
+      "materia": "Altro",
+      "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 16 luglio 2026, n. 233 Esecuzione dell'Intesa fra il Ministero dell'interno e la Conferenza episcopale italiana...",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26G00250/sg"
+    },
+    {
+      "codice_atto": "26A06533",
+      "materia": "Pubblica Amministrazione",
+      "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 18 novembre 2026 Scioglimento del consiglio comunale di Roasio.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06533/sg"
+    },
+    {
+      "codice_atto": "26A06534",
+      "materia": "Pubblica Amministrazione",
+      "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 18 novembre 2026 Scioglimento del consiglio comunale di Sant'Eufemia d'Aspromonte e nomina del commissario straordinario.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06534/sg"
+    },
+    {
+      "codice_atto": "26A06535",
+      "materia": "Pubblica Amministrazione",
+      "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 18 novembre 2026 Scioglimento del consiglio comunale di Cortandone.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06535/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06561",
+      "categoria": "Economico",
+      "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 13 novembre 2026",
+      "sintesi": "Riparto delle risorse per l'assunzione a tempo indeterminato presso i comuni del c.d. Primo cratere.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06561/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00250",
+      "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 16 luglio 2026, n. 233 Esecuzione dell'Intesa fra il Ministero dell'interno e la Conferenza episcopale italiana per la nomina di un sacerdote a supporto del coordinamento dei sacerdoti che, a vario titolo, si dedicano all'assistenza spirituale dei fedeli cattolici in servizio presso i Comandi dei vigili del fuoco.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26G00250/sg"
+    },
+    {
+      "codice": "26A06533",
+      "titolo": "DECRETI PRESIDENZIALI - DECRETO DEL PRESIDENTE DELLA REPUBBLICA 18 novembre 2026 Scioglimento del consiglio comunale di Roasio.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06533/sg"
+    },
+    {
+      "codice": "26A06534",
+      "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 18 novembre 2026 Scioglimento del consiglio comunale di Sant'Eufemia d'Aspromonte e nomina del commissario straordinario.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06534/sg"
+    },
+    {
+      "codice": "26A06535",
+      "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 18 novembre 2026 Scioglimento del consiglio comunale di Cortandone.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06535/sg"
+    },
+    {
+      "codice": "26A06561",
+      "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 13 novembre 2026 Riparto delle risorse per l'assunzione a tempo indeterminato presso i comuni del c.d. Primo cratere.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06561/sg"
+    },
+    {
+      "codice": "26A06546",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELLA SALUTE - DECRETO 19 ottobre 2026 Criteri e modalita' di riparto delle risorse finanziarie da destinare ai centri della Rete italiana screening polmonare e aggiornamento della lista dei centri della medesima rete.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06546/sg"
+    },
+    {
+      "codice": "26A06501",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' AGENZIA ITALIANA DEL FARMACO - DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Bavencio». (Determina n. 71/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06501/sg"
+    },
+    {
+      "codice": "26A06502",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Imbruvica». (Determina n. 72/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06502/sg"
+    },
+    {
+      "codice": "26A06503",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Lutathera». (Determina n. 73/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06503/sg"
+    },
+    {
+      "codice": "26A06504",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Opdivo». (Determina n. 74/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06504/sg"
+    },
+    {
+      "codice": "26A06505",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Yervoy». (Determina n. 75/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06505/sg"
+    },
+    {
+      "codice": "26A06506",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Opdivo». (Determina n. 76/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06506/sg"
+    },
+    {
+      "codice": "26A06507",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Yervoy». (Determina n. 77/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06507/sg"
+    },
+    {
+      "codice": "26A06508",
+      "titolo": "DETERMINA 7 dicembre 2026 Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Venclyxto». (Determina n. 78/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06508/sg"
+    },
+    {
+      "codice": "26A06458",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di parnaparina sodica, «Fluxum».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06458/sg"
+    },
+    {
+      "codice": "26A06459",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di zolpidem tartrato, «Zolpidem Pharmacare».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06459/sg"
+    },
+    {
+      "codice": "26A06460",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di rosuvastatina, «Rosuvastatina Aurobindo».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06460/sg"
+    },
+    {
+      "codice": "26A06634",
+      "titolo": "CORTE SUPREMA DI CASSAZIONE - COMUNICATO Annuncio di una proposta di legge di iniziativa popolare",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06634/sg"
+    },
+    {
+      "codice": "26A06532",
+      "titolo": "MINISTERO DELL'INTERNO - COMUNICATO Nomina dell'organo straordinario di liquidazione cui affidare la gestione del dissesto finanziario del Comune di Pietradefusi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06532/sg"
+    },
+    {
+      "codice": "26A06536",
+      "titolo": "COMUNICATO Riconoscimento e classificazione di alcuni prodotti esplosivi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06536/sg"
+    },
+    {
+      "codice": "26A06537",
+      "titolo": "COMUNICATO Riconoscimento e classificazione di un prodotto esplosivo",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06537/sg"
+    },
+    {
+      "codice": "26A06538",
+      "titolo": "COMUNICATO Riconoscimento e classificazione di alcuni prodotti esplosivi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06538/sg"
+    },
+    {
+      "codice": "26A06539",
+      "titolo": "COMUNICATO Riconoscimento e classificazione di un prodotto esplosivo",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06539/sg"
+    },
+    {
+      "codice": "26A06540",
+      "titolo": "COMUNICATO Riconoscimento e classificazione di alcuni prodotti esplosivi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06540/sg"
+    },
+    {
+      "codice": "26A06541",
+      "titolo": "COMUNICATO Riconoscimento e classificazione di alcuni prodotti esplosivi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06541/sg"
+    },
+    {
+      "codice": "26A06542",
+      "titolo": "COMUNICATO Riconoscimento e classificazione di un prodotto esplosivo",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06542/sg"
+    },
+    {
+      "codice": "26A06543",
+      "titolo": "COMUNICATO Riconoscimento e classificazione di alcuni prodotti esplosivi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06543/sg"
+    },
+    {
+      "codice": "26A06544",
+      "titolo": "COMUNICATO Riconoscimento e classificazione di alcuni prodotti esplosivi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06544/sg"
+    },
+    {
+      "codice": "26A06519",
+      "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO Approvazione della delibera n. 72 adottata dal consiglio di amministrazione della Cassa nazionale del notariato, in data 21 maggio 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06519/sg"
+    },
+    {
+      "codice": "26A06520",
+      "titolo": "COMUNICATO Approvazione della delibera n. 160/2026 adottata dal consiglio di amministrazione della Cassa italiana di previdenza ed assistenza dei geometri liberi professionisti, in data 16 settembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06520/sg"
+    }
+  ]
 }
