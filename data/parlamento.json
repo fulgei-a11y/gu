@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-17T01:19:24Z",
+ "aggiornato": "2026-12-17T11:01:15Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-17T11:01:15Z",
+   "nuovi": 7
+  },
   {
    "quando": "2026-12-17T01:19:24Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-13T07:55:14Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-13T07:22:12Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-17T01:19:24Z"
+   "ultimaLettura": "2026-12-17T11:01:15Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 917,
-   "ultimaLettura": "2026-12-17T01:19:24Z"
+   "ultimaLettura": "2026-12-17T11:01:15Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-17T01:19:24Z"
+   "ultimaLettura": "2026-12-17T11:01:15Z"
   },
   {
    "id": "comm6",
@@ -154,26 +154,135 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-17T01:19:24Z"
+   "ultimaLettura": "2026-12-17T11:01:15Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
-   "trovati": 1654,
-   "ultimaLettura": "2026-12-17T01:19:24Z"
+   "trovati": 1655,
+   "ultimaLettura": "2026-12-17T11:01:15Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
-   "trovati": 1733,
-   "ultimaLettura": "2026-12-17T01:19:24Z"
+   "trovati": 1734,
+   "ultimaLettura": "2026-12-17T11:01:15Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-fe99e639a342db",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Confartigianato e CNA",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-17",
+   "ora": "11:06",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.17-12-2026-11-06-01.242.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-17T11:01:15Z"
+  },
+  {
+   "id": "c-802f80dad15448",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "Autorità di bacino distrettuale delle Alpi orientali",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di rappresentanti di Coldiretti, in videoconferenza, di rappresentanti della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA) e di Confartigianato imprese, di rappresentanti del Consiglio nazionale delle ricerche (CNR), di rappresentanti dell'Autorità di bacino distrettuale dell'Appennino Settentrionale, in videoconferenza, di rappresentanti dell'Autorità di bacino distrettuale delle Alpi Orientali, in videoconferenza, di rappresentanti dell'Istituto superiore per la protezione e la ricerca ambientale (ISPRA), nell'ambito dell'esame dello sche",
+   "seduta": "Seduta del 16/12/2026",
+   "data": "2026-12-17",
+   "ora": "10:46",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.109492.17-12-2026-10-46-44.110.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-17T11:01:15Z"
+  },
+  {
+   "id": "c-dcb06ac0b18add",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Memoria Legacoop",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti di Confapi, di Legacoop, di Confcooperative e dell'Associazione dei Componenti degli Organismi di Vigilanza (AODV), nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
+   "seduta": "Seduta del 15/12/2026",
+   "data": "2026-12-17",
+   "ora": "10:15",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109273.17-12-2026-10-15-24.015.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-17T11:01:15Z"
+  },
+  {
+   "id": "d-OCD18-24037",
+   "fonte": "dossier",
+   "organo": "Studi - Affari sociali",
+   "materia": "",
+   "titolo": "Disposizioni per la prevenzione e la cura delle patologie oculari cronico-degenerative, in particolare della maculopatia degenerativa miopica e senile",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-17",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24037/disposizioni-prevenzione-e-cura-patologie-oculari-cronico-degenerative-particolare-della-maculopatia-degenerativa-miopica-e-senile.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-17T11:01:15Z"
+  },
+  {
+   "id": "d-OCD18-23987",
+   "fonte": "dossier",
+   "organo": "Studi - Istituzioni",
+   "materia": "",
+   "titolo": "Riduzione del costo dell'energia elettrica e del gas",
+   "tipo": "Elementi per la valutazione degli aspetti di legittimità costituzionale",
+   "data": "2026-12-17",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23987/riduzione-del-costo-energia-elettrica-e-del-gas.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-17T11:01:15Z"
+  },
+  {
+   "id": "d-OCD18-24043",
+   "fonte": "dossier",
+   "organo": "Studi - Osservatorio legislativo e parlamentare",
+   "materia": "",
+   "titolo": "Disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
+   "tipo": "Elementi di valutazione sulla qualità del testo e su specificità, omogeneità e limiti di contenuto del decreto-legge",
+   "data": "2026-12-17",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24043/disposizioni-urgenti-riduzione-del-costo-energia-elettrica-e-del-gas.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-17T11:01:15Z"
+  },
+  {
+   "id": "d-OCD18-24045",
+   "fonte": "dossier",
+   "organo": "Studi - Attività produttive",
+   "materia": "Economico",
+   "titolo": "Disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-16",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24045/disposizioni-urgenti-riduzione-del-costo-energia-elettrica-e-del-gas-2.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-17T11:01:15Z"
+  },
   {
    "id": "c-67b000034a8cef",
    "fonte": "commissione",
@@ -279,7 +388,7 @@
    "materia": "Giustizia",
    "titolo": "C. 3127 - Memoria Confindustria",
    "tipo": "Memoria",
-   "contesto": "Audizione informale, nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”, di rappresentanti di Confindustria",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti di Confindustria, nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
    "seduta": "Seduta del 16/12/2026",
    "data": "2026-12-16",
    "ora": "15:25",
@@ -298,7 +407,7 @@
    "materia": "Giustizia",
    "titolo": "C. 3127 - Memoria CGIL",
    "tipo": "Memoria",
-   "contesto": "Audizione informale, nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”, di rappresentanti di CGIL",
+   "contesto": "Audizione informale di rappresentanti di CGIL, nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
    "seduta": "Seduta del 16/12/2026",
    "data": "2026-12-16",
    "ora": "15:22",
@@ -317,7 +426,7 @@
    "materia": "Energia e Ambiente",
    "titolo": "Coldiretti",
    "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti di Coldiretti, in videoconferenza, di rappresentanti della Confederazione nazionale dell’artigianato e della piccola e media impresa (CNA) e di Confartigianato imprese, di rappresentanti del CNR, di rappresentanti dell’Autorità di bacino distrettuale dell'Appennino Settentrionale, in videoconferenza, di rappresentanti dell’Autorità di bacino distrettuale delle Alpi Orientali, in videoconferenza, di rappresentanti dell’Istituto superiore per la protezione e la ricerca ambientale (ISPRA), nell’ambito dell’esame dello schema di decreto legislativo recante rif",
+   "contesto": "Audizione informale di rappresentanti di Coldiretti, in videoconferenza, di rappresentanti della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA) e di Confartigianato imprese, di rappresentanti del Consiglio nazionale delle ricerche (CNR), di rappresentanti dell'Autorità di bacino distrettuale dell'Appennino Settentrionale, in videoconferenza, di rappresentanti dell'Autorità di bacino distrettuale delle Alpi Orientali, in videoconferenza, di rappresentanti dell'Istituto superiore per la protezione e la ricerca ambientale (ISPRA), nell'ambito dell'esame dello sche",
    "seduta": "Seduta del 16/12/2026",
    "data": "2026-12-16",
    "ora": "15:15",
@@ -336,7 +445,7 @@
    "materia": "Energia e Ambiente",
    "titolo": "Autorità di bacino distrettuale dell’Appennino Settentrionale",
    "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti di Coldiretti, in videoconferenza, di rappresentanti della Confederazione nazionale dell’artigianato e della piccola e media impresa (CNA) e di Confartigianato imprese, di rappresentanti del CNR, di rappresentanti dell’Autorità di bacino distrettuale dell'Appennino Settentrionale, in videoconferenza, di rappresentanti dell’Autorità di bacino distrettuale delle Alpi Orientali, in videoconferenza, di rappresentanti dell’Istituto superiore per la protezione e la ricerca ambientale (ISPRA), nell’ambito dell’esame dello schema di decreto legislativo recante rif",
+   "contesto": "Audizione informale di rappresentanti di Coldiretti, in videoconferenza, di rappresentanti della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA) e di Confartigianato imprese, di rappresentanti del Consiglio nazionale delle ricerche (CNR), di rappresentanti dell'Autorità di bacino distrettuale dell'Appennino Settentrionale, in videoconferenza, di rappresentanti dell'Autorità di bacino distrettuale delle Alpi Orientali, in videoconferenza, di rappresentanti dell'Istituto superiore per la protezione e la ricerca ambientale (ISPRA), nell'ambito dell'esame dello sche",
    "seduta": "Seduta del 16/12/2026",
    "data": "2026-12-16",
    "ora": "15:15",
@@ -443,7 +552,7 @@
    "titolo": "Disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
    "tipo": "Schede di lettura",
    "data": "2026-12-16",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24039/disposizioni-urgenti-riduzione-del-costo-energia-elettrica-e-del-gas.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24039/disposizioni-urgenti-riduzione-del-costo-energia-elettrica-e-del-gas-1.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-16T11:01:11Z"
@@ -458,7 +567,7 @@
    "materia": "Giustizia",
    "titolo": "C. 3127 Memoria Astorina Marino",
    "tipo": "Memoria",
-   "contesto": "Audizioni informali di Pierpaolo Astorina Marino, professore di diritto penale presso l’Università degli Studi di Bergamo, Maria Bruccoleri, avvocato, Lorenzo Meazza, avvocato, Michele Pansarella, avvocato, di rappresentanti dell’Associazione italiana giovani avvocati (AIGA) e di rappresentanti dell’Unione camere penali italiane (UCPI), nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”",
+   "contesto": "Audizione informale di Pierpaolo Astorina Marino, professore di diritto penale presso l'Università degli Studi di Bergamo, di Maria Bruccoleri, avvocato, di Lorenzo Meazza, avvocato, di Michele Pansarella, avvocato, e, in videoconferenza, di rappresentanti dell'Associazione italiana giovani avvocati (AIGA) e dell'Unione camere penali italiane (UCPI), nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
    "seduta": "Seduta del 16/12/2026",
    "data": "2026-12-16",
    "ora": "09:34",
@@ -477,7 +586,7 @@
    "materia": "Giustizia",
    "titolo": "C. 3127 Memoria UCPI",
    "tipo": "Memoria",
-   "contesto": "Audizioni informali di Pierpaolo Astorina Marino, professore di diritto penale presso l’Università degli Studi di Bergamo, Maria Bruccoleri, avvocato, Lorenzo Meazza, avvocato, Michele Pansarella, avvocato, di rappresentanti dell’Associazione italiana giovani avvocati (AIGA) e di rappresentanti dell’Unione camere penali italiane (UCPI), nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”",
+   "contesto": "Audizione informale di Pierpaolo Astorina Marino, professore di diritto penale presso l'Università degli Studi di Bergamo, di Maria Bruccoleri, avvocato, di Lorenzo Meazza, avvocato, di Michele Pansarella, avvocato, e, in videoconferenza, di rappresentanti dell'Associazione italiana giovani avvocati (AIGA) e dell'Unione camere penali italiane (UCPI), nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
    "seduta": "Seduta del 16/12/2026",
    "data": "2026-12-16",
    "ora": "09:34",
@@ -496,7 +605,7 @@
    "materia": "Giustizia",
    "titolo": "C. 3127 Memoria Lorenzo Meazza",
    "tipo": "Memoria",
-   "contesto": "Audizioni informali di Pierpaolo Astorina Marino, professore di diritto penale presso l’Università degli Studi di Bergamo, Maria Bruccoleri, avvocato, Lorenzo Meazza, avvocato, Michele Pansarella, avvocato, di rappresentanti dell’Associazione italiana giovani avvocati (AIGA) e di rappresentanti dell’Unione camere penali italiane (UCPI), nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”",
+   "contesto": "Audizione informale di Pierpaolo Astorina Marino, professore di diritto penale presso l'Università degli Studi di Bergamo, di Maria Bruccoleri, avvocato, di Lorenzo Meazza, avvocato, di Michele Pansarella, avvocato, e, in videoconferenza, di rappresentanti dell'Associazione italiana giovani avvocati (AIGA) e dell'Unione camere penali italiane (UCPI), nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
    "seduta": "Seduta del 16/12/2026",
    "data": "2026-12-16",
    "ora": "09:34",
@@ -515,7 +624,7 @@
    "materia": "Giustizia",
    "titolo": "C. 3127 Memoria Michele Pansarella",
    "tipo": "Memoria",
-   "contesto": "Audizioni informali di Pierpaolo Astorina Marino, professore di diritto penale presso l’Università degli Studi di Bergamo, Maria Bruccoleri, avvocato, Lorenzo Meazza, avvocato, Michele Pansarella, avvocato, di rappresentanti dell’Associazione italiana giovani avvocati (AIGA) e di rappresentanti dell’Unione camere penali italiane (UCPI), nell’ambito dell’esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo recanti “Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231”",
+   "contesto": "Audizione informale di Pierpaolo Astorina Marino, professore di diritto penale presso l'Università degli Studi di Bergamo, di Maria Bruccoleri, avvocato, di Lorenzo Meazza, avvocato, di Michele Pansarella, avvocato, e, in videoconferenza, di rappresentanti dell'Associazione italiana giovani avvocati (AIGA) e dell'Unione camere penali italiane (UCPI), nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
    "seduta": "Seduta del 16/12/2026",
    "data": "2026-12-16",
    "ora": "09:34",
@@ -905,7 +1014,7 @@
    "titolo": "Sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
    "tipo": "Elementi per la valutazione degli aspetti di legittimità costituzionale",
    "data": "2026-12-10",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23954/sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca-1.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23954/sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-10T18:01:37Z"
@@ -11689,150 +11798,6 @@
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100168.15-09-2026-12-07-58.177.pdf",
    "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-ae6ffdcc3a791e",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Contributo scritto FLEPAR",
-   "tipo": "Contributo scritto",
-   "contesto": "A.C. 3083 - \"Conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile\" (3083)",
-   "seduta": "",
-   "data": "2026-09-14",
-   "ora": "17:10",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Progettodilegge/leg19.com08.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.99451.14-09-2026-17-10-56.860.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-6355f717a83277",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 2646 - Contributo scritto ANCI",
-   "tipo": "Contributo scritto",
-   "contesto": "A.C. 2646-360-553-636-642-766-1065-1166-1213-1404-1661-1831-2260-2457-2699-2770 - \"Disposizioni in materia di circoscrizioni giudiziarie\" (2646)",
-   "seduta": "",
-   "data": "2026-09-14",
-   "ora": "16:42",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Progettodilegge/leg19.com02.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.74030.14-09-2026-16-42-51.047.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2646",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-fcdad93d18827c",
-   "fonte": "commissione",
-   "organo": "VIII Ambiente",
-   "commissioni": [
-    "VIII"
-   ],
-   "materia": "Energia e Ambiente",
-   "titolo": "Confesercenti",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, nell'ambito dell'esame, in sede referente, delle proposte di legge C. 2618 Roggiani, C. 2728 Ilaria Fontana e C. 2741 Milani, recanti disposizioni in materia di sistemi di riutilizzo e di deposito cauzionale e restituzione per specifiche tipologie di imballaggi, di rappresentanti dell'Alleanza italiana per lo sviluppo sostenibile (ASVIS), di Confesercenti, in videoconferenza, di Giacimenti urbani APS, in videoconferenza, di Legambiente, in videoconferenza e di WWF Italia, in videoconferenza",
-   "seduta": "Seduta del 09/09/2026",
-   "data": "2026-09-14",
-   "ora": "12:31",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.99732.14-09-2026-12-31-53.085.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
-   "atto": "C. 2618",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-bd27cd615ae81e",
-   "fonte": "commissione",
-   "organo": "VIII Ambiente",
-   "commissioni": [
-    "VIII"
-   ],
-   "materia": "Energia e Ambiente",
-   "titolo": "Conferenza delle Regioni e delle Province autonome",
-   "tipo": "Contributo scritto",
-   "contesto": "A.G. 420 - Schema di decreto legislativo recante attuazione della direttiva (UE) 2024/1785 del Parlamento europeo e del Consiglio, del 24 aprile 2024, che modifica la direttiva 2010/75/UE del Parlamento europeo e del Consiglio, relativa alle emissioni industriali (prevenzione e riduzione integrate dellinquinamento), e la direttiva 1999/31/CE del Consiglio, relativa alle discariche dei rifiuti (420)",
-   "seduta": "",
-   "data": "2026-09-11",
-   "ora": "19:33",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.94602.11-09-2026-19-33-31.175.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
-   "atto": "A.G. 420",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-94e695ecfabe2b",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Contributo scritto Rete professioni tecniche",
-   "tipo": "Contributo scritto",
-   "contesto": "A.C. 3083 - \"Conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile\" (3083)",
-   "seduta": "",
-   "data": "2026-09-11",
-   "ora": "14:13",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Progettodilegge/leg19.com05.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.99451.11-09-2026-14-13-14.947.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-df40bbf305a248",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Autorità nazionale anticorruzione (ANAC)",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti dell'Autorità nazionale anticorruzione (ANAC), nell'ambito dell'esame del disegno di legge C. 3083, di conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile",
-   "seduta": "Seduta del 08/09/2026",
-   "data": "2026-09-11",
-   "ora": "11:26",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.99579.11-09-2026-11-26-23.032.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-ce1a7c85038e24",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Proposte emendative UNCEM",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, in videoconferenza, nell'ambito dell'esame del disegno di legge C. 3083, di conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile, di rappresentanti dell'Unione nazionale comuni, comunità ed enti montani (UNCEM)",
-   "seduta": "Seduta del 09/09/2026",
-   "data": "2026-09-11",
-   "ora": "10:43",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.99601.11-09-2026-10-43-43.091.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
    "visto": "2026-10-10T14:59:48Z",
    "iniziale": true
   }
