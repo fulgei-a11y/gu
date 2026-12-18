@@ -1,14 +1,128 @@
 {
   "date": "2026-12-18",
   "giorno": "venerdì",
-  "updatedAt": "2026-12-18T16:32:38Z",
+  "updatedAt": "2026-12-18T18:01:17Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "nessuna_legge_interesse",
   "numero_gu": "294",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-18&numeroGazzetta=294",
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/18/294/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 294 del 18 dicembre 2026 contiene decreti ministeriali di cofinanziamento nazionale per il settore agricolo e zootecnico, oltre a vari comunicati istituzionali e amministrativi senza la pubblicazione di leggi o decreti-legge.",
+  "modello": "gemini-2.5-flash",
   "schede": [],
-  "scartate": [],
+  "scartate": [
+    {
+      "codice_atto": "26A06562",
+      "materia": "Agricoltura",
+      "titolo": "DECRETO 11 novembre 2026 - Cofinanziamento nazionale pubblico... uova e carni di pollame",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06562/sg"
+    },
+    {
+      "codice_atto": "26A06563",
+      "materia": "Agricoltura",
+      "titolo": "DECRETO 11 novembre 2026 - Cofinanziamento nazionale pubblico... carni suine",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06563/sg"
+    },
+    {
+      "codice_atto": "26A06564",
+      "materia": "Pubblico Impiego e Difesa",
+      "titolo": "DECRETO 4 novembre 2026 - Collocamento nei ruoli del personale civile del Ministero della difesa degli atleti del Gruppo sportivo paralimpico",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06564/sg"
+    },
+    {
+      "codice_atto": "26A06565",
+      "materia": "Sanità",
+      "titolo": "DECRETO 3 dicembre 2026 - Correzione degli errori materiali... domande concorsuali Ministero della salute",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06565/sg"
+    }
+  ],
   "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "atti": [
+    {
+      "codice": "26A06562",
+      "titolo": "DECRETO 11 novembre 2026 Cofinanziamento nazionale pubblico, a carico del Fondo di rotazione di cui alla legge 16 aprile 1987, n. 183, di misure eccezionali di sostegno del mercato nei settori delle uova e delle carni di pollame in Italia, di cui al regolamento di esecuzione (UE) 2026/2205 della Commissione del 5 ottobre 2026. (Decreto n. 20/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06562/sg"
+    },
+    {
+      "codice": "26A06563",
+      "titolo": "DECRETO 11 novembre 2026 Cofinanziamento nazionale pubblico, a carico del Fondo di rotazione di cui alla legge 16 aprile 1987, n. 183, di misure eccezionali di sostegno del mercato nel settore delle carni suine in Italia, di cui al regolamento di esecuzione (UE) 2026/2208 della Commissione del 5 ottobre 2026. (Decreto n. 21/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06563/sg"
+    },
+    {
+      "codice": "26A06564",
+      "titolo": "MINISTERO DELLA DIFESA - DECRETO 4 novembre 2026 Definizione delle modalita' e delle procedure di collocamento nei ruoli del personale civile del Ministero della difesa degli atleti del Gruppo sportivo paralimpico della difesa.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06564/sg"
+    },
+    {
+      "codice": "26A06565",
+      "titolo": "MINISTERO DELLA SALUTE - DECRETO 3 dicembre 2026 Correzione degli errori materiali riscontrati nell'elenco delle tremila domande, con le relative risposte, di cui al decreto 11 agosto 2025.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06565/sg"
+    },
+    {
+      "codice": "26A06463",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di cefixima, «Cefixima P-Care».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06463/sg"
+    },
+    {
+      "codice": "26A06464",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio dei medicinali per uso umano, a base di colimestato sodico, «Colistimetato Sodico Noridem» e «Colistimetato Sodico Noridem Ltd».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06464/sg"
+    },
+    {
+      "codice": "26A06465",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di bibrocatolo, «Posiforlid».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06465/sg"
+    },
+    {
+      "codice": "26A06556",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di solfato ferroso essiccato 329,7 mg (pari a 105 mg di Fe +2 ), «Ferro-Grad».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06556/sg"
+    },
+    {
+      "codice": "26A06557",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di bupivacaina cloridrato, «Bupivacaina Aurobindo».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06557/sg"
+    },
+    {
+      "codice": "26A06558",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di amlodipina besilato, «Norvasc».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06558/sg"
+    },
+    {
+      "codice": "26A06559",
+      "titolo": "COMUNICATO Proroga dell'implementazione degli stampati del medicinale per uso umano, a base di everolimus, «Everolimus Tam»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06559/sg"
+    },
+    {
+      "codice": "26A06566",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Yellox»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06566/sg"
+    },
+    {
+      "codice": "26A06567",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Tenofovir Disoproxil Sandoz».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06567/sg"
+    },
+    {
+      "codice": "26A06597",
+      "titolo": "COMMISSIONE DI VIGILANZA SUI FONDI PENSIONE - COMUNICATO Proroga della procedura di amministrazione straordinaria del Fondo pensioni per il personale della Cassa centrale di risparmio V.E. per le Province siciliane.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06597/sg"
+    },
+    {
+      "codice": "26A06598",
+      "titolo": "COMUNICATO Chiusura della procedura di amministrazione straordinaria del Fondo nazionale di previdenza per i lavoratori dei giornali quotidiani «Fiorenzo Casella».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06598/sg"
+    },
+    {
+      "codice": "26A06568",
+      "titolo": "MINISTERO DELL'INTERNO - COMUNICATO Nomina del commissario sindaco nei comuni inadempienti, di cui all'articolo 1 del decreto 6 giugno 2024.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06568/sg"
+    },
+    {
+      "codice": "26A06569",
+      "titolo": "REGIONE AUTONOMA FRIULI-VENEZIA GIULIA - COMUNICATO Liquidazione coatta amministrativa della «Real Power societa' cooperativa consortile a r.l.», in Udine e nomina del commissario liquidatore.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06569/sg"
+    }
+  ]
 }

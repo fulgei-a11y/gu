@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-18T16:32:40Z",
+ "aggiornato": "2026-12-18T18:01:24Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-18T18:01:24Z",
+   "nuovi": 1
+  },
   {
    "quando": "2026-12-18T16:32:40Z",
    "nuovi": 3
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-14T08:55:58Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-14T08:32:19Z",
-   "nuovi": 1
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-18T16:32:40Z"
+   "ultimaLettura": "2026-12-18T18:01:24Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 919,
-   "ultimaLettura": "2026-12-18T16:32:40Z"
+   "ultimaLettura": "2026-12-18T18:01:24Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-18T16:32:40Z"
+   "ultimaLettura": "2026-12-18T18:01:24Z"
   },
   {
    "id": "comm6",
@@ -154,15 +154,15 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-18T16:32:40Z"
+   "ultimaLettura": "2026-12-18T18:01:24Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
-   "trovati": 1656,
-   "ultimaLettura": "2026-12-18T16:32:40Z"
+   "trovati": 1657,
+   "ultimaLettura": "2026-12-18T18:01:24Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,29 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1735,
-   "ultimaLettura": "2026-12-18T16:32:40Z"
+   "ultimaLettura": "2026-12-18T18:01:24Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-831ba23eeefba5",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "ISPRA",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di rappresentanti di Coldiretti, in videoconferenza, di rappresentanti della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA) e di Confartigianato imprese, di rappresentanti del Consiglio nazionale delle ricerche (CNR), di rappresentanti dell'Autorità di bacino distrettuale dell'Appennino Settentrionale, in videoconferenza, di rappresentanti dell'Autorità di bacino distrettuale delle Alpi Orientali, in videoconferenza, di rappresentanti dell'Istituto superiore per la protezione e la ricerca ambientale (ISPRA), nell'ambito dell'esame dello sche",
+   "seduta": "Seduta del 16/12/2026",
+   "data": "2026-12-18",
+   "ora": "18:38",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.109492.18-12-2026-18-38-23.234.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-18T18:01:24Z"
+  },
   {
    "id": "c-7924ad068ba278",
    "fonte": "commissione",
@@ -11723,26 +11742,6 @@
    "link": "https://temi.camera.it/leg19/dossier/OCD18-23612/elementi-verifica-sussidiarieta-proposte-della-commissione-europea-relative-alla-semplificazione-fiscale.html",
    "atto": "",
    "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-a69d2a9c428e74",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "Fondazione Museo del Tessuto di Prato",
-   "tipo": "Memoria",
-   "contesto": "Indagine conoscitiva sul settore tessile, anche alla luce della recente evoluzione della normativa europea. Audizione, in videoconferenza, di Filippo Guarini, direttore della Fondazione Museo del Tessuto di Prato",
-   "seduta": "Seduta del 22/09/2026",
-   "data": "2026-09-21",
-   "ora": "18:20",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100929.21-09-2026-18-20-28.469.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
    "visto": "2026-10-10T14:59:48Z",
    "iniziale": true
   }
