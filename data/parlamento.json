@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-18T11:01:16Z",
+ "aggiornato": "2026-12-18T16:32:40Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-18T16:32:40Z",
+   "nuovi": 3
+  },
   {
    "quando": "2026-12-18T11:01:16Z",
    "nuovi": 4
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-14T08:32:19Z",
    "nuovi": 1
-  },
-  {
-   "quando": "2026-12-14T07:25:41Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-18T11:01:16Z"
+   "ultimaLettura": "2026-12-18T16:32:40Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 918,
-   "ultimaLettura": "2026-12-18T11:01:16Z"
+   "trovati": 919,
+   "ultimaLettura": "2026-12-18T16:32:40Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-18T11:01:16Z"
+   "ultimaLettura": "2026-12-18T16:32:40Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-18T11:01:16Z"
+   "ultimaLettura": "2026-12-18T16:32:40Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1656,
-   "ultimaLettura": "2026-12-18T11:01:16Z"
+   "ultimaLettura": "2026-12-18T16:32:40Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,55 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1735,
-   "ultimaLettura": "2026-12-18T11:01:16Z"
+   "ultimaLettura": "2026-12-18T16:32:40Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-7924ad068ba278",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Memoria Marco Gambardella",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale di Enrico Infante, procuratore della Repubblica presso il tribunale di Foggia, in videoconferenza, di Marco Gambardella, professore di diritto penale presso l'Università degli Studi di Roma «Sapienza», di Stefano Pesci, procuratore aggiunto della Repubblica presso il tribunale di Roma, in videoconferenza, e di Vincenzo Pillitteri, avvocato, nell'ambito dell'esame dei progetti di legge C. 2952 Morrone e C. 3127 Governo, recanti «Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231»",
+   "seduta": "Seduta del 15/12/2026",
+   "data": "2026-12-18",
+   "ora": "16:18",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.109277.18-12-2026-16-18-02.071.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-18T16:32:40Z"
+  },
+  {
+   "id": "d-OCD18-24048",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Legge di bilancio 2027 - Emendamento del Governo 34.03",
+   "tipo": "",
+   "data": "2026-12-18",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24048/legge-bilancio-2027-emendamento-del-governo-34-03.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-18T16:32:40Z"
+  },
+  {
+   "id": "d-OCD18-24050",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Legge di bilancio 2027 - Emendamenti del Governo 47.48, 53.33, 82.05, 130.03",
+   "tipo": "",
+   "data": "2026-12-17",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24050/legge-bilancio-2027-emendamenti-del-governo-47-48-53-33-82-05-130-03.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-18T16:32:40Z"
+  },
   {
    "id": "c-e948e6db49ec58",
    "fonte": "commissione",
@@ -11698,68 +11743,6 @@
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100929.21-09-2026-18-20-28.469.pdf",
    "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-44103521e30450",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Contributo scritto UIL scuola",
-   "tipo": "Contributo scritto",
-   "contesto": "A.C. 3083 - \"Conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile\" (3083)",
-   "seduta": "",
-   "data": "2026-09-21",
-   "ora": "16:00",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Progettodilegge/leg19.com05.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.99451.21-09-2026-16-00-41.215.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-74809e3d676bd5",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "AG 434 - Memoria Movimento Consumatori",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, in videoconferenza, di rappresentanti del Movimento Consumatori, nell'ambito dell'esame dello schema di decreto legislativo recante attuazione della direttiva (UE) 2024/2853 del Parlamento europeo e del Consiglio, del 23 ottobre 2024, sulla responsabilità per danno da prodotti difettosi, che abroga la direttiva 85/374/CEE del Consiglio (Atto n. 434)",
-   "seduta": "Seduta del 16/09/2026",
-   "data": "2026-09-21",
-   "ora": "11:22",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.100456.21-09-2026-11-22-00.101.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "A.G. 434",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-57e51416172f41",
-   "fonte": "commissione",
-   "organo": "V Bilancio",
-   "commissioni": [
-    "V",
-    "VIII"
-   ],
-   "materia": "Economico",
-   "titolo": "Conferenza unificata",
-   "tipo": "Contributo scritto",
-   "contesto": "A.C. 3083 - \"Conversione in legge del decreto-legge 7 agosto 2026, n. 144, recante disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile\" (3083)",
-   "seduta": "",
-   "data": "2026-09-18",
-   "ora": "09:27",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Progettodilegge/leg19.com08.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.99451.18-09-2026-09-27-45.996.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "atto": "C. 3083",
    "visto": "2026-10-10T14:59:48Z",
    "iniziale": true
   }
