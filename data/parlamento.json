@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-17T23:23:10Z",
+ "aggiornato": "2026-12-18T11:01:16Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-18T11:01:16Z",
+   "nuovi": 4
+  },
   {
    "quando": "2026-12-17T23:23:10Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-14T07:25:41Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-14T02:15:46Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-17T23:23:10Z"
+   "ultimaLettura": "2026-12-18T11:01:16Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 918,
-   "ultimaLettura": "2026-12-17T23:23:10Z"
+   "ultimaLettura": "2026-12-18T11:01:16Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-17T23:23:10Z"
+   "ultimaLettura": "2026-12-18T11:01:16Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-17T23:23:10Z"
+   "ultimaLettura": "2026-12-18T11:01:16Z"
   },
   {
    "id": "comm8",
@@ -162,18 +162,76 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1656,
-   "ultimaLettura": "2026-12-17T23:23:10Z"
+   "ultimaLettura": "2026-12-18T11:01:16Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
-   "trovati": 1734,
-   "ultimaLettura": "2026-12-17T23:23:10Z"
+   "trovati": 1735,
+   "ultimaLettura": "2026-12-18T11:01:16Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-e948e6db49ec58",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Federalberghi (proposta di modifica)",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-18",
+   "ora": "11:46",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.18-12-2026-11-46-53.502.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-18T11:01:16Z"
+  },
+  {
+   "id": "d-OCD18-24057",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Legge di bilancio 2027 - Emendamento del Governo 4.047",
+   "tipo": "",
+   "data": "2026-12-18",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24057/legge-bilancio-2027-emendamento-del-governo-4-047.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-18T11:01:16Z"
+  },
+  {
+   "id": "d-OCD18-24047",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Legge di bilancio 2027 - Emendamento del Governo 4.67",
+   "tipo": "",
+   "data": "2026-12-18",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24047/legge-bilancio-2027-emendamento-del-governo-4-67.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-18T11:01:16Z"
+  },
+  {
+   "id": "d-OCD18-24053",
+   "fonte": "dossier",
+   "organo": "Controllo parlamentare",
+   "materia": "",
+   "titolo": "Gli obblighi informativi del Governo nei confronti del Parlamento - Monitoraggio e controllo - XIX Dicembre 2026",
+   "tipo": "",
+   "data": "2026-12-17",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24053/gli-obblighi-informativi-del-governo-nei-confronti-del-parlamento-monitoraggio-e-controllo-xix-dicembre-2026.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-18T11:01:16Z"
+  },
   {
    "id": "d-OCD18-24046",
    "fonte": "dossier",
@@ -342,7 +400,7 @@
    "titolo": "Disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
    "tipo": "Schede di lettura",
    "data": "2026-12-16",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24045/disposizioni-urgenti-riduzione-del-costo-energia-elettrica-e-del-gas-2.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24045/disposizioni-urgenti-riduzione-del-costo-energia-elettrica-e-del-gas-1.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-17T11:01:15Z"
@@ -1269,7 +1327,7 @@
    "titolo": "Disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
    "tipo": "Elementi per la valutazione degli aspetti di legittimità costituzionale",
    "data": "2026-12-09",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24007/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-1.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24007/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-2.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-09T18:02:40Z"
@@ -1282,7 +1340,7 @@
    "titolo": "Disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
    "tipo": "Elementi per l'esame in Assemblea",
    "data": "2026-12-09",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24009/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-2.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24009/disposizioni-urgenti-materia-sicurezza-pubblica-e-contrasto-alla-criminalita-minorile-1.html",
    "atto": "",
    "senato": true,
    "visto": "2026-12-09T18:02:40Z"
@@ -11702,86 +11760,6 @@
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Progettodilegge/leg19.com08.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.99451.18-09-2026-09-27-45.996.pdf",
    "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "atto": "C. 3083",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-1831f9c6b6bf2a",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "MITA",
-   "tipo": "Memoria",
-   "contesto": "Indagine conoscitiva sul settore tessile, anche alla luce della recente evoluzione della normativa europea. Audizione di Antonella Vitiello, direttore generale della Fondazione ITS MITA (Made in Italy Tuscany Academy)",
-   "seduta": "Seduta del 15/09/2026",
-   "data": "2026-09-17",
-   "ora": "11:19",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100180.17-09-2026-11-19-59.489.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-3d2b1838055a14",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "A.G. 434 - Memoria di Giovanni De Cristofaro",
-   "tipo": "Memoria",
-   "contesto": "A.G. 434 - Schema di decreto legislativo recante attuazione della direttiva (UE) 2024/2853 del Parlamento europeo e del Consiglio, del 23 ottobre 2024, sulla responsabilità per danno da prodotti difettosi, che abroga la direttiva 85/374/CEE del Consiglio (434)",
-   "seduta": "",
-   "data": "2026-09-16",
-   "ora": "11:53",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/AttodelGoverno/leg19.com02.AttodelGoverno.Memoria.PUBBLICO.ideGes.99468.16-09-2026-11-53-23.995.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "A.G. 434",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-b930e4509c52a6",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "A.G. 434 - Memoria di Fabio de Dominicis",
-   "tipo": "Memoria",
-   "contesto": "A.G. 434 - Schema di decreto legislativo recante attuazione della direttiva (UE) 2024/2853 del Parlamento europeo e del Consiglio, del 23 ottobre 2024, sulla responsabilità per danno da prodotti difettosi, che abroga la direttiva 85/374/CEE del Consiglio (434)",
-   "seduta": "",
-   "data": "2026-09-16",
-   "ora": "11:53",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/AttodelGoverno/leg19.com02.AttodelGoverno.Memoria.PUBBLICO.ideGes.99468.16-09-2026-11-53-52.122.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "A.G. 434",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-2515379908c2b0",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "A.G. 434 - Memoria di UNCC (Alberto del Noce)",
-   "tipo": "Memoria",
-   "contesto": "A.G. 434 - Schema di decreto legislativo recante attuazione della direttiva (UE) 2024/2853 del Parlamento europeo e del Consiglio, del 23 ottobre 2024, sulla responsabilità per danno da prodotti difettosi, che abroga la direttiva 85/374/CEE del Consiglio (434)",
-   "seduta": "",
-   "data": "2026-09-16",
-   "ora": "11:52",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/AttodelGoverno/leg19.com02.AttodelGoverno.Memoria.PUBBLICO.ideGes.99468.16-09-2026-11-52-18.788.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "A.G. 434",
    "visto": "2026-10-10T14:59:48Z",
    "iniziale": true
   }
