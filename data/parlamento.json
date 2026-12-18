@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-18T20:01:14Z",
+ "aggiornato": "2026-12-18T21:39:52Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-18T21:39:52Z",
+   "nuovi": 1
+  },
   {
    "quando": "2026-12-18T20:01:14Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-15T08:08:15Z",
    "nuovi": 4
-  },
-  {
-   "quando": "2026-12-14T18:01:20Z",
-   "nuovi": 7
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-18T20:01:14Z"
+   "ultimaLettura": "2026-12-18T21:39:52Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 919,
-   "ultimaLettura": "2026-12-18T20:01:14Z"
+   "ultimaLettura": "2026-12-18T21:39:52Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-18T20:01:14Z"
+   "ultimaLettura": "2026-12-18T21:39:52Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-18T20:01:14Z"
+   "ultimaLettura": "2026-12-18T21:39:52Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1657,
-   "ultimaLettura": "2026-12-18T20:01:14Z"
+   "ultimaLettura": "2026-12-18T21:39:52Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,23 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1735,
-   "ultimaLettura": "2026-12-18T20:01:14Z"
+   "ultimaLettura": "2026-12-18T21:39:52Z"
   }
  ],
  "voci": [
+  {
+   "id": "d-OCD18-24060",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Legge di bilancio 2027 - Emendamento del Governo 52.073",
+   "tipo": "",
+   "data": "2026-12-18",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24060/legge-bilancio-2027-emendamento-del-governo-52-073.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-18T21:39:52Z"
+  },
   {
    "id": "c-831ba23eeefba5",
    "fonte": "commissione",
@@ -11726,20 +11739,6 @@
    "tipo": "Elementi per la valutazione degli aspetti di legittimità costituzionale",
    "data": "2026-09-22",
    "link": "https://temi.camera.it/leg19/dossier/OCD18-23509/disposizioni-concernenti-denominazione-degli-anni-del-corso-studi-del-liceo-classico.html",
-   "atto": "",
-   "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23612",
-   "fonte": "dossier",
-   "organo": "Rapporti con l'Unione europea",
-   "materia": "",
-   "titolo": "Elementi per la verifica di sussidiarietà - Le proposte della Commissione europea relative alla semplificazione fiscale",
-   "tipo": "",
-   "data": "2026-09-22",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23612/elementi-verifica-sussidiarieta-proposte-della-commissione-europea-relative-alla-semplificazione-fiscale.html",
    "atto": "",
    "senato": false,
    "visto": "2026-10-10T14:59:48Z",
