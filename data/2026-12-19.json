@@ -1,14 +1,168 @@
 {
   "date": "2026-12-19",
   "giorno": "sabato",
-  "updatedAt": "2026-12-19T11:01:14Z",
+  "updatedAt": "2026-12-19T15:39:07Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "nessuna_legge_interesse",
   "numero_gu": "295",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-19&numeroGazzetta=295",
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/19/295/sg/pdf",
+  "sintesi": "L'edizione della Gazzetta Ufficiale n. 295 del 19 dicembre 2026 non contiene leggi, decreti-legge o decreti legislativi nelle materie seguite. Sono presenti decreti ministeriali e comunicati riguardanti procedure di amministrazione straordinaria di imprese e gestione di contributi industriali.",
+  "modello": "gemini-2.5-flash",
   "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "scartate": [
+    {
+      "codice_atto": "26A06570",
+      "materia": "Salute",
+      "titolo": "DECRETO 9 dicembre 2026 - Approvazione delle nuove linee guida in materia di buone pratiche di distribuzione dei medicinali per uso umano.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06570/sg"
+    },
+    {
+      "codice_atto": "26A06599",
+      "materia": "Attività Produttive",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 4 dicembre 2026 - Nomina di due ulteriori commissari straordinari delle societa' SIAE Microelettronica S.p.a. e SM Optics S.r.l., in Milano, in amministrazione straordinaria.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06599/sg"
+    },
+    {
+      "codice_atto": "26A06600",
+      "materia": "Attività Produttive",
+      "titolo": "DECRETO 7 dicembre 2026 - Chiusura della procedura di amministrazione straordinaria della Keller S.p.a.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06600/sg"
+    },
+    {
+      "codice_atto": "26A06601",
+      "materia": "Attività Produttive",
+      "titolo": "DECRETO 11 dicembre 2026 - Chiusura della procedura di amministrazione straordinaria della COMIND S.p.a.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06601/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06602",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO - Contributo per le imprese escluse da Transizione 5.0. Elenco delle imprese beneficiarie del contributo",
+      "sintesi": "Pubblicazione dell'elenco delle imprese beneficiarie del contributo per i soggetti esclusi dal piano Transizione 5.0.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06602/sg"
+    },
+    {
+      "codice_atto": "26A06603",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO - Contributo per le imprese escluse da Transizione 5.0. Termini e modalita' di presentazione delle domande di erogazione del contributo.",
+      "sintesi": "Definizione dei termini e delle modalità operative per la presentazione delle domande di erogazione del contributo per le imprese escluse da Transizione 5.0.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06603/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26A06570",
+      "titolo": "DECRETO 9 dicembre 2026 Approvazione delle nuove linee guida in materia di buone pratiche di distribuzione dei medicinali per uso umano.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06570/sg"
+    },
+    {
+      "codice": "26A06599",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 4 dicembre 2026 Nomina di due ulteriori commissari straordinari delle societa' SIAE Microelettronica S.p.a. e SM Optics S.r.l., in Milano, in amministrazione straordinaria.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06599/sg"
+    },
+    {
+      "codice": "26A06600",
+      "titolo": "DECRETO 7 dicembre 2026 Chiusura della procedura di amministrazione straordinaria della Keller S.p.a.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06600/sg"
+    },
+    {
+      "codice": "26A06601",
+      "titolo": "DECRETO 11 dicembre 2026 Chiusura della procedura di amministrazione straordinaria della COMIND S.p.a.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06601/sg"
+    },
+    {
+      "codice": "26A06467",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di simvastatina, «Simvastatina EG».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06467/sg"
+    },
+    {
+      "codice": "26A06468",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di clindamicina cloridrato, «Dalacin C».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06468/sg"
+    },
+    {
+      "codice": "26A06469",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ketoprofene sale di lisina, «Dolket».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06469/sg"
+    },
+    {
+      "codice": "26A06571",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di dapagliflozin, «Dapagliflozin Sigillata».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06571/sg"
+    },
+    {
+      "codice": "26A06572",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Arbux».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06572/sg"
+    },
+    {
+      "codice": "26A06573",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Finasteride AHCL».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06573/sg"
+    },
+    {
+      "codice": "26A06574",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Atorvastatina EG».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06574/sg"
+    },
+    {
+      "codice": "26A06575",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Valcyte».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06575/sg"
+    },
+    {
+      "codice": "26A06576",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di levetiracetam, «Larofec».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06576/sg"
+    },
+    {
+      "codice": "26A06577",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di rosuvastatina ed ezetimibe, «Rosetem».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06577/sg"
+    },
+    {
+      "codice": "26A06578",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di disodio clodronato/lidocaina cloridrato monoidrato, «Clodronato disodico IBSA».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06578/sg"
+    },
+    {
+      "codice": "26A06635",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Lumigan»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06635/sg"
+    },
+    {
+      "codice": "26A06604",
+      "titolo": "AUTORITA' DI BACINO DISTRETTUALE DELLE ALPI ORIENTALI - COMUNICATO Aggiornamento delle norme tecniche di attuazione del Piano di gestione del rischio di alluvioni nei Comuni di Albignasego, Casalserugo, Masera' di Padova e Due Carrare.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06604/sg"
+    },
+    {
+      "codice": "26A06605",
+      "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI CUNEO - COMUNICATO Provvedimento concernente i marchi di identificazione dei metalli preziosi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06605/sg"
+    },
+    {
+      "codice": "26A06606",
+      "titolo": "COMUNICATO Provvedimento concernente i marchi di identificazione dei metalli preziosi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06606/sg"
+    },
+    {
+      "codice": "26A06579",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - COMUNICATO Proposta di modifica del disciplinare di produzione della denominazione di origine protetta «Pistacchio Verde di Bronte».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06579/sg"
+    },
+    {
+      "codice": "26A06602",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO Contributo per le imprese escluse da Transizione 5.0. Elenco delle imprese beneficiarie del contributo",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06602/sg"
+    },
+    {
+      "codice": "26A06603",
+      "titolo": "COMUNICATO Contributo per le imprese escluse da Transizione 5.0. Termini e modalita' di presentazione delle domande di erogazione del contributo.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06603/sg"
+    }
+  ]
 }

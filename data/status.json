@@ -1,18 +1,16 @@
 {
-  "ultimoControllo": "2026-12-19T11:03:08Z",
-  "ultimoSuccesso": "2026-12-19T11:03:08Z",
+  "ultimoControllo": "2026-12-19T15:41:40Z",
+  "ultimoSuccesso": "2026-12-19T15:41:40Z",
   "ok": true,
   "problemi": [],
-  "avvisi": [
-    "Il feed RSS della Gazzetta non ha risposto: il numero dell'edizione è stato stimato."
-  ],
-  "ultimaEdizione": "2026-12-18",
+  "avvisi": [],
+  "ultimaEdizione": "2026-12-19",
   "elaborate": [
     {
       "date": "2026-12-19",
-      "stato": "non_disponibile",
+      "stato": "nessuna_legge_interesse",
       "schede": 0
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/50479247493"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/50506051743"
 }
