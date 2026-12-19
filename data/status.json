@@ -1,19 +1,10 @@
 {
-  "ultimoControllo": "2026-12-19T21:04:16Z",
-  "ultimoSuccesso": "2026-12-19T20:03:13Z",
-  "ok": false,
-  "problemi": [
-    "Il passaggio «Novità dal Parlamento» è terminato con: errore."
-  ],
-  "avvisi": [
-    "Parlamento – Dossier di Camera e Senato: HTTPError: HTTP Error 403: Forbidden",
-    "Parlamento – II Commissione Giustizia: HTTPError: HTTP Error 403: Forbidden",
-    "Parlamento – V Commissione Bilancio: HTTPError: HTTP Error 403: Forbidden",
-    "Parlamento – VI Commissione Finanze: HTTPError: HTTP Error 403: Forbidden",
-    "Parlamento – VIII Commissione Ambiente: HTTPError: HTTP Error 403: Forbidden",
-    "Parlamento – X Commissione Attività produttive: HTTPError: HTTP Error 403: Forbidden"
-  ],
+  "ultimoControllo": "2026-12-19T21:58:14Z",
+  "ultimoSuccesso": "2026-12-19T21:58:14Z",
+  "ok": true,
+  "problemi": [],
+  "avvisi": [],
   "ultimaEdizione": "2026-12-19",
   "elaborate": [],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/50538678893"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/50544689726"
 }
