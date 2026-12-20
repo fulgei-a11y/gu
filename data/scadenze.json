@@ -1,6 +1,6 @@
 {
-  "generato": "2026-12-20T22:13:58Z",
-  "oggi": "2026-12-20",
+  "generato": "2026-12-20T23:10:20Z",
+  "oggi": "2026-12-21",
   "decreti_legge": [
     {
       "numero": 190,
@@ -16,7 +16,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/22/26G00214/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 1
+      "giorni_mancanti": 0
     },
     {
       "numero": 193,
@@ -32,7 +32,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 2
+      "giorni_mancanti": 1
     },
     {
       "numero": 200,
@@ -48,7 +48,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/06/26G00223/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 16
+      "giorni_mancanti": 15
     },
     {
       "numero": 205,
@@ -64,7 +64,7 @@
       "scheda": 1,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 21
+      "giorni_mancanti": 20
     },
     {
       "numero": 207,
@@ -80,7 +80,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/13/26G00227/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 23
+      "giorni_mancanti": 22
     },
     {
       "numero": 220,
@@ -96,7 +96,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 40
+      "giorni_mancanti": 39
     },
     {
       "numero": 185,
@@ -118,7 +118,7 @@
         "numero_gu": "291",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/sg"
       },
-      "giorni_mancanti": -5
+      "giorni_mancanti": -6
     },
     {
       "numero": 177,
@@ -140,7 +140,7 @@
         "numero_gu": "280",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg"
       },
-      "giorni_mancanti": -13
+      "giorni_mancanti": -14
     },
     {
       "numero": 170,
@@ -162,7 +162,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg"
       },
-      "giorni_mancanti": -21
+      "giorni_mancanti": -22
     },
     {
       "numero": 168,
@@ -185,7 +185,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg"
       },
-      "giorni_mancanti": -22
+      "giorni_mancanti": -23
     },
     {
       "numero": 167,
@@ -208,7 +208,7 @@
         "numero_gu": "271",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/20/26G00232/sg"
       },
-      "giorni_mancanti": -23
+      "giorni_mancanti": -24
     },
     {
       "numero": 162,
@@ -231,7 +231,7 @@
         "numero_gu": "267",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/16/26G00226/sg"
       },
-      "giorni_mancanti": -34
+      "giorni_mancanti": -35
     },
     {
       "numero": 157,
@@ -254,7 +254,7 @@
         "numero_gu": "261",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/09/26G00222/sg"
       },
-      "giorni_mancanti": -41
+      "giorni_mancanti": -42
     },
     {
       "numero": 154,
@@ -277,7 +277,7 @@
         "numero_gu": "249",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/26/26G00212/sg"
       },
-      "giorni_mancanti": -54
+      "giorni_mancanti": -55
     },
     {
       "numero": 153,
@@ -320,7 +320,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00193/sg"
       },
-      "giorni_mancanti": -75
+      "giorni_mancanti": -76
     },
     {
       "numero": 144,
@@ -343,7 +343,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00194/sg"
       },
-      "giorni_mancanti": -75
+      "giorni_mancanti": -76
     },
     {
       "numero": 139,
