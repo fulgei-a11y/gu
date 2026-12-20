@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-20T15:54:21Z",
+ "aggiornato": "2026-12-20T18:01:18Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-20T18:01:18Z",
+   "nuovi": 1
+  },
   {
    "quando": "2026-12-20T15:54:21Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-16T11:01:11Z",
    "nuovi": 1
-  },
-  {
-   "quando": "2026-12-16T09:08:24Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-20T15:54:21Z"
+   "ultimaLettura": "2026-12-20T18:01:18Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 919,
-   "ultimaLettura": "2026-12-20T15:54:21Z"
+   "ultimaLettura": "2026-12-20T18:01:18Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-20T15:54:21Z"
+   "ultimaLettura": "2026-12-20T18:01:18Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-20T15:54:21Z"
+   "ultimaLettura": "2026-12-20T18:01:18Z"
   },
   {
    "id": "comm8",
@@ -162,7 +162,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1657,
-   "ultimaLettura": "2026-12-20T15:54:21Z"
+   "ultimaLettura": "2026-12-20T18:01:18Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,23 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1735,
-   "ultimaLettura": "2026-12-20T15:54:21Z"
+   "ultimaLettura": "2026-12-20T18:01:18Z"
   }
  ],
  "voci": [
+  {
+   "id": "d-OCD18-24034",
+   "fonte": "dossier",
+   "organo": "Studi - Bilancio",
+   "materia": "Economico",
+   "titolo": "Legge di bilancio 2027 - Sintesi del contenuto",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-20",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24034/legge-bilancio-2027-sintesi-del-contenuto.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-20T18:01:18Z"
+  },
   {
    "id": "d-OCD18-24060",
    "fonte": "dossier",
@@ -1200,7 +1213,7 @@
    "titolo": "Sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
    "tipo": "Elementi di valutazione sulla qualità del testo e su specificità, omogeneità e limiti di contenuto del decreto-legge",
    "data": "2026-12-10",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24012/sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24012/sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca-1.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-10T18:01:37Z"
@@ -1213,7 +1226,7 @@
    "titolo": "Sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
    "tipo": "Elementi per la valutazione degli aspetti di legittimità costituzionale",
    "data": "2026-12-10",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23954/sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca-1.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-23954/sostegno-ai-settori-autotrasporto-agricoltura-e-della-pesca.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-10T18:01:37Z"
@@ -11727,20 +11740,6 @@
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100921.22-09-2026-12-10-01.566.pdf",
    "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23509",
-   "fonte": "dossier",
-   "organo": "Studi - Istituzioni",
-   "materia": "",
-   "titolo": "Disposizioni concernenti la denominazione degli anni del corso di studi del liceo classico",
-   "tipo": "Elementi per la valutazione degli aspetti di legittimità costituzionale",
-   "data": "2026-09-22",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23509/disposizioni-concernenti-denominazione-degli-anni-del-corso-studi-del-liceo-classico.html",
-   "atto": "",
-   "senato": false,
    "visto": "2026-10-10T14:59:48Z",
    "iniziale": true
   }
