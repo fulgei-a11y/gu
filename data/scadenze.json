@@ -1,39 +1,7 @@
 {
-  "generato": "2026-12-21T19:03:09Z",
+  "generato": "2026-12-21T20:07:59Z",
   "oggi": "2026-12-21",
   "decreti_legge": [
-    {
-      "numero": 190,
-      "anno": 2026,
-      "data_dl": "2026-10-22",
-      "riferimento": "Decreto-legge 22 ottobre 2026, n. 190",
-      "titolo": "Misure urgenti per la sicurezza pubblica e il contrasto alla criminalità minorile",
-      "pubblicazione": "2026-10-22",
-      "numero_gu": "246",
-      "vigore": "2026-10-23",
-      "scadenza": "2026-12-21",
-      "categoria": "Giustizia",
-      "scheda": 0,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/22/26G00214/sg",
-      "stato": "in_conversione",
-      "giorni_mancanti": 0
-    },
-    {
-      "numero": 193,
-      "anno": 2026,
-      "data_dl": "2026-10-23",
-      "riferimento": "Decreto-legge 23 ottobre 2026, n. 193",
-      "titolo": "Misure urgenti per autotrasporto, agricoltura e pesca e per la sicurezza pubblica",
-      "pubblicazione": "2026-10-23",
-      "numero_gu": "247",
-      "vigore": "2026-10-24",
-      "scadenza": "2026-12-22",
-      "categoria": "Economico",
-      "scheda": 0,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/sg",
-      "stato": "in_conversione",
-      "giorni_mancanti": 1
-    },
     {
       "numero": 200,
       "anno": 2026,
@@ -97,6 +65,50 @@
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
       "stato": "in_conversione",
       "giorni_mancanti": 39
+    },
+    {
+      "numero": 193,
+      "anno": 2026,
+      "data_dl": "2026-10-23",
+      "riferimento": "Decreto-legge 23 ottobre 2026, n. 193",
+      "titolo": "Misure urgenti per autotrasporto, agricoltura e pesca e per la sicurezza pubblica",
+      "pubblicazione": "2026-10-23",
+      "numero_gu": "247",
+      "vigore": "2026-10-24",
+      "scadenza": "2026-12-22",
+      "categoria": "Economico",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/sg",
+      "stato": "convertito",
+      "conversione": {
+        "legge": "LEGGE 21 dicembre 2026, n. 235",
+        "data_gu": "2026-12-21",
+        "numero_gu": "296",
+        "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg"
+      },
+      "giorni_mancanti": 1
+    },
+    {
+      "numero": 190,
+      "anno": 2026,
+      "data_dl": "2026-10-22",
+      "riferimento": "Decreto-legge 22 ottobre 2026, n. 190",
+      "titolo": "Misure urgenti per la sicurezza pubblica e il contrasto alla criminalità minorile",
+      "pubblicazione": "2026-10-22",
+      "numero_gu": "246",
+      "vigore": "2026-10-23",
+      "scadenza": "2026-12-21",
+      "categoria": "Giustizia",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/22/26G00214/sg",
+      "stato": "convertito",
+      "conversione": {
+        "legge": "LEGGE 18 dicembre 2026, n. 234",
+        "data_gu": "2026-12-21",
+        "numero_gu": "296",
+        "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg"
+      },
+      "giorni_mancanti": 0
     },
     {
       "numero": 185,
@@ -519,6 +531,24 @@
       "edizione": "2026-12-02",
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26G00236/sg"
+    },
+    {
+      "data": "2026-12-22",
+      "riferimento": "LEGGE 18 dicembre 2026, n. 234",
+      "titolo": "Conversione in legge del DL sicurezza pubblica e criminalità minorile",
+      "categoria": "Giustizia",
+      "edizione": "2026-12-21",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg"
+    },
+    {
+      "data": "2026-12-22",
+      "riferimento": "LEGGE 21 dicembre 2026, n. 235",
+      "titolo": "Conversione in legge del DL sostegno autotrasporto, agricoltura e pesca",
+      "categoria": "Economico",
+      "edizione": "2026-12-21",
+      "scheda": 1,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg"
     },
     {
       "data": "2026-12-22",

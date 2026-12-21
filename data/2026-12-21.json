@@ -1,14 +1,202 @@
 {
   "date": "2026-12-21",
   "giorno": "lunedì",
-  "updatedAt": "2026-12-21T19:01:13Z",
+  "updatedAt": "2026-12-21T19:59:36Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "con_schede",
   "numero_gu": "296",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-21&numeroGazzetta=296",
-  "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/21/296/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 296 del 21 dicembre 2026 pubblica la legge di conversione del decreto-legge sulla sicurezza pubblica e il contrasto alla criminalità minorile e la legge di conversione del decreto-legge con misure di sostegno per autotrasporto, agricoltura e pesca, oltre a decreti ministeriali e provvedimenti in materia energetica e finanziaria.",
+  "modello": "gemini-2.5-flash",
+  "schede": [
+    {
+      "codice_atto": "26G00252",
+      "titolo": "Conversione in legge del DL sicurezza pubblica e criminalità minorile",
+      "riferimento": "LEGGE 18 dicembre 2026, n. 234",
+      "categoria": "Giustizia",
+      "iter": "In vigore dal 22/12/2026",
+      "contesto": "Conversione in legge con modificazioni del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile.",
+      "misure": [
+        "Art. 1, comma 4: Modifiche al codice penale con l'introduzione dell'art. 420-bis (Violenza organizzata nelle manifestazioni pubbliche), punita con la reclusione da due a sette anni e multa da 10.000 a 20.000 euro.",
+        "Art. 3, comma 1: Modifiche al DPR n. 448/1988 sul processo penale minorile, prevedendo che il giudice possa acquisire elementi ai fini del giudizio sull'imputabilità ai sensi dell'art. 98, comma 1, secondo periodo, del codice penale.",
+        "Art. 7-bis: Introduzione di disposizioni per l'accesso dei minori ai servizi di social network online e piattaforme di condivisione video, consentito autonomamente dai 15 anni di età o dai 13 anni con account collegato a quello di un genitore previa verifica dell'età con portafogli europei di identità digitale."
+      ],
+      "chi_interessato": "Cittadini, minori, esercenti la responsabilità genitoriale, autorità giudiziarie, forze di polizia, fornitori di servizi digitali.",
+      "decorrenza": "22/12/2026",
+      "perche_conta": "Introduce nuove fattispecie di reato e inasprisce le sanzioni per disordini e violenze in manifestazioni pubbliche, oltre a regolare l'accesso dei minori ai social network.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg",
+      "vigore": "22/12/2026"
+    },
+    {
+      "codice_atto": "26G00253",
+      "titolo": "Conversione in legge del DL sostegno autotrasporto, agricoltura e pesca",
+      "riferimento": "LEGGE 21 dicembre 2026, n. 235",
+      "categoria": "Economico",
+      "iter": "In vigore dal 22/12/2026",
+      "contesto": "Conversione in legge con modificazioni del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca.",
+      "misure": [
+        "Art. 1, comma 1: Incremento dell'autorizzazione di spesa per il credito d'imposta autotrasporto per il caro gasolio di ulteriori 66,4 milioni di euro.",
+        "Art. 2, comma 1: Modifiche all'art. 83-bis del DL n. 112/2008, prevedendo che il Ministero delle infrastrutture e dei trasporti pubblichi trimestralmente i valori percentuali minimi e massimi dell'incidenza del costo del carburante, non derogabili tra le parti.",
+        "Art. 6, comma 2-bis: Riconoscimento di un contributo a fondo perduto alle imprese agricole per l'acquisto di carburante nel periodo tra il 1° giugno e il 15 ottobre 2026, nel limite di 10 milioni di euro per l'anno 2027."
+      ],
+      "chi_interessato": "Imprese di autotrasporto, imprese agricole, imprese della pesca.",
+      "decorrenza": "22/12/2026",
+      "perche_conta": "Proroga e finanzia misure economiche e di sostegno per mitigare gli effetti dell'aumento dei costi dei carburanti nei settori strategici dell'autotrasporto e dell'agricoltura.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg",
+      "vigore": "22/12/2026"
+    }
+  ],
+  "scartate": [
+    {
+      "codice_atto": "26A06607",
+      "materia": "Energia e Ambiente",
+      "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 10 dicembre 2026 Approvazione del Piano di sviluppo della rete elettrica di trasmissione nazionale 2025 predisposto dalla societa' Terna S.p.a.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06607/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06618",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 15 dicembre 2026",
+      "sintesi": "Accertamento dell'operazione di acquisto di titoli di Stato a valere sul Fondo ammortamento dei titoli di Stato e sul conto disponibilità effettuata mediante asta competitiva.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06618/sg"
+    },
+    {
+      "codice_atto": "26A06619",
+      "categoria": "Economico",
+      "titolo": "COMMISSIONE NAZIONALE PER LE SOCIETA' E LA BORSA - DELIBERA 9 dicembre 2026, n. 24224",
+      "sintesi": "Abrogazione delle disposizioni in materia di schemi di bilancio per l'adeguamento all'IFRS 18 in materia di presentazione e informativa di bilancio.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06619/sg"
+    },
+    {
+      "codice_atto": "26A06620",
+      "categoria": "Economico",
+      "titolo": "ISTITUTO PER LA VIGILANZA SULLE ASSICURAZIONI - PROVVEDIMENTO 11 dicembre 2026, n. 179/2026",
+      "sintesi": "Fissazione dell'aliquota per il calcolo degli oneri di gestione da dedursi dai premi assicurativi incassati nell'esercizio 2027 ai fini del contributo di vigilanza.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06620/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00252",
+      "titolo": "LEGGE 18 dicembre 2026, n. 234 Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalita' minorile.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg",
+      "tipo": "LEGGE",
+      "vigore": "22/12/2026"
+    },
+    {
+      "codice": "26G00253",
+      "titolo": "LEGGE 21 dicembre 2026, n. 235 Conversione in legge, con modificazioni, del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg",
+      "tipo": "LEGGE",
+      "vigore": "22/12/2026"
+    },
+    {
+      "codice": "26A06607",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 10 dicembre 2026 Approvazione del Piano di sviluppo della rete elettrica di trasmissione nazionale 2025 predisposto dalla societa' Terna S.p.a.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06607/sg"
+    },
+    {
+      "codice": "26A06618",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 15 dicembre 2026 Accertamento dell'operazione di acquisto di titoli di Stato a valere sul Fondo ammortamento dei titoli di Stato e sul conto disponibilita' effettuata mediante asta competitiva.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06618/sg"
+    },
+    {
+      "codice": "26A06636",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMMISSARIO STRAORDINARIO DEL GOVERNO PER LA REALIZZAZIONE DEL NUOVO POLICLINICO UMBERTO I DI ROMA - DECRETO 9 dicembre 2026 Determinazione di conclusione positiva della Conferenza di servizi decisoria e rilascio dell'autorizzazione unica per l'approvazione del documento di indirizzo alla progettazione del nuovo Policlinico Umberto I. (Ordinanza n. 3).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06636/sg"
+    },
+    {
+      "codice": "26A06671",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' AGENZIA ITALIANA DEL FARMACO - DETERMINA 18 dicembre 2026 Rettifica della determina AIFA n. 1752/2026 del 3 dicembre 2026 di inserimento del medicinale Daraxonrasib (Rasonque) nell'elenco istituito, ai sensi della legge n. 648/1996, per il trattamento di pazienti adulti con adenocarcinoma pancreatico metastatico che hanno ricevuto almeno una precedente terapia sistemica. (Determina n. 1827/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06671/sg"
+    },
+    {
+      "codice": "26A06619",
+      "titolo": "COMMISSIONE NAZIONALE PER LE SOCIETA' E LA BORSA - DELIBERA 9 dicembre 2026 Abrogazione delle disposizioni in materia di schemi di bilancio per l'adeguamento all'IFRS 18 in materia di presentazione e informativa di bilancio. (Delibera n. 24224).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06619/sg"
+    },
+    {
+      "codice": "26A06620",
+      "titolo": "ISTITUTO PER LA VIGILANZA SULLE ASSICURAZIONI - PROVVEDIMENTO 11 dicembre 2026 Fissazione dell'aliquota per il calcolo degli oneri di gestione da dedursi dai premi assicurativi incassati nell'esercizio 2027 ai fini della determinazione del contributo di vigilanza sull'attivita' di assicurazione e riassicurazione. (Provvedimento n. 179/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06620/sg"
+    },
+    {
+      "codice": "26A06659",
+      "titolo": "TESTI COORDINATI E AGGIORNATI TESTO COORDINATO DEL - DECRETO-LEGGE 22 ottobre 2026, n. 190 Testo del decreto-legge 22 ottobre 2026, n. 190 (in Gazzetta Ufficiale - Serie generale - n. 246 del 22 ottobre 2026), coordinato con la legge di conversione 18 dicembre 2026, n. 234 (in questa stessa Gazzetta Ufficiale alla pag.1), recante: «Disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalita' minorile.».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06659/sg",
+      "tipo": "DECRETO-LEGGE"
+    },
+    {
+      "codice": "26A06693",
+      "titolo": "TESTO COORDINATO DEL - DECRETO-LEGGE 23 ottobre 2026, n. 193 Testo del decreto-legge 23 ottobre 2026, n. 193 (in Gazzetta Ufficiale - Serie generale - n. 247 del 23 ottobre 2026), coordinato con la legge di conversione 21 dicembre 2026, n. 235 (in questa stessa Gazzetta Ufficiale, alla pag. 4), recante: «Disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06693/sg",
+      "tipo": "DECRETO-LEGGE"
+    },
+    {
+      "codice": "26A06470",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di fibrinogeno umano, «Prufibry»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06470/sg"
+    },
+    {
+      "codice": "26A06471",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ketoprofene sale di lisina, «Kelis dolore e infiammazione».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06471/sg"
+    },
+    {
+      "codice": "26A06472",
+      "titolo": "COMUNICATO Decadenza dell'autorizzazione all'immissione in commercio del medicinale di importazione parallela «Peptazol»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06472/sg"
+    },
+    {
+      "codice": "26A06580",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di sitagliptin e dapagliflozin, «Sitagliptin e Dapagliflozin Teva».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06580/sg"
+    },
+    {
+      "codice": "26A06581",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Livopan»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06581/sg"
+    },
+    {
+      "codice": "26A06582",
+      "titolo": "COMUNICATO Modifica dell'autorizzazione all'immissione in commercio dei medicinali per uso umano «Veclam» e «Macladin»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06582/sg"
+    },
+    {
+      "codice": "26A06594",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di dapagliflozin e metformina, «Dapagliflozin e Metformina Towa».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06594/sg"
+    },
+    {
+      "codice": "26A06608",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di idrogenocarbonato di sodio, «Idrogenocarbonato di sodio PTR».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06608/sg"
+    },
+    {
+      "codice": "26A06609",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di metformina cloridrato, «Metformina Inventia».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06609/sg"
+    },
+    {
+      "codice": "26A06660",
+      "titolo": "ISTITUTO NAZIONALE PER L'ASSICURAZIONE CONTRO GLI INFORTUNI SUL LAVORO - COMUNICATO Avviso pubblico ISI 2026 per il finanziamento di interventi in materia di salute e sicurezza nei luoghi di lavoro",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06660/sg"
+    },
+    {
+      "codice": "26A06610",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - COMUNICATO Pubblicazione della comunicazione relativa all'approvazione della modifica ordinaria del disciplinare di produzione della DOP dei vini «Collina Torinese».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06610/sg"
+    },
+    {
+      "codice": "26A06583",
+      "titolo": "MINISTERO DELLA DIFESA - COMUNICATO Concessione della medaglia d'oro al merito Aeronautico",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06583/sg"
+    }
+  ]
 }
