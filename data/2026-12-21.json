@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
   "giorno": "lunedì",
-  "updatedAt": "2026-12-21T19:59:36Z",
+  "updatedAt": "2026-12-21T20:08:25Z",
   "version": 2,
   "stato": "con_schede",
   "numero_gu": "296",
   "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-21&numeroGazzetta=296",
   "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/21/296/sg/pdf",
-  "sintesi": "La Gazzetta Ufficiale n. 296 del 21 dicembre 2026 pubblica la legge di conversione del decreto-legge sulla sicurezza pubblica e il contrasto alla criminalità minorile e la legge di conversione del decreto-legge con misure di sostegno per autotrasporto, agricoltura e pesca, oltre a decreti ministeriali e provvedimenti in materia energetica e finanziaria.",
+  "sintesi": "L'edizione della Gazzetta Ufficiale n. 296 del 21 dicembre 2026 pubblica la conversione in legge di due importanti decreti-legge in materia di sicurezza pubblica, contrasto alla criminalità minorile e sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca, oltre a decreti ministeriali e provvedimenti di autorità.",
   "modello": "gemini-2.5-flash",
   "schede": [
     {
@@ -19,13 +19,13 @@
       "iter": "In vigore dal 22/12/2026",
       "contesto": "Conversione in legge con modificazioni del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile.",
       "misure": [
-        "Art. 1, comma 4: Modifiche al codice penale con l'introduzione dell'art. 420-bis (Violenza organizzata nelle manifestazioni pubbliche), punita con la reclusione da due a sette anni e multa da 10.000 a 20.000 euro.",
-        "Art. 3, comma 1: Modifiche al DPR n. 448/1988 sul processo penale minorile, prevedendo che il giudice possa acquisire elementi ai fini del giudizio sull'imputabilità ai sensi dell'art. 98, comma 1, secondo periodo, del codice penale.",
-        "Art. 7-bis: Introduzione di disposizioni per l'accesso dei minori ai servizi di social network online e piattaforme di condivisione video, consentito autonomamente dai 15 anni di età o dai 13 anni con account collegato a quello di un genitore previa verifica dell'età con portafogli europei di identità digitale."
+        "Art. 1 (modifiche al c.p.): introduce all'art. 98 c.p. la presunzione della capacità di intendere e di volere del minore tra i 14 e i 18 anni fino a prova contraria; introduce l'art. 420-bis c.p. sulla violenza organizzata nelle manifestazioni pubbliche (reclusione da due a sette anni e multa da 10.000 a 20.000 euro); inasprisce le pene per il danneggiamento commesso da tre o più persone (art. 635 c.p.: reclusione da uno a quattro anni e multa fino a 9.000 euro).",
+        "Art. 7-bis: subordina l'attivazione autonoma di account sui social network e piattaforme di condivisione video al compimento del quindicesimo anno di età (tredicesimo con account collegato a un genitore), prevedendo verifiche tramite i portafogli europei di identità digitale e sanzioni dell'AGCOM.",
+        "Art. 8-bis: prevede il coinvolgimento dell'Agenzia per la cybersicurezza nazionale (ACN) nello svolgimento di eventi di rilevanza nazionale e grandi eventi."
       ],
-      "chi_interessato": "Cittadini, minori, esercenti la responsabilità genitoriale, autorità giudiziarie, forze di polizia, fornitori di servizi digitali.",
+      "chi_interessato": "Cittadini, minori, gestori di social network e piattaforme video, autorità giudiziarie e forze di polizia.",
       "decorrenza": "22/12/2026",
-      "perche_conta": "Introduce nuove fattispecie di reato e inasprisce le sanzioni per disordini e violenze in manifestazioni pubbliche, oltre a regolare l'accesso dei minori ai social network.",
+      "perche_conta": "Riforma incisivamente il codice penale e di procedura penale in materia di reati commessi durante manifestazioni pubbliche, introduce restrizioni anagrafiche per l'accesso ai social network per i minori e rafforza le misure di cybersicurezza.",
       "fonte_testo": "testo integrale",
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg",
       "vigore": "22/12/2026"
@@ -38,13 +38,13 @@
       "iter": "In vigore dal 22/12/2026",
       "contesto": "Conversione in legge con modificazioni del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca.",
       "misure": [
-        "Art. 1, comma 1: Incremento dell'autorizzazione di spesa per il credito d'imposta autotrasporto per il caro gasolio di ulteriori 66,4 milioni di euro.",
-        "Art. 2, comma 1: Modifiche all'art. 83-bis del DL n. 112/2008, prevedendo che il Ministero delle infrastrutture e dei trasporti pubblichi trimestralmente i valori percentuali minimi e massimi dell'incidenza del costo del carburante, non derogabili tra le parti.",
-        "Art. 6, comma 2-bis: Riconoscimento di un contributo a fondo perduto alle imprese agricole per l'acquisto di carburante nel periodo tra il 1° giugno e il 15 ottobre 2026, nel limite di 10 milioni di euro per l'anno 2027."
+        "Art. 1: incrementa l'autorizzazione di spesa per il credito d'imposta sul caro gasolio per l'autotrasporto di 66,4 milioni di euro e riconosce il credito d'imposta per le spese dal 1° settembre al 5 ottobre 2026 nel limite di 60 milioni di euro.",
+        "Art. 2: prevede che il Ministero delle infrastrutture e dei trasporti pubblichi trimestralmente i valori percentuali minimi e massimi dell'incidenza del costo del carburante, non derogabili tra le parti nei contratti di trasporto.",
+        "Art. 6-bis: riconosce un contributo a fondo perduto alle imprese agricole calcolato sul 20% dei costi sostenuti per l'acquisto di carburante nel periodo 1° giugno - 15 ottobre 2026, nel limite di 10 milioni di euro per il 2027."
       ],
-      "chi_interessato": "Imprese di autotrasporto, imprese agricole, imprese della pesca.",
+      "chi_interessato": "Imprese di autotrasporto, imprese agricole e della pesca.",
       "decorrenza": "22/12/2026",
-      "perche_conta": "Proroga e finanzia misure economiche e di sostegno per mitigare gli effetti dell'aumento dei costi dei carburanti nei settori strategici dell'autotrasporto e dell'agricoltura.",
+      "perche_conta": "Introduce misure economiche straordinarie di sostegno e sgravio per fronteggiare l'aumento dei costi dei carburanti nei settori strategici dell'autotrasporto e dell'agricoltura.",
       "fonte_testo": "testo integrale",
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg",
       "vigore": "22/12/2026"
@@ -77,7 +77,7 @@
       "codice_atto": "26A06620",
       "categoria": "Economico",
       "titolo": "ISTITUTO PER LA VIGILANZA SULLE ASSICURAZIONI - PROVVEDIMENTO 11 dicembre 2026, n. 179/2026",
-      "sintesi": "Fissazione dell'aliquota per il calcolo degli oneri di gestione da dedursi dai premi assicurativi incassati nell'esercizio 2027 ai fini del contributo di vigilanza.",
+      "sintesi": "Fissazione dell'aliquota per il calcolo degli oneri di gestione da dedursi dai premi assicurativi incassati nell'esercizio 2027 ai fini della determinazione del contributo di vigilanza.",
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06620/sg"
     }
   ],
