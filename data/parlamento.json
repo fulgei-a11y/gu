@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-20T23:08:34Z",
+ "aggiornato": "2026-12-21T11:01:25Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-21T11:01:25Z",
+   "nuovi": 5
+  },
   {
    "quando": "2026-12-20T23:08:34Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-17T01:19:24Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-17T00:47:49Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-20T23:08:34Z"
+   "ultimaLettura": "2026-12-21T11:01:25Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 919,
-   "ultimaLettura": "2026-12-20T23:08:34Z"
+   "ultimaLettura": "2026-12-21T11:01:25Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-20T23:08:34Z"
+   "ultimaLettura": "2026-12-21T11:01:25Z"
   },
   {
    "id": "comm6",
@@ -154,7 +154,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-20T23:08:34Z"
+   "ultimaLettura": "2026-12-21T11:01:25Z"
   },
   {
    "id": "comm8",
@@ -162,18 +162,89 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
    "trovati": 1657,
-   "ultimaLettura": "2026-12-20T23:08:34Z"
+   "ultimaLettura": "2026-12-21T11:01:25Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
-   "trovati": 1735,
-   "ultimaLettura": "2026-12-20T23:08:34Z"
+   "trovati": 1736,
+   "ultimaLettura": "2026-12-21T11:01:25Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-1bb11e6806e559",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Consiglio Nazionale degli Architetti Pianificatori Paesaggisti e Conservatori (CNAPPC)",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-21",
+   "ora": "11:12",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.21-12-2026-11-12-37.827.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-21T11:01:25Z"
+  },
+  {
+   "id": "d-OCD18-24020",
+   "fonte": "dossier",
+   "organo": "Studi - Ambiente",
+   "materia": "Energia e Ambiente",
+   "titolo": "Adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2025/40 del Parlamento europeo e del Consiglio sugli imballaggi e i rifiuti di imballaggio",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-21",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24020/adeguamento-della-normativa-nazionale-alle-disposizioni-del-regolamento-ue-2025-40-del-parlamento-europeo-e-del-consiglio-sugli.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-21T11:01:25Z"
+  },
+  {
+   "id": "d-OCD18-24067",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata",
+   "tipo": "",
+   "data": "2026-12-21",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24067/schema-decreto-legislativo-recante-riordino-e-coordinamento-disposizioni-concernenti-concessione-spazi-e-aree-pubblici-interesse.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-21T11:01:25Z"
+  },
+  {
+   "id": "d-OCD18-24064",
+   "fonte": "dossier",
+   "organo": "Bilancio dello Stato",
+   "materia": "",
+   "titolo": "Schema di decreto del Presidente della Repubblica concernente il regolamento recante le procedure, i tempi e le modalità per la programmazione, lo sviluppo e la valutazione del sistema dell'alta formazione artistica, musicale e coreutica",
+   "tipo": "",
+   "data": "2026-12-21",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24064/schema-decreto-del-presidente-della-repubblica-concernente-regolamento-recante-procedure-i-tempi-e-modalita-programmazione-lo.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-21T11:01:25Z"
+  },
+  {
+   "id": "d-OCD18-24062",
+   "fonte": "dossier",
+   "organo": "Studi - Ambiente",
+   "materia": "Energia e Ambiente",
+   "titolo": "Piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-18",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24062/piano-straordinario-i-campi-flegrei-nonche-ulteriori-disposizioni-urgenti-protezione-civile.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-21T11:01:25Z"
+  },
   {
    "id": "d-OCD18-24034",
    "fonte": "dossier",
@@ -898,7 +969,7 @@
    "titolo": "Piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
    "tipo": "Elementi per l'esame in Assemblea",
    "data": "2026-12-15",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24018/piano-straordinario-i-campi-flegrei-nonche-ulteriori-disposizioni-urgenti-protezione-civile.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24018/piano-straordinario-i-campi-flegrei-nonche-ulteriori-disposizioni-urgenti-protezione-civile-1.html",
    "atto": "",
    "senato": true,
    "visto": "2026-12-15T18:01:18Z"
@@ -11640,106 +11711,6 @@
    "link": "https://temi.camera.it/leg19/dossier/OCD18-23597/disposizioni-urgenti-sostegno-economico-e-contenimento-degli-effetti-derivanti-dal-perdurante-aumento-del-costo-carburanti-nonche-2.html",
    "atto": "",
    "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-63916f38e97742",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "CNA Federmoda - presentazione",
-   "tipo": "Memoria",
-   "contesto": "Indagine conoscitiva sul settore del tessile, anche alla luce della recente evoluzione della normativa europea. Audizione di Antonio Franceschini, responsabile nazionale della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA), e Caterina Mazzei, esperta sostenibilità ed economia circolare della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA)",
-   "seduta": "Seduta del 22/09/2026",
-   "data": "2026-09-22",
-   "ora": "13:02",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100938.22-09-2026-13-02-02.079.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-9550fc44dfb47c",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "CNA - Memoria",
-   "tipo": "Memoria",
-   "contesto": "Indagine conoscitiva sul settore del tessile, anche alla luce della recente evoluzione della normativa europea. Audizione di Antonio Franceschini, responsabile nazionale della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA), e Caterina Mazzei, esperta sostenibilità ed economia circolare della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA)",
-   "seduta": "Seduta del 22/09/2026",
-   "data": "2026-09-22",
-   "ora": "13:02",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100938.22-09-2026-13-02-02.899.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-dddff6d87173b3",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "CNA Federmoda",
-   "tipo": "Memoria",
-   "contesto": "Indagine conoscitiva sul settore del tessile, anche alla luce della recente evoluzione della normativa europea. Audizione di Antonio Franceschini, responsabile nazionale della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA), e Caterina Mazzei, esperta sostenibilità ed economia circolare della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA)",
-   "seduta": "Seduta del 22/09/2026",
-   "data": "2026-09-22",
-   "ora": "13:02",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100938.22-09-2026-13-02-03.024.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-7a0a6540fc596f",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "CNEL",
-   "tipo": "Contributo scritto",
-   "contesto": "Indagine conoscitiva sulla capacità competitiva del sistema Italia, sulle dinamiche del PIL nel periodo 1992–2025 in rapporto alla media UE e sulle leve di intervento sui settori produttivi per sostenere la crescita economica",
-   "seduta": "",
-   "data": "2026-09-22",
-   "ora": "12:45",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Indagine/leg19.com10.Indagine.Contributo%20Scritto.PUBBLICO.ideGes.85364.22-09-2026-12-45-24.128.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-7d463e7e0a06a6",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "AGCM",
-   "tipo": "Memoria",
-   "contesto": "Indagine conoscitiva sulla capacità competitiva del sistema Italia, sulle dinamiche del PIL nel periodo 1992-2025 in rapporto alla media UE e sulle leve di intervento sui settori produttivi per sostenere la crescita economica. Audizione di Saverio Valentino, presidente dell'Autorità garante della concorrenza e del mercato",
-   "seduta": "Seduta del 22/09/2026",
-   "data": "2026-09-22",
-   "ora": "12:10",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.100921.22-09-2026-12-10-01.566.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
    "visto": "2026-10-10T14:59:48Z",
    "iniziale": true
   }
