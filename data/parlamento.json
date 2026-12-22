@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-22T11:01:16Z",
+ "aggiornato": "2026-12-22T18:01:19Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-22T18:01:19Z",
+   "nuovi": 13
+  },
   {
    "quando": "2026-12-22T11:01:16Z",
    "nuovi": 3
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-18T11:01:16Z",
    "nuovi": 4
-  },
-  {
-   "quando": "2026-12-17T23:23:10Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-22T11:01:16Z"
+   "ultimaLettura": "2026-12-22T18:01:19Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 921,
-   "ultimaLettura": "2026-12-22T11:01:16Z"
+   "ultimaLettura": "2026-12-22T18:01:19Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-22T11:01:16Z"
+   "ultimaLettura": "2026-12-22T18:01:19Z"
   },
   {
    "id": "comm6",
@@ -154,26 +154,255 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-22T11:01:16Z"
+   "ultimaLettura": "2026-12-22T18:01:19Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
-   "trovati": 1662,
-   "ultimaLettura": "2026-12-22T11:01:16Z"
+   "trovati": 1664,
+   "ultimaLettura": "2026-12-22T18:01:19Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
-   "trovati": 1736,
-   "ultimaLettura": "2026-12-22T11:01:16Z"
+   "trovati": 1744,
+   "ultimaLettura": "2026-12-22T18:01:19Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-9c56a86d6108e3",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "Corpo Nazionale Soccorso Alpino e Speleologico (CNSAS)",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "17:34",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.22-12-2026-17-34-53.366.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "c-01975c7e11df5f",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Casartigiani",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "16:38",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.22-12-2026-16-38-36.849.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "c-abde2e0b4ac761",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "FIPE contributo",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "16:38",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.22-12-2026-16-38-36.874.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "c-07885eeb07cffe",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "FIPE presentazione",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "16:38",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.22-12-2026-16-38-36.929.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "c-f4922b64ab9437",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Forum Salviamo il paesaggio",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "16:38",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.22-12-2026-16-38-36.997.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "c-e8cd852185bd16",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "PensaRomaLab",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "16:38",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.22-12-2026-16-38-37.021.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "c-2fd0526abec06e",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "ANCSA",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "16:38",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.22-12-2026-16-38-37.036.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "c-97146e73da01a1",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Consiglio nazionale degli architetti pianificatori paesaggisti e conservatori (CNAPPC)",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "16:38",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.22-12-2026-16-38-37.080.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "c-a77ff9293a9956",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "UILTuCS",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "16:38",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.22-12-2026-16-38-37.093.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "c-1dc7f3ea325a91",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "RPT Rete professioni tecniche",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti dell'Unione Province d'Italia (UPI), di CGIL, CISL e UIL, del Corpo nazionale dei vigili del fuoco, dell'Istituto nazionale di geofisica e vulcanologia (INGV), dell'Associazione nazionale comuni italiani (ANCI), del WWF e della Rete professioni tecniche (RPT), nell'ambito dell'esame dello schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (Atto n. 477)",
+   "seduta": "Seduta del 21/12/2026",
+   "data": "2026-12-22",
+   "ora": "16:19",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.109727.22-12-2026-16-19-37.340.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "d-OCD18-24068",
+   "fonte": "dossier",
+   "organo": "Rapporti con l'Unione europea",
+   "materia": "",
+   "titolo": "Elementi per la verifica di sussidiarietà - Proposta di regolamento che istituisce un quadro per rafforzare la resilienza ai cambiamenti climatici",
+   "tipo": "",
+   "data": "2026-12-22",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24068/elementi-verifica-sussidiarieta-proposta-regolamento-che-istituisce-quadro-rafforzare-resilienza-ai-cambiamenti-climatici.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "d-OCD18-24070",
+   "fonte": "dossier",
+   "organo": "Rapporti con l'Unione europea",
+   "materia": "",
+   "titolo": "Elementi per la verifica di sussidiarietà - Il sistema di comunicazione critica dell'Unione europea (EUCCS) e il suo utilizzo da parte dei servizi di protezione civile",
+   "tipo": "",
+   "data": "2026-12-22",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24070/elementi-verifica-sussidiarieta-sistema-comunicazione-critica-unione-europea-euccs-e-suo-utilizzo-parte-servizi-protezione-civile.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-22T18:01:19Z"
+  },
+  {
+   "id": "d-OCD18-24049",
+   "fonte": "dossier",
+   "organo": "Studi - Osservatorio legislativo e parlamentare",
+   "materia": "",
+   "titolo": "Legge di delegazione europea 2026",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-22",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24049/legge-delegazione-europea-2026.html",
+   "atto": "",
+   "senato": true,
+   "visto": "2026-12-22T18:01:19Z"
+  },
   {
    "id": "c-48d41829d94eaa",
    "fonte": "commissione",
@@ -222,7 +451,7 @@
    "materia": "Energia e Ambiente",
    "titolo": "CISL",
    "tipo": "Memoria",
-   "contesto": "Audizione informale, in videoconferenza, di rappresentanti dell’Unione Province d’Italia (UPI), di CGIL, CISL e UIL, del Corpo nazionale dei vigili del fuoco, dell’Istituto nazionale di geofisica e vulcanologia (INGV), dell’Associazione nazionale comuni italiani (ANCI), di WWF e della Rete professioni tecniche (RPT), nell’ambito dell’esame dello schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (Atto n. 477).",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti dell'Unione Province d'Italia (UPI), di CGIL, CISL e UIL, del Corpo nazionale dei vigili del fuoco, dell'Istituto nazionale di geofisica e vulcanologia (INGV), dell'Associazione nazionale comuni italiani (ANCI), del WWF e della Rete professioni tecniche (RPT), nell'ambito dell'esame dello schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (Atto n. 477)",
    "seduta": "Seduta del 21/12/2026",
    "data": "2026-12-22",
    "ora": "08:59",
@@ -344,7 +573,7 @@
    "materia": "Energia e Ambiente",
    "titolo": "CGIL",
    "tipo": "Memoria",
-   "contesto": "Audizione informale, in videoconferenza, di rappresentanti dell’Unione Province d’Italia (UPI), di CGIL, CISL e UIL, del Corpo nazionale dei vigili del fuoco, dell’Istituto nazionale di geofisica e vulcanologia (INGV), dell’Associazione nazionale comuni italiani (ANCI), di WWF e della Rete professioni tecniche (RPT), nell’ambito dell’esame dello schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (Atto n. 477).",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti dell'Unione Province d'Italia (UPI), di CGIL, CISL e UIL, del Corpo nazionale dei vigili del fuoco, dell'Istituto nazionale di geofisica e vulcanologia (INGV), dell'Associazione nazionale comuni italiani (ANCI), del WWF e della Rete professioni tecniche (RPT), nell'ambito dell'esame dello schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (Atto n. 477)",
    "seduta": "Seduta del 21/12/2026",
    "data": "2026-12-21",
    "ora": "17:18",
@@ -382,7 +611,7 @@
    "materia": "Energia e Ambiente",
    "titolo": "UPI",
    "tipo": "Memoria",
-   "contesto": "Audizione informale, in videoconferenza, di rappresentanti dell’Unione Province d’Italia (UPI), di CGIL, CISL e UIL, del Corpo nazionale dei vigili del fuoco, dell’Istituto nazionale di geofisica e vulcanologia (INGV), dell’Associazione nazionale comuni italiani (ANCI), di WWF e della Rete professioni tecniche (RPT), nell’ambito dell’esame dello schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (Atto n. 477).",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti dell'Unione Province d'Italia (UPI), di CGIL, CISL e UIL, del Corpo nazionale dei vigili del fuoco, dell'Istituto nazionale di geofisica e vulcanologia (INGV), dell'Associazione nazionale comuni italiani (ANCI), del WWF e della Rete professioni tecniche (RPT), nell'ambito dell'esame dello schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (Atto n. 477)",
    "seduta": "Seduta del 21/12/2026",
    "data": "2026-12-21",
    "ora": "14:22",
@@ -1117,7 +1346,7 @@
    "titolo": "Legge di delegazione europea 2026",
    "tipo": "Elementi per l'esame in Assemblea",
    "data": "2026-12-16",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24044/legge-delegazione-europea-2026.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24044/legge-delegazione-europea-2026-1.html",
    "atto": "",
    "senato": true,
    "visto": "2026-12-16T19:01:19Z"
@@ -11497,236 +11726,6 @@
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101334.29-09-2026-15-23-21.596.pdf",
    "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "atto": "C. 2904",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-a85aa868abbf2a",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 2880 Governo - Contributo scritto CNOP",
-   "tipo": "Contributo scritto",
-   "contesto": "A.C. 2880 - \"Disposizioni in materia di organizzazione e funzionamento della Commissione centrale per gli esercenti le professioni sanitarie\" (2880)",
-   "seduta": "",
-   "data": "2026-09-29",
-   "ora": "14:53",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Progettodilegge/leg19.com02.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.92531.29-09-2026-14-53-50.407.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2880",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-90952ddb415c01",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 2904 - Memoria FISH",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, nell’ambito dell’esame della proposta di legge C. 2904 Gribaudo, recante “Modifica all’articolo 76 del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di patrocinio a spese dello Stato in favore delle persone offese da reati commessi con violazione delle norme per la prevenzione degli infortuni sul lavoro, da cui consegua totale inabilità o decesso”, di: Ore 12.30: rappresentanti di CGIL, CISL, UIL e UGL Ore 13.15: rappresentanti del Sindacato Autonomo di Polizia (SAP), del Sindacato Autonomo Polizia Penitenziaria (SAPPE) e ",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "14:01",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101433.29-09-2026-14-01-54.134.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2904",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-cc96153c7638b4",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "c. 2880 - Memoria FNO TSRM e PSTRP",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di Mariella Mainolfi, direttore della Direzione generale delle professioni sanitarie e delle politiche in favore del Servizio sanitario nazionale del Ministero della salute, nell'ambito dell'esame del disegno di legge C. 2880, recante «Disposizioni in materia di organizzazione e funzionamento della Commissione centrale per gli esercenti le professioni sanitarie»",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "13:30",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101427.29-09-2026-13-30-31.706.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2880",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-7d94df1c6b2418",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "Memoria Ufficio Parlamentare di Bilancio",
-   "tipo": "Memoria",
-   "contesto": "Audizione di Libero Monteforte, direttore del Servizio analisi macroeconomica dell'Ufficio parlamentare di bilancio",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "13:13",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.101285.29-09-2026-13-13-11.762.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-a8747dd62de8dd",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 2880 - Memoria FNOVI",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti della Federazione Nazionale degli Ordini della Professione di Ostetrica (FNOPO), in videoconferenza, della Federazione Nazionale Ordini Professioni Infermieristiche (FNOPI), in videoconferenza, della Federazione Ordini Farmacisti Italiani (FOFI), in videoconferenza, e della Federazione nazionale Collegi professionali Tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione (FNO TSRM e PSTRP), nell'ambito dell'esame del disegno di legge C. 2880, recante «Disposizioni in materia di organizzazione ",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "11:50",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101195.29-09-2026-11-50-51.410.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2880",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-97f72558c552e4",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 2880 - Memoria FNOB",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti della Federazione Nazionale degli Ordini dei Biologi (FNOB), della Federazione Nazionale Ordini Veterinari Italiani (FNOVI), in videoconferenza, di Salutequità e di ANAAO ASSOMED, in videoconferenza, nell'ambito dell'esame del disegno di legge C. 2880, recante «Disposizioni in materia di organizzazione e funzionamento della Commissione centrale per gli esercenti le professioni sanitarie»",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "11:50",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101191.29-09-2026-11-50-10.857.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2880",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-2a3d5b9ac5853e",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "Mediaset",
-   "tipo": "Memoria",
-   "contesto": "Audizione di Stefano Selli, direttore relazioni istituzionali Italia di Mediaset S.p.A. e Jacopo Ricci, direttore relazioni istituzionali Italia di Mediaset S.p.A.",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "11:22",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.101295.29-09-2026-11-22-26.350.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-70f038dbc10a5f",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "Memoria Unioncamere",
-   "tipo": "Memoria",
-   "contesto": "Audizione, in videoconferenza, di Tiziana Pompei, vice segretario generale di Unioncamere e Gaetano Fausto Esposito, direttore generale Centro studi delle Camere di commercio G. Tagliacarne",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "09:43",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.101281.29-09-2026-09-43-06.573.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23635",
-   "fonte": "dossier",
-   "organo": "Bilancio dello Stato",
-   "materia": "Economico",
-   "titolo": "DL 143-2026: Disposizioni urgenti in materia di obbligo di compostabilità di determinate tipologie di imballaggi",
-   "tipo": "",
-   "data": "2026-09-29",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23635/dl-143-2026-disposizioni-urgenti-materia-obbligo-compostabilita-determinate-tipologie-imballaggi.html",
-   "atto": "",
-   "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23560",
-   "fonte": "dossier",
-   "organo": "Studi - Istituzioni",
-   "materia": "",
-   "titolo": "Schema di decreto legislativo recante disciplina in materia di funzioni, compiti e rapporto di impiego del personale del Corpo nazionale dei vigili del fuoco",
-   "tipo": "Schede di lettura",
-   "data": "2026-09-29",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23560/schema-decreto-legislativo-recante-disciplina-materia-funzioni-compiti-e-rapporto-impiego-del-personale-del-corpo-nazionale-vigili.html",
-   "atto": "",
-   "senato": true,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23649",
-   "fonte": "dossier",
-   "organo": "Controllo parlamentare",
-   "materia": "",
-   "titolo": "Le relazioni da obbligo di legge - Monitoraggio e controllo - XIX Settembre 2026",
-   "tipo": "",
-   "data": "2026-09-29",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23649/le-relazioni-obbligo-legge-monitoraggio-e-controllo-xix-settembre-2026.html",
-   "atto": "",
-   "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23651",
-   "fonte": "dossier",
-   "organo": "Studi - Bilancio",
-   "materia": "Economico",
-   "titolo": "Disposizioni urgenti per la funzionalità della pubblica amministrazione e degli enti territoriali, nonché in materia di protezione civile",
-   "tipo": "A.S. 2047",
-   "data": "2026-09-29",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23651/disposizioni-urgenti-funzionalita-della-pubblica-amministrazione-e-degli-enti-territoriali-nonche-materia-protezione-civile.html",
-   "atto": "",
-   "senato": true,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23641",
-   "fonte": "dossier",
-   "organo": "Rapporti con l'Unione europea",
-   "materia": "",
-   "titolo": "Elementi per la verifica di sussidiarietà - Il pacchetto sulla sovranità tecnologica",
-   "tipo": "",
-   "data": "2026-09-29",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23641/elementi-verifica-sussidiarieta-pacchetto-sulla-sovranita-tecnologica.html",
-   "atto": "",
-   "senato": false,
    "visto": "2026-10-10T14:59:48Z",
    "iniziale": true
   }
