@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-22T01:58:55Z",
+ "aggiornato": "2026-12-22T11:01:16Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-22T11:01:16Z",
+   "nuovi": 3
+  },
   {
    "quando": "2026-12-22T01:58:55Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-17T23:23:10Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-17T22:41:40Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-22T01:58:55Z"
+   "ultimaLettura": "2026-12-22T11:01:16Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 920,
-   "ultimaLettura": "2026-12-22T01:58:55Z"
+   "trovati": 921,
+   "ultimaLettura": "2026-12-22T11:01:16Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-22T01:58:55Z"
+   "ultimaLettura": "2026-12-22T11:01:16Z"
   },
   {
    "id": "comm6",
@@ -154,15 +154,15 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-22T01:58:55Z"
+   "ultimaLettura": "2026-12-22T11:01:16Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
-   "trovati": 1661,
-   "ultimaLettura": "2026-12-22T01:58:55Z"
+   "trovati": 1662,
+   "ultimaLettura": "2026-12-22T11:01:16Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,67 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1736,
-   "ultimaLettura": "2026-12-22T01:58:55Z"
+   "ultimaLettura": "2026-12-22T11:01:16Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-48d41829d94eaa",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Contributo scritto AIGI",
+   "tipo": "Contributo scritto",
+   "contesto": "A.C. 3127-2952 - \"Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231\" (3127)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "10:30",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Progettodilegge/leg19.com02.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.106780.22-12-2026-10-30-19.622.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-22T11:01:16Z"
+  },
+  {
+   "id": "c-40602db6ddb209",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "CNG",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-22",
+   "ora": "09:23",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.22-12-2026-09-23-28.379.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-22T11:01:16Z"
+  },
+  {
+   "id": "c-09bf492a3d17ec",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "CISL",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti dell’Unione Province d’Italia (UPI), di CGIL, CISL e UIL, del Corpo nazionale dei vigili del fuoco, dell’Istituto nazionale di geofisica e vulcanologia (INGV), dell’Associazione nazionale comuni italiani (ANCI), di WWF e della Rete professioni tecniche (RPT), nell’ambito dell’esame dello schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (Atto n. 477).",
+   "seduta": "Seduta del 21/12/2026",
+   "data": "2026-12-22",
+   "ora": "08:59",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.109727.22-12-2026-08-59-54.442.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-22T11:01:16Z"
+  },
   {
    "id": "d-OCD18-24017",
    "fonte": "dossier",
@@ -11670,54 +11727,6 @@
    "link": "https://temi.camera.it/leg19/dossier/OCD18-23641/elementi-verifica-sussidiarieta-pacchetto-sulla-sovranita-tecnologica.html",
    "atto": "",
    "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23645",
-   "fonte": "dossier",
-   "organo": "Rapporti con l'Unione europea",
-   "materia": "",
-   "titolo": "Elementi per la verifica di sussidiarietà - Proposta di regolamento relativo all'adeguamento alle esigenze future delle bollette dell'energia elettrica nell'UE mediante la riduzione dei costi del sistema e la promozione dell'elettrificazione e della digitalizzazione",
-   "tipo": "",
-   "data": "2026-09-29",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23645/elementi-verifica-sussidiarieta-proposta-regolamento-relativo-all-adeguamento-alle-esigenze-future-bollette-energia-elettrica-nell.html",
-   "atto": "",
-   "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23648",
-   "fonte": "dossier",
-   "organo": "Rapporti con l'Unione europea",
-   "materia": "",
-   "titolo": "Elementi per la verifica di sussidiarietà - Proposte legislative per il rafforzamento della cooperazione giudiziaria in materia penale e di polizia",
-   "tipo": "",
-   "data": "2026-09-29",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23648/elementi-verifica-sussidiarieta-proposte-legislative-rafforzamento-della-cooperazione-giudiziaria-materia-penale-e-polizia.html",
-   "atto": "",
-   "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-48dc24e3a41a82",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "Prof. Nicoletti, rettore Unicampania",
-   "tipo": "Contributo scritto",
-   "contesto": "Indagine conoscitiva sulla capacità competitiva del sistema Italia, sulle dinamiche del PIL nel periodo 1992–2025 in rapporto alla media UE e sulle leve di intervento sui settori produttivi per sostenere la crescita economica",
-   "seduta": "",
-   "data": "2026-09-28",
-   "ora": "16:41",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Indagine/leg19.com10.Indagine.Contributo%20Scritto.PUBBLICO.ideGes.85364.28-09-2026-16-41-23.375.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
    "visto": "2026-10-10T14:59:48Z",
    "iniziale": true
   }
