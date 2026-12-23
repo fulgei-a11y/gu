@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-23T11:01:20Z",
+ "aggiornato": "2026-12-23T18:01:14Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-23T18:01:14Z",
+   "nuovi": 12
+  },
   {
    "quando": "2026-12-23T11:01:20Z",
    "nuovi": 4
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-18T21:39:52Z",
    "nuovi": 1
-  },
-  {
-   "quando": "2026-12-18T20:01:14Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,15 +130,15 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-23T11:01:20Z"
+   "ultimaLettura": "2026-12-23T18:01:14Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
-   "trovati": 921,
-   "ultimaLettura": "2026-12-23T11:01:20Z"
+   "trovati": 922,
+   "ultimaLettura": "2026-12-23T18:01:14Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-23T11:01:20Z"
+   "ultimaLettura": "2026-12-23T18:01:14Z"
   },
   {
    "id": "comm6",
@@ -154,26 +154,230 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-23T11:01:20Z"
+   "ultimaLettura": "2026-12-23T18:01:14Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
-   "trovati": 1668,
-   "ultimaLettura": "2026-12-23T11:01:20Z"
+   "trovati": 1674,
+   "ultimaLettura": "2026-12-23T18:01:14Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
-   "trovati": 1744,
-   "ultimaLettura": "2026-12-23T11:01:20Z"
+   "trovati": 1745,
+   "ultimaLettura": "2026-12-23T18:01:14Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-8c4b2fb62d5aa7",
+   "fonte": "commissione",
+   "organo": "II Giustizia",
+   "commissioni": [
+    "II"
+   ],
+   "materia": "Giustizia",
+   "titolo": "C. 3127 - Memoria Confcommercio",
+   "tipo": "Contributo scritto",
+   "contesto": "A.C. 3127-2952 - \"Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231\" (3127)",
+   "seduta": "",
+   "data": "2026-12-23",
+   "ora": "18:02",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Progettodilegge/leg19.com02.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.106780.23-12-2026-18-02-59.462.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
+   "atto": "C. 3127",
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "c-30fab7128faabe",
+   "fonte": "commissione",
+   "organo": "X Attività produttive",
+   "commissioni": [
+    "X"
+   ],
+   "materia": "Economico",
+   "titolo": "Direzione generale Archeologia belle arti e paesaggio",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 480 - Schema di decreto legislativo recante riordino e coordinamento delle disposizioni concernenti la concessione di spazi e aree pubblici di interesse culturale o paesaggistico alle imprese alberghiere e alle attività di pubblico esercizio per l'installazione di strutture amovibili funzionali all'attività esercitata (480)",
+   "seduta": "",
+   "data": "2026-12-23",
+   "ora": "17:46",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108799.23-12-2026-17-46-12.366.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
+   "atto": "A.G. 480",
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "c-f472b3c54a3f24",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "Corpo nazionale dei vigili del fuoco",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti dell'Unione Province d'Italia (UPI), di CGIL, CISL e UIL, del Corpo nazionale dei vigili del fuoco, dell'Istituto nazionale di geofisica e vulcanologia (INGV), dell'Associazione nazionale comuni italiani (ANCI), del WWF e della Rete professioni tecniche (RPT), nell'ambito dell'esame dello schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (Atto n. 477)",
+   "seduta": "Seduta del 21/12/2026",
+   "data": "2026-12-23",
+   "ora": "16:25",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.109727.23-12-2026-16-25-17.572.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "c-679dd29e7664ff",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "ANAC",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-23",
+   "ora": "15:51",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.23-12-2026-15-51-19.732.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "c-46658228a51b7c",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "Fondazione Inarcassa",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-23",
+   "ora": "15:42",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.23-12-2026-15-42-52.042.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "c-e9c93945264489",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "ANIA",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-23",
+   "ora": "13:25",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.23-12-2026-13-25-42.006.docx",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "c-0de76a51f1f3b6",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "CNAPPC",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-23",
+   "ora": "13:03",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.23-12-2026-13-03-01.272.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "c-2ad3cb1c9e6556",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "Confagricoltura",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-23",
+   "ora": "12:03",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.23-12-2026-12-03-01.039.docx",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "d-OCD18-24081",
+   "fonte": "dossier",
+   "organo": "Studi - Bilancio",
+   "materia": "Economico",
+   "titolo": "Legge di bilancio 2027 - Sintesi del contenuto",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-23",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24081/legge-bilancio-2027-sintesi-del-contenuto.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "d-OCD18-24079",
+   "fonte": "dossier",
+   "organo": "Studi - Bilancio",
+   "materia": "Economico",
+   "titolo": "Legge di bilancio 2027 - Volume II - Articolo 1, commi 291-643",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-23",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24079/legge-bilancio-2027-volume-ii-articolo-1-commi-291-643.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "d-OCD18-24080",
+   "fonte": "dossier",
+   "organo": "Studi - Bilancio",
+   "materia": "Economico",
+   "titolo": "Legge di bilancio 2027 - Volume III - Articolo 1, comma 644- Articolo 21",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-23",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24080/legge-bilancio-2027-volume-iii-articolo-1-comma-644-articolo-21.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-23T18:01:14Z"
+  },
+  {
+   "id": "d-OCD18-24078",
+   "fonte": "dossier",
+   "organo": "Studi - Bilancio",
+   "materia": "Economico",
+   "titolo": "Legge di bilancio 2027 - Volume I - Articolo 1, commi 1-290",
+   "tipo": "Schede di lettura",
+   "data": "2026-12-23",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24078/legge-bilancio-2027-volume-i-articolo-1-commi-1-290.html",
+   "atto": "",
+   "senato": false,
+   "visto": "2026-12-23T18:01:14Z"
+  },
   {
    "id": "c-c20be551cc9215",
    "fonte": "commissione",
@@ -557,7 +761,7 @@
    "titolo": "Legge di bilancio 2027 - Volume II - Articolo 1, commi 291-643",
    "tipo": "Articolo 1, commi 291-643",
    "data": "2026-12-21",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24069/legge-bilancio-2027-volume-ii-articolo-1-commi-291-643.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24069/legge-bilancio-2027-volume-ii-articolo-1-commi-291-643-1.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-21T20:08:48Z"
@@ -583,7 +787,7 @@
    "titolo": "Legge di bilancio 2027 - Volume I - Articolo 1, commi 1-290",
    "tipo": "Articolo 1, commi 1-290",
    "data": "2026-12-21",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24036/legge-bilancio-2027-volume-i-articolo-1-commi-1-290.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24036/legge-bilancio-2027-volume-i-articolo-1-commi-1-290-1.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-21T20:08:48Z"
@@ -596,7 +800,7 @@
    "titolo": "Legge di bilancio 2027 - Volume III - Articolo 1, comma 644-Articolo 21",
    "tipo": "Articolo 1, comma 644-Articolo 21",
    "data": "2026-12-21",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24071/legge-bilancio-2027-volume-iii-articolo-1-comma-644-articolo-21.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24071/legge-bilancio-2027-volume-iii-articolo-1-comma-644-articolo-21-1.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-21T20:08:48Z"
@@ -769,7 +973,7 @@
    "titolo": "Legge di bilancio 2027 - Sintesi del contenuto",
    "tipo": "Schede di lettura",
    "data": "2026-12-21",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24066/legge-bilancio-2027-sintesi-del-contenuto.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24066/legge-bilancio-2027-sintesi-del-contenuto-1.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-21T18:01:14Z"
@@ -866,7 +1070,7 @@
    "titolo": "Legge di bilancio 2027 - Sintesi del contenuto",
    "tipo": "Schede di lettura",
    "data": "2026-12-20",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-24034/legge-bilancio-2027-sintesi-del-contenuto-1.html",
+   "link": "https://temi.camera.it/leg19/dossier/OCD18-24034/legge-bilancio-2027-sintesi-del-contenuto-2.html",
    "atto": "",
    "senato": false,
    "visto": "2026-12-20T18:01:18Z"
@@ -11506,222 +11710,6 @@
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Progettodilegge/leg19.com02.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.99874.30-09-2026-11-01-05.977.pdf",
    "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "atto": "C. 3068",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-c0fe8d2cad1efc",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 3068 - Memoria Confprofessioni",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, nell’ambito dell’esame del disegno di legge C. 3068, approvato dal Senato, recante “Delega al Governo per la riforma della disciplina degli ordinamenti professionali”, di: Ore 10.15: rappresentanti delle Associazioni sportive italiane (ASI), dell’Associazione Italiana Architettura del Paesaggio (AIAPP), di CoLAP (coordinamento libere associazioni professionali), di Confprofessioni e di Confassociazioni Ore 11.15: Aniello Tirelli, esperto Ore 11.30: rappresentanti di Vivace CISL Ore 11.45: rappresentanti di ACTA Coord. Nazionale - Associazione sindacale (Associazione Consul",
-   "seduta": "Seduta del 30/09/2026",
-   "data": "2026-09-30",
-   "ora": "10:46",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101495.30-09-2026-10-46-48.795.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 3068",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-04bec144089cc5",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 3068 - Memoria CNA",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti di CNA, nell'ambito dell'esame del disegno di legge C. 3068, approvato dal Senato, recante «Delega al Governo per la riforma della disciplina degli ordinamenti professionali»",
-   "seduta": "Seduta del 30/09/2026",
-   "data": "2026-09-30",
-   "ora": "10:45",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101260.30-09-2026-10-45-52.491.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 3068",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-21389a3c5be764",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 3068 - Memoria Assoprofessioni",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, in videoconferenza, di rappresentanti di Assoprofessioni, nell'ambito dell'esame del disegno di legge C. 3068, approvato dal Senato, recante «Delega al Governo per la riforma della disciplina degli ordinamenti professionali»",
-   "seduta": "Seduta del 30/09/2026",
-   "data": "2026-09-30",
-   "ora": "10:42",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101255.30-09-2026-10-42-38.315.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 3068",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-00b78805bd17b5",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 3068 - Memoria Professioni italiane",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, nell’ambito dell’esame del disegno di legge C. 3068, approvato dal Senato, recante “Delega al Governo per la riforma della disciplina degli ordinamenti professionali”, di: Ore 10.15: rappresentanti delle Associazioni sportive italiane (ASI), dell’Associazione Italiana Architettura del Paesaggio (AIAPP), di CoLAP (coordinamento libere associazioni professionali), di Confprofessioni e di Confassociazioni Ore 11.15: Aniello Tirelli, esperto Ore 11.30: rappresentanti di Vivace CISL Ore 11.45: rappresentanti di ACTA Coord. Nazionale - Associazione sindacale (Associazione Consul",
-   "seduta": "Seduta del 30/09/2026",
-   "data": "2026-09-30",
-   "ora": "10:41",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101495.30-09-2026-10-41-43.133.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 3068",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-cf99fe688a7c45",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 3068 - Memoria CoLAP",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, nell’ambito dell’esame del disegno di legge C. 3068, approvato dal Senato, recante “Delega al Governo per la riforma della disciplina degli ordinamenti professionali”, di: Ore 10.15: rappresentanti delle Associazioni sportive italiane (ASI), dell’Associazione Italiana Architettura del Paesaggio (AIAPP), di CoLAP (coordinamento libere associazioni professionali), di Confprofessioni e di Confassociazioni Ore 11.15: Aniello Tirelli, esperto Ore 11.30: rappresentanti di Vivace CISL Ore 11.45: rappresentanti di ACTA Coord. Nazionale - Associazione sindacale (Associazione Consul",
-   "seduta": "Seduta del 30/09/2026",
-   "data": "2026-09-30",
-   "ora": "10:40",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101495.30-09-2026-10-40-27.154.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 3068",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-4616421074d9db",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 2880 - memoria FNOPO",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti della Federazione Nazionale degli Ordini della Professione di Ostetrica (FNOPO), in videoconferenza, della Federazione Nazionale Ordini Professioni Infermieristiche (FNOPI), in videoconferenza, della Federazione Ordini Farmacisti Italiani (FOFI), in videoconferenza, e della Federazione nazionale Collegi professionali Tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione (FNO TSRM e PSTRP), nell'ambito dell'esame del disegno di legge C. 2880, recante «Disposizioni in materia di organizzazione ",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-30",
-   "ora": "09:52",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101195.30-09-2026-09-52-40.641.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2880",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23658",
-   "fonte": "dossier",
-   "organo": "Studi - Giustizia",
-   "materia": "Giustizia",
-   "titolo": "Delega al Governo per la riforma della disciplina dell'ordinamento della professione di dottore commercialista e di esperto contabile",
-   "tipo": "Schede di lettura",
-   "data": "2026-09-30",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23658/delega-al-governo-riforma-della-disciplina-ordinamento-della-professione-dottore-commercialista-e-esperto-contabile.html",
-   "atto": "",
-   "senato": true,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23634",
-   "fonte": "dossier",
-   "organo": "Bilancio dello Stato",
-   "materia": "Economico",
-   "titolo": "Disposizioni in materia di elezioni della Camera dei deputati e del Senato della Repubblica",
-   "tipo": "",
-   "data": "2026-09-30",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23634/disposizioni-materia-elezioni-della-camera-deputati-e-del-senato-della-repubblica.html",
-   "atto": "",
-   "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23630",
-   "fonte": "dossier",
-   "organo": "Bilancio dello Stato",
-   "materia": "Economico",
-   "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
-   "tipo": "",
-   "data": "2026-09-30",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23630/riconoscimento-e-tutela-persone-che-assistono-e-si-prendono-cura-propri-cari-1.html",
-   "atto": "",
-   "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "d-OCD18-23647",
-   "fonte": "dossier",
-   "organo": "Studi - Cultura",
-   "materia": "",
-   "titolo": "Disposizioni in materia di formazione delle classi nelle scuole di ogni ordine e grado e di dimensionamento della rete scolastica",
-   "tipo": "Schede di lettura",
-   "data": "2026-09-30",
-   "link": "https://temi.camera.it/leg19/dossier/OCD18-23647/disposizioni-materia-formazione-classi-nelle-scuole-ogni-ordine-e-grado-e-dimensionamento-della-rete-scolastica.html",
-   "atto": "",
-   "senato": false,
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-f1f91ee50d2aa7",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "CNA e Confartigianato",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di Roberto Danovaro, professore ordinario di ecologia presso l'università politecnica delle Marche, in videoconferenza, di rappresentanti di Federturismo, in videoconferenza, di rappresentanti della Confederazione nazionale dell'artigianato e della piccola e media impresa (CNA) e di rappresentanti di WWF, in videoconferenza, nell'ambito dell'esame, in sede referente, della proposta di legge C. 2140 Andreuzza recante Istituzione della qualifica di comunità marina o lacuale e disposizioni per il sostegno dell'erogazione dei servizi pubblici nei comuni soggetti a rilevanti var",
-   "seduta": "Seduta del 30/09/2026",
-   "data": "2026-09-29",
-   "ora": "17:16",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.101315.29-09-2026-17-16-55.121.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "C. 2140",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-f6661a492bb506",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 2904 Gribaudo - Memoria UIL",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti di CGIL, CISL, UIL e UGL, nell'ambito dell'esame della proposta di legge C. 2904 Gribaudo, recante «Modifica all'articolo 76 del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di patrocinio a spese dello Stato in favore delle persone offese da reati commessi con violazione delle norme per la prevenzione degli infortuni sul lavoro, da cui consegua totale inabilità o decesso»",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "17:00",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101322.29-09-2026-17-00-44.037.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2904",
    "visto": "2026-10-10T14:59:48Z",
    "iniziale": true
   }
