@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-23T00:12:28Z",
+ "aggiornato": "2026-12-23T11:01:20Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-23T11:01:20Z",
+   "nuovi": 4
+  },
   {
    "quando": "2026-12-23T00:12:28Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-18T20:01:14Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-18T19:01:18Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-23T00:12:28Z"
+   "ultimaLettura": "2026-12-23T11:01:20Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 921,
-   "ultimaLettura": "2026-12-23T00:12:28Z"
+   "ultimaLettura": "2026-12-23T11:01:20Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-23T00:12:28Z"
+   "ultimaLettura": "2026-12-23T11:01:20Z"
   },
   {
    "id": "comm6",
@@ -154,15 +154,15 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-23T00:12:28Z"
+   "ultimaLettura": "2026-12-23T11:01:20Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
    "ok": true,
-   "trovati": 1664,
-   "ultimaLettura": "2026-12-23T00:12:28Z"
+   "trovati": 1668,
+   "ultimaLettura": "2026-12-23T11:01:20Z"
   },
   {
    "id": "comm10",
@@ -170,10 +170,86 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1744,
-   "ultimaLettura": "2026-12-23T00:12:28Z"
+   "ultimaLettura": "2026-12-23T11:01:20Z"
   }
  ],
  "voci": [
+  {
+   "id": "c-c20be551cc9215",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "Anas",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-23",
+   "ora": "10:13",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.23-12-2026-10-13-26.506.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-23T11:01:20Z"
+  },
+  {
+   "id": "c-48b79252b79ad9",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "ActionAid",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-23",
+   "ora": "09:28",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.23-12-2026-09-28-12.808.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-23T11:01:20Z"
+  },
+  {
+   "id": "c-169138bb1e0893",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "Corte dei Conti",
+   "tipo": "Contributo scritto",
+   "contesto": "A.G. 477 - Schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (477)",
+   "seduta": "",
+   "data": "2026-12-23",
+   "ora": "09:11",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.108298.23-12-2026-09-11-13.463.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-23T11:01:20Z"
+  },
+  {
+   "id": "c-4fee2375596340",
+   "fonte": "commissione",
+   "organo": "VIII Ambiente",
+   "commissioni": [
+    "VIII"
+   ],
+   "materia": "Energia e Ambiente",
+   "titolo": "WWF",
+   "tipo": "Memoria",
+   "contesto": "Audizione informale, in videoconferenza, di rappresentanti dell'Unione Province d'Italia (UPI), di CGIL, CISL e UIL, del Corpo nazionale dei vigili del fuoco, dell'Istituto nazionale di geofisica e vulcanologia (INGV), dell'Associazione nazionale comuni italiani (ANCI), del WWF e della Rete professioni tecniche (RPT), nell'ambito dell'esame dello schema di decreto legislativo recante riforma del codice della protezione civile, di cui al decreto legislativo 2 gennaio 2018, n. 1 (Atto n. 477)",
+   "seduta": "Seduta del 21/12/2026",
+   "data": "2026-12-23",
+   "ora": "09:06",
+   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.109727.23-12-2026-09-06-02.648.pdf",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "atto": "A.G. 477",
+   "visto": "2026-12-23T11:01:20Z"
+  },
   {
    "id": "c-9c56a86d6108e3",
    "fonte": "commissione",
@@ -11644,86 +11720,6 @@
    "data": "2026-09-29",
    "ora": "17:00",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101322.29-09-2026-17-00-44.037.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2904",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-9365b8509b19cd",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 2904 - Memoria OCF",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale, nell’ambito dell’esame della proposta di legge C. 2904 Gribaudo, recante “Modifica all’articolo 76 del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di patrocinio a spese dello Stato in favore delle persone offese da reati commessi con violazione delle norme per la prevenzione degli infortuni sul lavoro, da cui consegua totale inabilità o decesso”, di: Ore 12.30: rappresentanti di CGIL, CISL, UIL e UGL Ore 13.15: rappresentanti del Sindacato Autonomo di Polizia (SAP), del Sindacato Autonomo Polizia Penitenziaria (SAPPE) e ",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "15:58",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101433.29-09-2026-15-58-48.759.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2904",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-68120d28d7dfe6",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 2880 - Memoria FOFI",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di Mariella Mainolfi, direttore della Direzione generale delle professioni sanitarie e delle politiche in favore del Servizio sanitario nazionale del Ministero della salute, nell'ambito dell'esame del disegno di legge C. 2880, recante «Disposizioni in materia di organizzazione e funzionamento della Commissione centrale per gli esercenti le professioni sanitarie»",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "15:52",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101427.29-09-2026-15-52-56.047.doc",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "atto": "C. 2880",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-95051a98c24812",
-   "fonte": "commissione",
-   "organo": "X Attività produttive",
-   "commissioni": [
-    "X"
-   ],
-   "materia": "Economico",
-   "titolo": "Ferrovie dello Stato",
-   "tipo": "Memoria",
-   "contesto": "Sulla capacità competitiva del sistema Italia, sulle dinamiche del PIL nel periodo 1992-2025 in rapporto alla media UE e sulle leve di intervento sui settori produttivi per sostenere la crescita economica. Audizione di Giuseppe Inchingolo, vicedirettore generale corporate di Ferrovie dello Stato",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "15:46",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.101277.29-09-2026-15-46-11.947.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "atto": "",
-   "visto": "2026-10-10T14:59:48Z",
-   "iniziale": true
-  },
-  {
-   "id": "c-40c86e887dd820",
-   "fonte": "commissione",
-   "organo": "II Giustizia",
-   "commissioni": [
-    "II"
-   ],
-   "materia": "Giustizia",
-   "titolo": "C. 2904 Gribaudo - Memoria ANCORS",
-   "tipo": "Memoria",
-   "contesto": "Audizione informale di rappresentanti dell'Associazione Nazionale dei Consulenti e dei Responsabili della Sicurezza sul Lavoro (ANCORS) e dell'Associazione Nazionale fra Lavoratori Mutilati e Invalidi del Lavoro (ANMIL), nell'ambito dell'esame della proposta di legge C. 2904 Gribaudo, recante «Modifica all'articolo 76 del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di patrocinio a spese dello Stato in favore delle persone offese da reati commessi con violazione delle norme per la prevenzione degli infortuni sul lavoro, da cui consegua totale",
-   "seduta": "Seduta del 29/09/2026",
-   "data": "2026-09-29",
-   "ora": "15:23",
-   "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM02/Audizioni/leg19.com02.Audizioni.Memoria.PUBBLICO.ideGes.101334.29-09-2026-15-23-21.596.pdf",
    "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "atto": "C. 2904",
    "visto": "2026-10-10T14:59:48Z",
