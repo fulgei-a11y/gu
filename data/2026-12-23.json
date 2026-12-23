@@ -1,14 +1,150 @@
 {
   "date": "2026-12-23",
   "giorno": "mercoledì",
-  "updatedAt": "2026-12-23T18:01:14Z",
+  "updatedAt": "2026-12-23T19:01:12Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "nessuna_legge_interesse",
   "numero_gu": "298",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-23&numeroGazzetta=298",
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/23/298/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 298 del 23 dicembre 2026 contiene atti ministeriali di rilievo in materia ambientale ed energetica, tra cui l'aggiornamento del Fondo per la transizione energetica industriale. Completano il numero provvedimenti agricoli, universitari e comunicati ufficiali.",
+  "modello": "gemini-2.5-flash",
   "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "scartate": [
+    {
+      "codice_atto": "26A06654",
+      "materia": "Agricoltura",
+      "titolo": "DECRETO 28 ottobre 2026 - Modifiche al decreto 7 agosto 2023, recante disposizioni nazionali sui programmi operativi delle OP e AOP del settore dell'olio d'oliva e delle olive da tavola.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06654/sg"
+    },
+    {
+      "codice_atto": "26A06653",
+      "materia": "Università e Ricerca",
+      "titolo": "DECRETO 24 novembre 2026 - Ammissione al finanziamento e contestuale impegno delle attivita' di ricerca European Partnership - EUP AHW 2024.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06653/sg"
+    },
+    {
+      "codice_atto": "26A06643",
+      "materia": "Università e Ricerca",
+      "titolo": "DECRETO 11 dicembre 2026 - Modifiche del decreto 14 ottobre 2021, recante: «Autovalutazione, valutazione, accreditamento iniziale e periodico delle sedi e dei corsi di studio».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06643/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06644",
+      "categoria": "Energia e Ambiente",
+      "titolo": "DECRETO 3 dicembre 2026 - Modifiche del decreto 12 novembre 2021, recante «Attuazione del Fondo per la transizione energetica nel settore industriale - Compensazione dei costi indiretti della CO2», ai fini del recepimento della comunicazione della Commissione europea C/2026/196.",
+      "sintesi": "Modibfiche al decreto di attuazione del Fondo per la transizione energetica nel settore industriale per recepire la comunicazione UE sui costi indiretti della CO2.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06644/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26A06736",
+      "titolo": "Gazzetta Ufficiale Home torna all' indice torna alla lista gazzette --> torna ai risultati della ricerca torna alla ricerca torna all' indice Permalink torna alla ricerca torna all' indice Serie Generale n. 298 del 23-12-2026 Sommario ATTI DEGLI ORGANI COSTITUZIONALI CAMERA DEI DEPUTATI CONVOCAZIONE Convocazione del Parlamento in seduta comune.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06736/sg"
+    },
+    {
+      "codice": "26A06654",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 28 ottobre 2026 Modifiche al decreto 7 agosto 2023, recante disposizioni nazionali sui programmi operativi delle OP e AOP del settore dell'olio d'oliva e delle olive da tavola.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06654/sg"
+    },
+    {
+      "codice": "26A06644",
+      "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 3 dicembre 2026 Modifiche del decreto 12 novembre 2021, recante «Attuazione del Fondo per la transizione energetica nel settore industriale - Compensazione dei costi indiretti della CO2», ai fini del recepimento della comunicazione della Commissione europea C/2026/196.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06644/sg"
+    },
+    {
+      "codice": "26A06653",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 24 novembre 2026 Ammissione al finanziamento e contestuale impegno delle attivita' di ricerca European Partnership - EUP AHW 2024. (Decreto n. 530/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06653/sg"
+    },
+    {
+      "codice": "26A06643",
+      "titolo": "DECRETO 11 dicembre 2026 Modifiche del decreto 14 ottobre 2021, recante: «Autovalutazione, valutazione, accreditamento iniziale e periodico delle sedi e dei corsi di studio».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06643/sg"
+    },
+    {
+      "codice": "26A06476",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ezetimibe e atorvastatina, «Ezetimibe e Atorvastatina DOC Generici».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06476/sg"
+    },
+    {
+      "codice": "26A06477",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di clopidogrel e acido acetilsalicilico, «Clopidogrel e Acido acetilsalicilico EG».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06477/sg"
+    },
+    {
+      "codice": "26A06478",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di acido tioctico, «Oppotic»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06478/sg"
+    },
+    {
+      "codice": "26A06479",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di raltegravir, «Raltegravir Reddy».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06479/sg"
+    },
+    {
+      "codice": "26A06621",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di misoprostolo, «Gyxiny».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06621/sg"
+    },
+    {
+      "codice": "26A06622",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Ganfort»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06622/sg"
+    },
+    {
+      "codice": "26A06623",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Ganfort».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06623/sg"
+    },
+    {
+      "codice": "26A06624",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Guttalax».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06624/sg"
+    },
+    {
+      "codice": "26A06625",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Etosuccimide Glenmark».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06625/sg"
+    },
+    {
+      "codice": "26A06710",
+      "titolo": "COMUNICATO Avviso di pubblicazione di provvedimenti di classificazione e rimborsabilita', ed atti correlati, di specialita' medicinali sul portale «TrovaNormeFarmaco».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06710/sg"
+    },
+    {
+      "codice": "26A06735",
+      "titolo": "COMUNICATO Procedimento di retrocessione - 1° semestre 2026",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06735/sg"
+    },
+    {
+      "codice": "26A06658",
+      "titolo": "COMMISSIONE DI GARANZIA DEGLI STATUTI E PER LA TRASPARENZA E IL CONTROLLO DEI RENDICONTI DEI PARTITI POLITICI - COMUNICATO Statuto del partito «Südtiroler Volkspartei»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06658/sg"
+    },
+    {
+      "codice": "26A06645",
+      "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - COMUNICATO Passaggio dal demanio al patrimonio dello Stato dell'ex alveo del Rio Stella, nel Comune di Salo'",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06645/sg"
+    },
+    {
+      "codice": "26A06657",
+      "titolo": "COMUNICATO Autorizzazione al rilascio di certificazione CE sull'emissione acustica ambientale delle macchine ed attrezzature destinate a funzionare all'aperto per l'organismo «Vericert S.r.l.», in Fornace Zarattini.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06657/sg"
+    },
+    {
+      "codice": "26A06655",
+      "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO Approvazione del regolamento sanzionatorio per gli inadempimenti dichiarativi e contributivi collegati alle forme assicurative, di cui all'art. 2 della legge 29 novembre 1962, n. 1655, adottato con delibera n. 83/2026 dal consiglio di amministrazione dell'Ente nazionale di previdenza per gli addetti e gli impiegati in agricoltura, in data 30 settembre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06655/sg"
+    },
+    {
+      "codice": "26A06656",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - DIPARTIMENTO DELLE POLITICHE CONTRO LA DROGA E LE ALTRE DIPENDENZE - COMUNICATO Avviso pubblico finalizzato all'individuazione dei centri antiveleni da designare quali centri collaborativi di primo livello per gli aspetti clinico-tossicologici del sistema nazionale di allerta rapida per le droghe (NEWS-D).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06656/sg"
+    }
+  ]
 }
