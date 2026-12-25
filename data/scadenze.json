@@ -1,6 +1,6 @@
 {
-  "generato": "2026-12-25T22:33:51Z",
-  "oggi": "2026-12-25",
+  "generato": "2026-12-25T23:23:46Z",
+  "oggi": "2026-12-26",
   "decreti_legge": [
     {
       "numero": 200,
@@ -16,7 +16,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/06/26G00223/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 11
+      "giorni_mancanti": 10
     },
     {
       "numero": 205,
@@ -32,7 +32,7 @@
       "scheda": 1,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 16
+      "giorni_mancanti": 15
     },
     {
       "numero": 207,
@@ -48,7 +48,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/13/26G00227/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 18
+      "giorni_mancanti": 17
     },
     {
       "numero": 220,
@@ -64,7 +64,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 35
+      "giorni_mancanti": 34
     },
     {
       "numero": 193,
@@ -86,7 +86,7 @@
         "numero_gu": "296",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg"
       },
-      "giorni_mancanti": -3
+      "giorni_mancanti": -4
     },
     {
       "numero": 190,
@@ -108,7 +108,7 @@
         "numero_gu": "296",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg"
       },
-      "giorni_mancanti": -4
+      "giorni_mancanti": -5
     },
     {
       "numero": 185,
@@ -130,7 +130,7 @@
         "numero_gu": "291",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/sg"
       },
-      "giorni_mancanti": -10
+      "giorni_mancanti": -11
     },
     {
       "numero": 177,
@@ -152,7 +152,7 @@
         "numero_gu": "280",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg"
       },
-      "giorni_mancanti": -18
+      "giorni_mancanti": -19
     },
     {
       "numero": 170,
@@ -174,7 +174,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg"
       },
-      "giorni_mancanti": -26
+      "giorni_mancanti": -27
     },
     {
       "numero": 168,
@@ -197,7 +197,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg"
       },
-      "giorni_mancanti": -27
+      "giorni_mancanti": -28
     },
     {
       "numero": 167,
@@ -220,7 +220,7 @@
         "numero_gu": "271",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/20/26G00232/sg"
       },
-      "giorni_mancanti": -28
+      "giorni_mancanti": -29
     },
     {
       "numero": 162,
@@ -243,7 +243,7 @@
         "numero_gu": "267",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/16/26G00226/sg"
       },
-      "giorni_mancanti": -39
+      "giorni_mancanti": -40
     },
     {
       "numero": 157,
@@ -266,7 +266,7 @@
         "numero_gu": "261",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/09/26G00222/sg"
       },
-      "giorni_mancanti": -46
+      "giorni_mancanti": -47
     },
     {
       "numero": 154,
@@ -289,7 +289,7 @@
         "numero_gu": "249",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/26/26G00212/sg"
       },
-      "giorni_mancanti": -59
+      "giorni_mancanti": -60
     },
     {
       "numero": 153,
@@ -332,7 +332,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00193/sg"
       },
-      "giorni_mancanti": -80
+      "giorni_mancanti": -81
     },
     {
       "numero": 144,
@@ -355,7 +355,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00194/sg"
       },
-      "giorni_mancanti": -80
+      "giorni_mancanti": -81
     },
     {
       "numero": 139,
@@ -379,15 +379,6 @@
     }
   ],
   "entrate_in_vigore": [
-    {
-      "data": "2026-11-25",
-      "riferimento": "LEGGE 29 ottobre 2026, n. 203",
-      "titolo": "Modifiche al decreto del Presidente della Repubblica 30 settembre 1963, n. 1409, e all'articolo 41 del codice dei beni culturali e del paesaggio, di cui al decreto legislativo 22 gennaio 2004, n. 42, in materia di…",
-      "categoria": "",
-      "edizione": "2026-11-10",
-      "scheda": null,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/10/26G00219/sg"
-    },
     {
       "data": "2026-11-26",
       "riferimento": "DECRETO LEGISLATIVO 25 novembre 2026, n. 216",
