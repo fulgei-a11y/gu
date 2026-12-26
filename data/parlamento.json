@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-25T23:22:01Z",
+ "aggiornato": "2026-12-26T11:02:20Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-26T11:02:20Z",
+   "nuovi": 0
+  },
   {
    "quando": "2026-12-25T23:22:01Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-21T19:01:14Z",
    "nuovi": 1
-  },
-  {
-   "quando": "2026-12-21T18:01:14Z",
-   "nuovi": 11
   }
  ],
  "fonti": [
@@ -128,49 +128,49 @@
    "id": "dossier",
    "nome": "Dossier di Camera e Senato",
    "url": "https://temi.camera.it/leg19/dossier.html",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-25T23:22:01Z"
+   "ok": true,
+   "trovati": 60,
+   "ultimaLettura": "2026-12-26T11:02:20Z"
   },
   {
    "id": "comm2",
    "nome": "II Commissione Giustizia",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-25T23:22:01Z"
+   "ok": true,
+   "trovati": 922,
+   "ultimaLettura": "2026-12-26T11:02:20Z"
   },
   {
    "id": "comm5",
    "nome": "V Commissione Bilancio",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-25T23:22:01Z"
+   "ok": true,
+   "trovati": 764,
+   "ultimaLettura": "2026-12-26T11:02:20Z"
   },
   {
    "id": "comm6",
    "nome": "VI Commissione Finanze",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-25T23:22:01Z"
+   "ok": true,
+   "trovati": 549,
+   "ultimaLettura": "2026-12-26T11:02:20Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-25T23:22:01Z"
+   "ok": true,
+   "trovati": 1674,
+   "ultimaLettura": "2026-12-26T11:02:20Z"
   },
   {
    "id": "comm10",
    "nome": "X Commissione Attività produttive",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
-   "ok": false,
-   "errore": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ultimaLettura": "2026-12-25T23:22:01Z"
+   "ok": true,
+   "trovati": 1745,
+   "ultimaLettura": "2026-12-26T11:02:20Z"
   }
  ],
  "voci": [

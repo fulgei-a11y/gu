@@ -1,19 +1,12 @@
 {
-  "ultimoControllo": "2026-12-25T23:52:55Z",
-  "ultimoSuccesso": "2026-12-25T23:23:47Z",
-  "ok": false,
-  "problemi": [
-    "Il passaggio «Novità dal Parlamento» è terminato con: errore."
-  ],
+  "ultimoControllo": "2026-12-26T11:03:57Z",
+  "ultimoSuccesso": "2026-12-26T11:03:57Z",
+  "ok": true,
+  "problemi": [],
   "avvisi": [
-    "Parlamento – Dossier di Camera e Senato: HTTPError: HTTP Error 503: Service Unavailable",
-    "Parlamento – II Commissione Giustizia: HTTPError: HTTP Error 503: Service Unavailable",
-    "Parlamento – V Commissione Bilancio: HTTPError: HTTP Error 503: Service Unavailable",
-    "Parlamento – VI Commissione Finanze: HTTPError: HTTP Error 503: Service Unavailable",
-    "Parlamento – VIII Commissione Ambiente: HTTPError: HTTP Error 503: Service Unavailable",
-    "Parlamento – X Commissione Attività produttive: HTTPError: HTTP Error 503: Service Unavailable"
+    "Il feed RSS della Gazzetta non ha risposto: il numero dell'edizione è stato stimato."
   ],
   "ultimaEdizione": "2026-12-24",
   "elaborate": [],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/51866062216"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/51938181692"
 }
