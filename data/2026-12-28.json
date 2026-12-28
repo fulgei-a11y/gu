@@ -1,14 +1,224 @@
 {
   "date": "2026-12-28",
   "giorno": "lunedì",
-  "updatedAt": "2026-12-28T18:01:12Z",
+  "updatedAt": "2026-12-28T19:01:19Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "con_schede",
   "numero_gu": "300",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-28&numeroGazzetta=300",
-  "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/28/300/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 300 del 28 dicembre 2026 contiene la legge di conversione del decreto-legge recante misure urgenti per la continuità delle funzioni dell'ANAC e diversi decreti ministeriali e provvedimenti in materia economica, sanitaria e di pubblica amministrazione.",
+  "modello": "gemini-2.5-flash",
+  "schede": [
+    {
+      "codice_atto": "26G00258",
+      "titolo": "Conversione in legge del decreto-legge 6 novembre 2026, n. 200 (ANAC)",
+      "riferimento": "LEGGE 28 dicembre 2026, n. 236",
+      "categoria": "Economico",
+      "iter": "In vigore dal 29/12/2026",
+      "contesto": "Conversione in legge senza modificazioni del DL n. 200/2026 per assicurare la continuità operativa dell'ANAC.",
+      "misure": [
+        "Art. 1, comma 1 (del DL convertito): Il presidente e i componenti dell'ANAC, nominati con DPR 11 settembre 2020, continuano a esercitare le funzioni limitatamente agli atti di ordinaria amministrazione e a quelli indifferibili e urgenti, fino alla nomina dei successori e comunque non oltre quarantacinque giorni dall'entrata in vigore del decreto.",
+        "Art. 1, comma 2 (della legge): La legge entra in vigore il giorno successivo alla pubblicazione."
+      ],
+      "chi_interessato": "Autorità Nazionale Anticorruzione (ANAC), membri degli organi di vertice.",
+      "decorrenza": "29/12/2026",
+      "perche_conta": "Garantisce la continuità amministrativa e decisionale dell'Autorità anticorruzione in regime di prorogatio.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/sg",
+      "vigore": "29/12/2026"
+    }
+  ],
+  "scartate": [
+    {
+      "codice_atto": "26G00254",
+      "materia": "Pubblica Amministrazione / Ordinamento enti",
+      "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 13 novembre 2026, n. 237 - Regolamento recante modifica al dPCM n. 168/2012 sull'organizzazione dell'Ufficio dell'Autorità garante per l'infanzia e l'adolescenza.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00254/sg"
+    },
+    {
+      "codice_atto": "26A06712",
+      "materia": "Agricoltura e Sicurezza Alimentare",
+      "titolo": "MINISTERO DELLA DIFESA - DECRETO 12 ottobre 2026 - Definizione delle competenze del personale ispettivo dell'Arma dei carabinieri per la polizia agroalimentare.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06712/sg"
+    },
+    {
+      "codice_atto": "26A06695",
+      "materia": "Salute",
+      "titolo": "MINISTERO DELLA SALUTE - DECRETO 16 dicembre 2026 - Aggiornamento delle tabelle stupefacenti (inserimento nuove sostanze psicoattive in tabella I).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06695/sg"
+    },
+    {
+      "codice_atto": "26A06696",
+      "materia": "Salute",
+      "titolo": "MINISTERO DELLA SALUTE - DECRETO 16 dicembre 2026 - Aggiornamento delle tabelle stupefacenti (inserimento nuove sostanze nelle tabelle I e IV).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06696/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06713",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 18 dicembre 2026",
+      "sintesi": "Ripartizione del Fondo preordinato alla promozione di misure di sviluppo economico e social card per i residenti delle regioni interessate da estrazioni di idrocarburi nell'anno 2025.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06713/sg"
+    },
+    {
+      "codice_atto": "26A06737",
+      "categoria": "Economico",
+      "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 22 dicembre 2026, n. 1868/2026",
+      "sintesi": "Adozione della Linea di indirizzo prescrittivo per i farmaci anticoagulanti orali e abrogazione della Nota AIFA n. 97.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06737/sg"
+    },
+    {
+      "codice_atto": "26A06738",
+      "categoria": "Economico",
+      "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 22 dicembre 2026, n. 1869/2026",
+      "sintesi": "Adozione della Linea di indirizzo prescrittivo per i farmaci modificanti il decorso di malattia nella sclerosi multipla e abrogazione della Nota AIFA n. 65.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06738/sg"
+    },
+    {
+      "codice_atto": "26A06739",
+      "categoria": "Economico",
+      "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 22 dicembre 2026, n. 1879/2026",
+      "sintesi": "Istituzione della Nota AIFA N04 e abrogazione della Nota n. 82 con riclassificazione in classe C/RR di confezioni di montelukast.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06739/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00258",
+      "titolo": "LEGGE 28 dicembre 2026, n. 236 Conversione in legge del decreto-legge 6 novembre 2026, n. 200, recante misure urgenti per assicurare la continuita' delle funzioni dell'Autorita' nazionale anticorruzione (ANAC).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/sg",
+      "tipo": "LEGGE",
+      "vigore": "29/12/2026"
+    },
+    {
+      "codice": "26G00254",
+      "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 13 novembre 2026, n. 237 Regolamento recante modifica al decreto del Presidente del Consiglio dei ministri 20 luglio 2012, n. 168, concernente: «Regolamento recante l'organizzazione dell'Ufficio dell'Autorita' garante per l'infanzia e l'adolescenza, la sede e la gestione delle spese, a norma dell'articolo 5, comma 2, della legge 12 luglio 2011, n. 112».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00254/sg"
+    },
+    {
+      "codice": "26A06713",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 18 dicembre 2026 Ripartizione del Fondo preordinato alla promozione di misure di sviluppo economico e all'attivazione di una social card per i residenti delle regioni interessate dalle estrazioni di idrocarburi liquidi e gassosi nell'anno 2025.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06713/sg"
+    },
+    {
+      "codice": "26A06712",
+      "titolo": "MINISTERO DELLA DIFESA - DECRETO 12 ottobre 2026 Definizione delle competenze del personale ispettivo dell'Arma dei carabinieri che esercita funzioni di polizia agroalimentare e dei criteri generali per lo svolgimento delle attivita' ispettive.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06712/sg"
+    },
+    {
+      "codice": "26A06695",
+      "titolo": "MINISTERO DELLA SALUTE - DECRETO 16 dicembre 2026 Aggiornamento delle tabelle contenenti l'indicazione delle sostanze stupefacenti e psicotrope, di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309, e successive modificazioni e integrazioni. Inserimento nella tabella I di nuove sostanze psicoattive.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06695/sg"
+    },
+    {
+      "codice": "26A06696",
+      "titolo": "DECRETO 16 dicembre 2026 Aggiornamento delle tabelle contenenti l'indicazione delle sostanze stupefacenti e psicotrope, di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309, e successive modificazioni e integrazioni. Inserimento nella tabella I e nella tabella IV di nuove sostanze psicoattive.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06696/sg"
+    },
+    {
+      "codice": "26A06737",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' AGENZIA ITALIANA DEL FARMACO - DETERMINA 22 dicembre 2026 Adozione della Linea di indirizzo prescrittivo per il trattamento con farmaci anticoagulanti orali (L01) e contestuale abrogazione della Nota AIFA n. 97. (Determina n. 1868/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06737/sg"
+    },
+    {
+      "codice": "26A06738",
+      "titolo": "DETERMINA 22 dicembre 2026 Adozione della Linea di indirizzo prescrittivo per i farmaci modificanti il decorso di malattia (DMD) nella sclerosi multipla (L02) e contestuale abrogazione della Nota AIFA n. 65 e della scheda cartacea per la prescrizione dei farmaci per la sclerosi multipla. (Determina n. 1869/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06738/sg"
+    },
+    {
+      "codice": "26A06739",
+      "titolo": "DETERMINA 22 dicembre 2026 Istituzione della Nota AIFA N04 e contestuale abrogazione della Nota AIFA n. 82 con riclassificazione in classe C/RR delle confezioni da 10 mg dei medicinali contenenti montelukast. (Determina n. 1879/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06739/sg"
+    },
+    {
+      "codice": "26A06694",
+      "titolo": "AUTORITA' GARANTE PER L'INFANZIA E L'ADOLESCENZA - DECRETO 26 novembre 2026 Bilancio di previsione per l'esercizio finanziario 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06694/sg"
+    },
+    {
+      "codice": "26A06805",
+      "titolo": "TESTI COORDINATI E AGGIORNATI TESTO COORDINATO DEL - DECRETO-LEGGE 6 novembre 2026, n. 200 Ripubblicazione del testo del decreto-legge 6 novembre 2026, n. 200 (in Gazzetta Ufficiale - Serie generale - n. 259 del 6 novembre 2026), convertito, senza modificazioni, dalla legge 28 dicembre 2026, n. 236 (in questa stessa Gazzetta Ufficiale alla pag. 1), recante «Misure urgenti per assicurare la continuita' delle funzioni dell'Autorita' nazionale anticorruzione (ANAC).».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06805/sg",
+      "tipo": "DECRETO-LEGGE"
+    },
+    {
+      "codice": "26A06648",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di lenvatinib, «Lenvatinib Viatris».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06648/sg"
+    },
+    {
+      "codice": "26A06649",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di cianocobalamina, «Bemicrox»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06649/sg"
+    },
+    {
+      "codice": "26A06650",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'importazione parallela di taluni medicinali per uso umano.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06650/sg"
+    },
+    {
+      "codice": "26A06668",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di levotiroxina sodica, «Levotiroxina Renata».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06668/sg"
+    },
+    {
+      "codice": "26A06669",
+      "titolo": "COMUNICATO Rettifica dell'estratto della determina AAM/UPEN n. 238 del 31 luglio 2026, concernente l'autorizzazione all'immissione in commercio del medicinale per uso umano «Atorvastatina Medreg».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06669/sg"
+    },
+    {
+      "codice": "26A06670",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Yaz».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06670/sg"
+    },
+    {
+      "codice": "26A06697",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Maalox»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06697/sg"
+    },
+    {
+      "codice": "26A06698",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Effimia»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06698/sg"
+    },
+    {
+      "codice": "26A06699",
+      "titolo": "COMUNICATO Autorizzazione all'importazione parallela del medicinale per uso umano «Tobral»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06699/sg"
+    },
+    {
+      "codice": "26A06740",
+      "titolo": "COMUNICATO Avviso di pubblicazione di provvedimenti di classificazione e rimborsabilita', ed atti correlati, di specialita' medicinali sul portale «TrovaNormeFarmaco».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06740/sg"
+    },
+    {
+      "codice": "26A06717",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO Determinazione del rendimento medio ponderato annuo relativo all'emissione dei buoni poliennali del Tesoro decennali emessi nel 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06717/sg"
+    },
+    {
+      "codice": "26A06716",
+      "titolo": "MINISTERO DELLA CULTURA - COMUNICATO Criteri e modalita' straordinarie di erogazione dei contributi in favore delle attivita' dello spettacolo dal vivo negli anni 2026 e 2027 nei confronti degli organismi interessati dall'incendio del Teatro Sannazaro di Napoli, in corrispondenza degli stanziamenti del Fondo nazionale per lo spettacolo dal vivo.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06716/sg"
+    },
+    {
+      "codice": "26A06714",
+      "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO Approvazione della delibera adottata dal consiglio di amministrazione dell'Ente di previdenza ed assistenza pluricategoriale in data 29 ottobre 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06714/sg"
+    },
+    {
+      "codice": "26A06715",
+      "titolo": "COMUNICATO Determinazione della riduzione dei contributi previdenziali ed assistenziali in favore dei datori di lavoro del settore edile, per l'anno 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06715/sg"
+    },
+    {
+      "codice": "26A06680",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMUNICATO Proroga della nomina a Commissario straordinario per il recupero e valorizzazione dell'ex carcere borbonico dell'isola di Santo Stefano-Ventotene.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06680/sg"
+    }
+  ]
 }

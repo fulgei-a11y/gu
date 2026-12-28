@@ -1,23 +1,7 @@
 {
-  "generato": "2026-12-28T18:04:12Z",
+  "generato": "2026-12-28T19:03:32Z",
   "oggi": "2026-12-28",
   "decreti_legge": [
-    {
-      "numero": 200,
-      "anno": 2026,
-      "data_dl": "2026-11-06",
-      "riferimento": "Decreto-legge 6 novembre 2026, n. 200",
-      "titolo": "Misure urgenti per assicurare la continuità delle funzioni dell'Autorità nazionale anticorruzione (ANAC)",
-      "pubblicazione": "2026-11-06",
-      "numero_gu": "259",
-      "vigore": "2026-11-07",
-      "scadenza": "2027-01-05",
-      "categoria": "Economico",
-      "scheda": 0,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/06/26G00223/sg",
-      "stato": "in_conversione",
-      "giorni_mancanti": 8
-    },
     {
       "numero": 205,
       "anno": 2026,
@@ -65,6 +49,28 @@
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
       "stato": "in_conversione",
       "giorni_mancanti": 32
+    },
+    {
+      "numero": 200,
+      "anno": 2026,
+      "data_dl": "2026-11-06",
+      "riferimento": "Decreto-legge 6 novembre 2026, n. 200",
+      "titolo": "Misure urgenti per assicurare la continuità delle funzioni dell'Autorità nazionale anticorruzione (ANAC)",
+      "pubblicazione": "2026-11-06",
+      "numero_gu": "259",
+      "vigore": "2026-11-07",
+      "scadenza": "2027-01-05",
+      "categoria": "Economico",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/06/26G00223/sg",
+      "stato": "convertito",
+      "conversione": {
+        "legge": "LEGGE 28 dicembre 2026, n. 236",
+        "data_gu": "2026-12-28",
+        "numero_gu": "300",
+        "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/sg"
+      },
+      "giorni_mancanti": 8
     },
     {
       "numero": 193,
@@ -513,6 +519,15 @@
       "edizione": "2026-12-09",
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/sg"
+    },
+    {
+      "data": "2026-12-29",
+      "riferimento": "LEGGE 28 dicembre 2026, n. 236",
+      "titolo": "Conversione in legge del decreto-legge 6 novembre 2026, n. 200 (ANAC)",
+      "categoria": "Economico",
+      "edizione": "2026-12-28",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/sg"
     },
     {
       "data": "2026-12-29",
