@@ -3,9 +3,9 @@
     "date": "2026-12-29",
     "giorno": "martedì",
     "numero_gu": "301",
-    "stato": "non_disponibile",
-    "schede": 0,
-    "updatedAt": "2026-12-29T19:01:13Z"
+    "stato": "con_schede",
+    "schede": 2,
+    "updatedAt": "2026-12-29T20:01:12Z"
   },
   {
     "date": "2026-12-28",

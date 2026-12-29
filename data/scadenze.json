@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-29T19:03:06Z",
+  "generato": "2026-12-29T20:03:31Z",
   "oggi": "2026-12-29",
   "decreti_legge": [
     {
@@ -19,22 +19,6 @@
       "giorni_mancanti": 12
     },
     {
-      "numero": 207,
-      "anno": 2026,
-      "data_dl": "2026-11-13",
-      "riferimento": "Decreto-legge 13 novembre 2026, n. 207",
-      "titolo": "Misure urgenti per la riduzione del costo dell'energia elettrica e del gas",
-      "pubblicazione": "2026-11-13",
-      "numero_gu": "265",
-      "vigore": "2026-11-14",
-      "scadenza": "2027-01-12",
-      "categoria": "Energia e Ambiente",
-      "scheda": 0,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/13/26G00227/sg",
-      "stato": "in_conversione",
-      "giorni_mancanti": 14
-    },
-    {
       "numero": 220,
       "anno": 2026,
       "data_dl": "2026-11-30",
@@ -49,6 +33,28 @@
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
       "stato": "in_conversione",
       "giorni_mancanti": 31
+    },
+    {
+      "numero": 207,
+      "anno": 2026,
+      "data_dl": "2026-11-13",
+      "riferimento": "Decreto-legge 13 novembre 2026, n. 207",
+      "titolo": "Misure urgenti per la riduzione del costo dell'energia elettrica e del gas",
+      "pubblicazione": "2026-11-13",
+      "numero_gu": "265",
+      "vigore": "2026-11-14",
+      "scadenza": "2027-01-12",
+      "categoria": "Energia e Ambiente",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/13/26G00227/sg",
+      "stato": "convertito",
+      "conversione": {
+        "legge": "LEGGE 28 dicembre 2026, n. 238",
+        "data_gu": "2026-12-29",
+        "numero_gu": "301",
+        "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00259/sg"
+      },
+      "giorni_mancanti": 14
     },
     {
       "numero": 200,
@@ -519,6 +525,24 @@
       "edizione": "2026-12-14",
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26G00247/sg"
+    },
+    {
+      "data": "2026-12-30",
+      "riferimento": "LEGGE 28 dicembre 2026, n. 238",
+      "titolo": "Conversione in legge del DL energia elettrica e gas",
+      "categoria": "Energia e Ambiente",
+      "edizione": "2026-12-29",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00259/sg"
+    },
+    {
+      "data": "2026-12-30",
+      "riferimento": "LEGGE 29 dicembre 2026, n. 239",
+      "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari (Caregiver familiare)",
+      "categoria": "Economico",
+      "edizione": "2026-12-29",
+      "scheda": 1,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00255/sg"
     },
     {
       "data": "2026-12-30",

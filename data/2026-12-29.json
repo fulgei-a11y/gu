@@ -1,14 +1,326 @@
 {
   "date": "2026-12-29",
   "giorno": "martedì",
-  "updatedAt": "2026-12-29T19:01:13Z",
+  "updatedAt": "2026-12-29T20:01:12Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "con_schede",
   "numero_gu": "301",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-29&numeroGazzetta=301",
-  "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/29/301/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 301 del 29 dicembre 2026 pubblica importanti provvedimenti in materia economica, energetica e sociale, tra cui la conversione in legge del decreto-legge sul costo dell'energia e la nuova legge quadro per la tutela dei caregiver familiari.",
+  "modello": "gemini-2.5-flash",
+  "schede": [
+    {
+      "codice_atto": "26G00259",
+      "titolo": "Conversione in legge del DL energia elettrica e gas",
+      "riferimento": "LEGGE 28 dicembre 2026, n. 238",
+      "categoria": "Energia e Ambiente",
+      "iter": "In vigore dal 30/12/2026",
+      "contesto": "Conversione in legge con modificazioni del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas.",
+      "misure": [
+        "Art. 1, comma 1: Conversione del DL n. 207/2026 con modificazioni.",
+        "Allegato, art. 6, comma 1: L'ARERA adotta linee guida sui criteri per la valutazione delle condotte di trattenimento economico di capacità degli operatori del mercato all'ingrosso entro trenta giorni dall'entrata in vigore.",
+        "Allegato, art. 6, comma 2: Inclusione di specifici corrispettivi della tariffa di trasporto del gas naturale tra gli oneri oggetto di rimborso per gli impianti termoelettrici a decorrere dal 1° gennaio 2027.",
+        "Allegato, art. 6, comma 3-quinquies: Il corrispettivo per la copertura della misura è applicato ai soggetti responsabili del bilanciamento nel limite di 15 euro/MWh."
+      ],
+      "chi_interessato": "Operatori del mercato dell'energia, produttori termoelettrici, consumatori di energia elettrica e gas.",
+      "decorrenza": "30/12/2026",
+      "perche_conta": "Modifica stabilmente il quadro normativo per la riduzione dei costi energetici e definisce i meccanismi di rimborso per gli impianti termoelettrici e i corrispettivi per il bilanciamento.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00259/sg",
+      "vigore": "30/12/2026"
+    },
+    {
+      "codice_atto": "26G00255",
+      "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari (Caregiver familiare)",
+      "riferimento": "LEGGE 29 dicembre 2026, n. 239",
+      "categoria": "Economico",
+      "iter": "In vigore dal 30/12/2026",
+      "contesto": "Nuova legge quadro per il riconoscimento formale, la tutela e la valorizzazione della figura del caregiver familiare.",
+      "misure": [
+        "Art. 2: Definizione del caregiver familiare e dei relativi profili in funzione del carico assistenziale (da 10 a oltre 91 ore settimanali).",
+        "Art. 4: Il riconoscimento formale è demandato all'INPS tramite una piattaforma informatica disponibile dal 2 gennaio 2027.",
+        "Art. 4, comma 9: Autorizzazione all'INPS per il triennio 2026-2028 all'assunzione di 100 unità di personale non dirigenziale e 2 dirigenti.",
+        "Art. 7: Riconoscimento delle competenze maturate dal caregiver ai fini della certificazione, dei crediti formativi scolastici/universitari e del raccordo con il SIISL."
+      ],
+      "chi_interessato": "Caregiver familiari, persone con disabilità o non autosufficienti, INPS, istituzioni scolastiche e universitarie.",
+      "decorrenza": "30/12/2026",
+      "perche_conta": "Istituisce per la prima volta una procedura telematica nazionale uniforme per il riconoscimento giuridico e la certificazione delle competenze dei caregiver familiari.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00255/sg",
+      "vigore": "30/12/2026"
+    }
+  ],
+  "scartate": [
+    {
+      "codice_atto": "26A06718",
+      "materia": "Pubblica amministrazione",
+      "titolo": "Nomina del dott. Mario Sette a componente del CNEL",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06718/sg"
+    },
+    {
+      "codice_atto": "26A06700",
+      "materia": "Energia e Ambiente",
+      "titolo": "Perimetrazione e zonazione provvisorie del Parco nazionale della Costa dei Trabocchi e Teatina",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06700/sg"
+    },
+    {
+      "codice_atto": "26A06681",
+      "materia": "Economico",
+      "titolo": "Emissione e corso legale della moneta d'oro da 0,75 euro 'Flora e Fauna - Girasoli'",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06681/sg"
+    },
+    {
+      "codice_atto": "26A06682",
+      "materia": "Economico",
+      "titolo": "Emissione e corso legale della moneta d'argento da 0,25 euro 'Flora e Fauna - Girasoli'",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06682/sg"
+    },
+    {
+      "codice_atto": "26A06683",
+      "materia": "Economico",
+      "titolo": "Emissione e corso legale della moneta d'argento da 1,50 euro 'Flora e Fauna - Girasoli'",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06683/sg"
+    },
+    {
+      "codice_atto": "26A06684",
+      "materia": "Economico",
+      "titolo": "Emissione e corso legale della moneta d'oro da 20 euro 'La riedizione della Lira - 100 Lire'",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06684/sg"
+    },
+    {
+      "codice_atto": "26A06685",
+      "materia": "Economico",
+      "titolo": "Emissione e corso legale della moneta d'oro da 50 euro 'La riedizione della Lira - 100 Lire'",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06685/sg"
+    },
+    {
+      "codice_atto": "26A06686",
+      "materia": "Economico",
+      "titolo": "Emissione e corso legale della moneta d'argento da 5 euro '38ª America's Cup - Napoli'",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06686/sg"
+    },
+    {
+      "codice_atto": "26A06687",
+      "materia": "Economico",
+      "titolo": "Emissione e corso legale della moneta d'oro da 50 euro '38ª America's Cup - Napoli'",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06687/sg"
+    },
+    {
+      "codice_atto": "26A06701",
+      "materia": "Pubblica amministrazione",
+      "titolo": "Diniego dell'istanza dell'Universita' 'Dunarea de Jos' di Galati per titoli di medicina a Enna",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06701/sg"
+    },
+    {
+      "codice_atto": "26A06741",
+      "materia": "Economico",
+      "titolo": "Delibera CIPESS n. 49/2026: FSC 2021-2027 - Dipartimento per lo sport - Definanziamento interventi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06741/sg"
+    },
+    {
+      "codice_atto": "26A06688",
+      "materia": "Giustizia",
+      "titolo": "Garante per la protezione dei dati personali: Accreditamento organismo di monitoraggio informazioni commerciali",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06688/sg"
+    },
+    {
+      "codice_atto": "26A06742",
+      "materia": "Pubblica amministrazione",
+      "titolo": "Garante per la protezione dei dati personali: Modifiche al regolamento di gestione amministrativa e contabilità",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06742/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06724",
+      "categoria": "Economico",
+      "titolo": "Ministero delle imprese e del made in Italy - Comunicato",
+      "sintesi": "Comunicato relativo al decreto 24 settembre 2026 recante modifiche per la concessione di contributi alle PMI per beni strumentali (Nuova Sabatini).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06724/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00259",
+      "titolo": "LEGGE 28 dicembre 2026, n. 238 Conversione in legge, con modificazioni, del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00259/sg",
+      "tipo": "LEGGE",
+      "vigore": "30/12/2026"
+    },
+    {
+      "codice": "26G00255",
+      "titolo": "LEGGE 29 dicembre 2026, n. 239 Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00255/sg",
+      "tipo": "LEGGE",
+      "vigore": "30/12/2026"
+    },
+    {
+      "codice": "26A06718",
+      "titolo": "DECRETI PRESIDENZIALI - DECRETO DEL PRESIDENTE DELLA REPUBBLICA 6 novembre 2026 Nomina del dott. Mario Sette a componente del Consiglio nazionale dell'economia e del lavoro, in sostituzione del dott. Stefano Biasioli.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06718/sg"
+    },
+    {
+      "codice": "26A06700",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 18 dicembre 2026 Perimetrazione e zonazione provvisorie del Parco nazionale della Costa dei Trabocchi e Teatina.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06700/sg"
+    },
+    {
+      "codice": "26A06681",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 29 ottobre 2026 Emissione e corso legale della moneta d'oro da 0,75 euro appartenente alla serie «Flora e Fauna - Girasoli», in versione fior di conio, millesimo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06681/sg"
+    },
+    {
+      "codice": "26A06682",
+      "titolo": "DECRETO 30 ottobre 2026 Emissione e corso legale della moneta d'argento da 0,25 euro appartenente alla serie «Flora e Fauna - Girasoli», in versione fior di conio, millesimo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06682/sg"
+    },
+    {
+      "codice": "26A06683",
+      "titolo": "DECRETO 30 ottobre 2026 Emissione e corso legale della moneta d'argento da 1,50 euro appartenente alla serie «Flora e Fauna - Girasoli», in versione fior di conio, millesimo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06683/sg"
+    },
+    {
+      "codice": "26A06684",
+      "titolo": "DECRETO 9 novembre 2026 Emissione e corso legale della moneta d'oro da 20 euro dedicata alla serie «La riedizione della Lira - 100 Lire», in versione reverse proof, millesimo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06684/sg"
+    },
+    {
+      "codice": "26A06685",
+      "titolo": "DECRETO 9 novembre 2026 Emissione e corso legale della moneta d'oro da 50 euro dedicata alla serie «La riedizione della Lira - 100 Lire», in versione reverse proof, millesimo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06685/sg"
+    },
+    {
+      "codice": "26A06686",
+      "titolo": "DECRETO 26 novembre 2026 Emissione e corso legale della moneta d'argento da 5 euro celebrativa della «38ª America's Cup - Napoli», in versione fior di conio, millesimo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06686/sg"
+    },
+    {
+      "codice": "26A06687",
+      "titolo": "DECRETO 27 novembre 2026 Emissione e corso legale della moneta d'oro da 50 euro celebrativa della «38ª America's Cup - Napoli», in versione fior di conio, millesimo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06687/sg"
+    },
+    {
+      "codice": "26A06701",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 17 dicembre 2026 Diniego dell'istanza dell'Universita' «Dunarea de Jos» di Galati, per la dichiarazione di ammissibilita' alle procedure di riconoscimento dei titoli accademici relativi al Corso di medicina e chirurgia presso la sede di Enna.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06701/sg"
+    },
+    {
+      "codice": "26A06741",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' COMITATO INTERMINISTERIALE PER LA PROGRAMMAZIONE ECONOMICA E LO SVILUPPO SOSTENIBILE - DELIBERA 6 ottobre 2026 FSC 2021-2027 - Dipartimento per lo sport della Presidenza del Consiglio dei ministri - Definanziamento di interventi finanziati con delibera CIPESS n. 79 del 2024. (Delibera n. 49/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06741/sg"
+    },
+    {
+      "codice": "26A06688",
+      "titolo": "GARANTE PER LA PROTEZIONE DEI DATI PERSONALI - DELIBERA 13 novembre 2026 Accreditamento dell'organismo di monitoraggio preposto alla verifica del rispetto del codice di condotta per il trattamento dei dati personali effettuato a fini di informazione commerciale. (Provvedimento n. 921).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06688/sg"
+    },
+    {
+      "codice": "26A06742",
+      "titolo": "DELIBERA 21 dicembre 2026 Modifiche al regolamento n. 3/2000, concernente la gestione amministrativa e la contabilita' del Garante per la protezione dei dati personali. (Provvedimento n. 964).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06742/sg"
+    },
+    {
+      "codice": "26A06807",
+      "titolo": "TESTI COORDINATI E AGGIORNATI TESTO COORDINATO DEL - DECRETO-LEGGE 13 novembre 2026, n. 207 Testo del decreto-legge 13 novembre 2026, n. 207 (in Gazzetta Ufficiale - Serie generale - n. 265 del 13 novembre 2026), coordinato con la legge di conversione 28 dicembre 2026, n. 238 (in questa stessa Gazzetta Ufficiale alla pag. 1), recante: «Disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas.».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06807/sg",
+      "tipo": "DECRETO-LEGGE"
+    },
+    {
+      "codice": "26A06689",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di dapagliflozin, «Dapagliflozin Olpha».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06689/sg"
+    },
+    {
+      "codice": "26A06690",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di colecalciferolo (vitamina D 3 ), «Colecalciferolo Alfrapharma».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06690/sg"
+    },
+    {
+      "codice": "26A06691",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di azitromicina diidrato, «Azitromicina Pensa Pharma».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06691/sg"
+    },
+    {
+      "codice": "26A06692",
+      "titolo": "COMUNICATO Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di sitagliptin e dapagliflozin, «Akdeulo».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06692/sg"
+    },
+    {
+      "codice": "26A06743",
+      "titolo": "COMUNICATO Avviso di pubblicazione di provvedimenti di classificazione e rimborsabilita', ed atti correlati, di specialita' medicinali sul portale «TrovaNormeFarmaco».",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06743/sg"
+    },
+    {
+      "codice": "26A06726",
+      "titolo": "BANCA D'ITALIA - COMUNICATO Quinta proroga della procedura di amministrazione straordinaria di Smart Bank S.p.a. in a.s., in Napoli",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06726/sg"
+    },
+    {
+      "codice": "26A06722",
+      "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DELLA MAREMMA E DEL TIRRENO - COMUNICATO Provvedimento concernente i marchi di identificazione dei metalli preziosi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06722/sg"
+    },
+    {
+      "codice": "26A06721",
+      "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI BOLOGNA - COMUNICATO Provvedimento concernente i marchi di identificazione dei metalli preziosi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06721/sg"
+    },
+    {
+      "codice": "26A06756",
+      "titolo": "CASSA DEPOSITI E PRESTITI S.P.A. - COMUNICATO Avviso relativo ai buoni fruttiferi postali",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06756/sg"
+    },
+    {
+      "codice": "26A06702",
+      "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - COMUNICATO Avviso concernente la realizzazione di una campagna informativa per i cittadini di cui al Piano di azione nazionale per il miglioramento della qualita' dell'aria (PNQA).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06702/sg"
+    },
+    {
+      "codice": "26A06719",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO Approvazione della Convenzione Atene stipulata tra il Ministero delle imprese e del made in Italy e Consap S.p.a.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06719/sg"
+    },
+    {
+      "codice": "26A06720",
+      "titolo": "COMUNICATO Approvazione della Convenzione Bunker Oil e CLC stipulata tra il Ministero delle imprese e del made in Italy e Consap S.p.a.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06720/sg"
+    },
+    {
+      "codice": "26A06723",
+      "titolo": "COMUNICATO Termini e modalita' di presentazione delle domande di agevolazione a sostegno dei programmi di sviluppo delle piccole e medie imprese operanti nella filiera della moda.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06723/sg"
+    },
+    {
+      "codice": "26A06724",
+      "titolo": "COMUNICATO Comunicato relativo al decreto 24 settembre 2026 - Modifiche alle disposizioni per la concessione e l'erogazione dei contributi a favore delle micro, piccole e medie imprese per investimenti in beni strumentali (Nuova Sabatini e Nuova Sabatini Capitalizzazione).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06724/sg"
+    },
+    {
+      "codice": "26A06725",
+      "titolo": "COMUNICATO Sospensione dell'autorizzazione all'esercizio dell'attivita' fiduciaria e di revisione contabile di aziende rilasciata alla societa' «San Giorgio Fiduciaria S.r.l.», in Bergamo.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06725/sg"
+    },
+    {
+      "codice": "26A06630",
+      "titolo": "SUPPLEMENTI ORDINARI BANCA D'ITALIA - PROVVEDIMENTO 14 dicembre 2026 Regolamento sulla gestione collettiva del risparmio, settimo aggiornamento.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06630/sg"
+    },
+    {
+      "codice": "26A06631",
+      "titolo": "(Suppl. Ordinario n. 47) - PROVVEDIMENTO 14 dicembre 2026 Atto di modifica del regolamento di attuazione degli articoli 4-undecies e 6, comma 1, lettere b) e c-bis), del TUF, secondo aggiornamento.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06631/sg"
+    },
+    {
+      "codice": "26A06632",
+      "titolo": "(Suppl. Ordinario n. 47) - COMUNICATO Disposizioni in materia di trasparenza delle operazioni e dei servizi bancari e finanziari - correttezza delle relazioni tra intermediari e clienti.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06632/sg"
+    },
+    {
+      "codice": "26A06633",
+      "titolo": "(Suppl. Ordinario n. 47) - COMUNICATO Disposizioni sui sistemi di risoluzione stragiudiziale delle controversie in materia di operazioni e servizi bancari e finanziari.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06633/sg"
+    }
+  ]
 }
