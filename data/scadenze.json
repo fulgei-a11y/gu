@@ -1,6 +1,6 @@
 {
-  "generato": "2026-12-28T21:17:24Z",
-  "oggi": "2026-12-28",
+  "generato": "2026-12-29T01:35:01Z",
+  "oggi": "2026-12-29",
   "decreti_legge": [
     {
       "numero": 205,
@@ -16,7 +16,7 @@
       "scheda": 1,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 13
+      "giorni_mancanti": 12
     },
     {
       "numero": 207,
@@ -32,7 +32,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/13/26G00227/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 15
+      "giorni_mancanti": 14
     },
     {
       "numero": 220,
@@ -48,7 +48,7 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 32
+      "giorni_mancanti": 31
     },
     {
       "numero": 200,
@@ -70,7 +70,7 @@
         "numero_gu": "300",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/sg"
       },
-      "giorni_mancanti": 8
+      "giorni_mancanti": 7
     },
     {
       "numero": 193,
@@ -92,7 +92,7 @@
         "numero_gu": "296",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg"
       },
-      "giorni_mancanti": -6
+      "giorni_mancanti": -7
     },
     {
       "numero": 190,
@@ -114,7 +114,7 @@
         "numero_gu": "296",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg"
       },
-      "giorni_mancanti": -7
+      "giorni_mancanti": -8
     },
     {
       "numero": 185,
@@ -136,7 +136,7 @@
         "numero_gu": "291",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/sg"
       },
-      "giorni_mancanti": -13
+      "giorni_mancanti": -14
     },
     {
       "numero": 177,
@@ -158,7 +158,7 @@
         "numero_gu": "280",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg"
       },
-      "giorni_mancanti": -21
+      "giorni_mancanti": -22
     },
     {
       "numero": 170,
@@ -180,7 +180,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg"
       },
-      "giorni_mancanti": -29
+      "giorni_mancanti": -30
     },
     {
       "numero": 168,
@@ -203,7 +203,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg"
       },
-      "giorni_mancanti": -30
+      "giorni_mancanti": -31
     },
     {
       "numero": 167,
@@ -226,7 +226,7 @@
         "numero_gu": "271",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/20/26G00232/sg"
       },
-      "giorni_mancanti": -31
+      "giorni_mancanti": -32
     },
     {
       "numero": 162,
@@ -249,7 +249,7 @@
         "numero_gu": "267",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/16/26G00226/sg"
       },
-      "giorni_mancanti": -42
+      "giorni_mancanti": -43
     },
     {
       "numero": 157,
@@ -272,7 +272,7 @@
         "numero_gu": "261",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/09/26G00222/sg"
       },
-      "giorni_mancanti": -49
+      "giorni_mancanti": -50
     },
     {
       "numero": 154,
@@ -295,7 +295,7 @@
         "numero_gu": "249",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/26/26G00212/sg"
       },
-      "giorni_mancanti": -62
+      "giorni_mancanti": -63
     },
     {
       "numero": 153,
@@ -338,7 +338,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00193/sg"
       },
-      "giorni_mancanti": -83
+      "giorni_mancanti": -84
     },
     {
       "numero": 144,
@@ -361,7 +361,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00194/sg"
       },
-      "giorni_mancanti": -83
+      "giorni_mancanti": -84
     },
     {
       "numero": 139,
@@ -385,24 +385,6 @@
     }
   ],
   "entrate_in_vigore": [
-    {
-      "data": "2026-11-28",
-      "riferimento": "LEGGE 27 novembre 2026, n. 218",
-      "titolo": "Misure urgenti in materia di giustizia, funzionalità del Ministero dell'interno e impianti di interesse strategico nazionale",
-      "categoria": "Giustizia",
-      "edizione": "2026-11-27",
-      "scheda": 0,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg"
-    },
-    {
-      "data": "2026-11-28",
-      "riferimento": "LEGGE 27 novembre 2026, n. 219",
-      "titolo": "Misure urgenti per l'anno scolastico 2026/2027, PNRR istruzione, integrazione studenti stranieri e formazione superiore",
-      "categoria": "Economico",
-      "edizione": "2026-11-27",
-      "scheda": 1,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg"
-    },
     {
       "data": "2026-12-02",
       "riferimento": "LEGGE 30 novembre 2026, n. 221",
