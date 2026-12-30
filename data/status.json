@@ -1,11 +1,11 @@
 {
-  "ultimoControllo": "2026-12-30T01:17:41Z",
+  "ultimoControllo": "2026-12-30T11:09:29Z",
   "ultimoSuccesso": "2026-12-30T01:17:41Z",
-  "ok": true,
-  "problemi": [],
-  "avvisi": [
-    "Parlamento – VIII Commissione Ambiente: nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)"
+  "ok": false,
+  "problemi": [
+    "Il passaggio «Novità dal Parlamento» è terminato con: errore."
   ],
+  "avvisi": [],
   "ultimaEdizione": "2026-12-29",
   "elaborate": [
     {
@@ -14,5 +14,5 @@
       "schede": 0
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/52652651635"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/52736090577"
 }
