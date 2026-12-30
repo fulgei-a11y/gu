@@ -1,23 +1,7 @@
 {
-  "generato": "2026-12-30T20:02:57Z",
-  "oggi": "2026-12-30",
+  "generato": "2026-12-30T23:22:57Z",
+  "oggi": "2026-12-31",
   "decreti_legge": [
-    {
-      "numero": 205,
-      "anno": 2026,
-      "data_dl": "2026-11-11",
-      "riferimento": "Decreto-legge 11 novembre 2026, n. 205",
-      "titolo": "Piano straordinario per i Campi Flegrei e disposizioni di protezione civile",
-      "pubblicazione": "2026-11-11",
-      "numero_gu": "263",
-      "vigore": "2026-11-12",
-      "scadenza": "2027-01-10",
-      "categoria": "Economico",
-      "scheda": 1,
-      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/sg",
-      "stato": "in_conversione",
-      "giorni_mancanti": 11
-    },
     {
       "numero": 220,
       "anno": 2026,
@@ -32,7 +16,29 @@
       "scheda": 0,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/sg",
       "stato": "in_conversione",
-      "giorni_mancanti": 30
+      "giorni_mancanti": 29
+    },
+    {
+      "numero": 205,
+      "anno": 2026,
+      "data_dl": "2026-11-11",
+      "riferimento": "Decreto-legge 11 novembre 2026, n. 205",
+      "titolo": "Piano straordinario per i Campi Flegrei e disposizioni di protezione civile",
+      "pubblicazione": "2026-11-11",
+      "numero_gu": "263",
+      "vigore": "2026-11-12",
+      "scadenza": "2027-01-10",
+      "categoria": "Economico",
+      "scheda": 1,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/sg",
+      "stato": "convertito",
+      "conversione": {
+        "legge": "LEGGE 29 dicembre 2026, n. 241",
+        "data_gu": "2026-12-30",
+        "numero_gu": "302",
+        "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00257/sg"
+      },
+      "giorni_mancanti": 10
     },
     {
       "numero": 207,
@@ -54,7 +60,7 @@
         "numero_gu": "301",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00259/sg"
       },
-      "giorni_mancanti": 13
+      "giorni_mancanti": 12
     },
     {
       "numero": 200,
@@ -76,7 +82,7 @@
         "numero_gu": "300",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/sg"
       },
-      "giorni_mancanti": 6
+      "giorni_mancanti": 5
     },
     {
       "numero": 193,
@@ -98,7 +104,7 @@
         "numero_gu": "296",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/sg"
       },
-      "giorni_mancanti": -8
+      "giorni_mancanti": -9
     },
     {
       "numero": 190,
@@ -120,7 +126,7 @@
         "numero_gu": "296",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/sg"
       },
-      "giorni_mancanti": -9
+      "giorni_mancanti": -10
     },
     {
       "numero": 185,
@@ -142,7 +148,7 @@
         "numero_gu": "291",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/sg"
       },
-      "giorni_mancanti": -15
+      "giorni_mancanti": -16
     },
     {
       "numero": 177,
@@ -164,7 +170,7 @@
         "numero_gu": "280",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/sg"
       },
-      "giorni_mancanti": -23
+      "giorni_mancanti": -24
     },
     {
       "numero": 170,
@@ -186,7 +192,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/sg"
       },
-      "giorni_mancanti": -31
+      "giorni_mancanti": -32
     },
     {
       "numero": 168,
@@ -209,7 +215,7 @@
         "numero_gu": "277",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/sg"
       },
-      "giorni_mancanti": -32
+      "giorni_mancanti": -33
     },
     {
       "numero": 167,
@@ -232,7 +238,7 @@
         "numero_gu": "271",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/20/26G00232/sg"
       },
-      "giorni_mancanti": -33
+      "giorni_mancanti": -34
     },
     {
       "numero": 162,
@@ -255,7 +261,7 @@
         "numero_gu": "267",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/16/26G00226/sg"
       },
-      "giorni_mancanti": -44
+      "giorni_mancanti": -45
     },
     {
       "numero": 157,
@@ -278,7 +284,7 @@
         "numero_gu": "261",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/11/09/26G00222/sg"
       },
-      "giorni_mancanti": -51
+      "giorni_mancanti": -52
     },
     {
       "numero": 154,
@@ -301,7 +307,7 @@
         "numero_gu": "249",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/26/26G00212/sg"
       },
-      "giorni_mancanti": -64
+      "giorni_mancanti": -65
     },
     {
       "numero": 153,
@@ -344,7 +350,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00193/sg"
       },
-      "giorni_mancanti": -85
+      "giorni_mancanti": -86
     },
     {
       "numero": 144,
@@ -367,7 +373,7 @@
         "numero_gu": "232",
         "link": "https://www.gazzettaufficiale.it/eli/id/2026/10/06/26G00194/sg"
       },
-      "giorni_mancanti": -85
+      "giorni_mancanti": -86
     },
     {
       "numero": 139,
@@ -552,6 +558,42 @@
       "edizione": "2026-12-15",
       "scheda": 1,
       "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00251/sg"
+    },
+    {
+      "data": "2026-12-31",
+      "riferimento": "LEGGE 29 dicembre 2026, n. 241",
+      "titolo": "Conversione in legge del decreto-legge Campi Flegrei e protezione civile",
+      "categoria": "Energia e Ambiente",
+      "edizione": "2026-12-30",
+      "scheda": 1,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00257/sg"
+    },
+    {
+      "data": "2026-12-31",
+      "riferimento": "DECRETO LEGISLATIVO 28 dicembre 2026, n. 243",
+      "titolo": "Interventi di coordinamento e correttivi di disposizioni emanate in attuazione della delega fiscale",
+      "categoria": "Economico",
+      "edizione": "2026-12-30",
+      "scheda": 2,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00256/sg"
+    },
+    {
+      "data": "2027-01-01",
+      "riferimento": "",
+      "titolo": "SUPPLEMENTI ORDINARI - LEGGE 30 dicembre 2026, n. 242 Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029.",
+      "categoria": "",
+      "edizione": "2026-12-30",
+      "scheda": null,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00262/sg"
+    },
+    {
+      "data": "2027-01-14",
+      "riferimento": "LEGGE 28 dicembre 2026, n. 240",
+      "titolo": "Istituzione del Registro nazionale degli orfani per crimini domestici",
+      "categoria": "Giustizia",
+      "edizione": "2026-12-30",
+      "scheda": 0,
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00260/sg"
     }
   ]
 }
