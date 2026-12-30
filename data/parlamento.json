@@ -1,7 +1,11 @@
 {
- "aggiornato": "2026-12-30T00:15:42Z",
+ "aggiornato": "2026-12-30T01:13:53Z",
  "iniziato": "2026-10-10T14:59:48Z",
  "controlli": [
+  {
+   "quando": "2026-12-30T01:13:53Z",
+   "nuovi": 0
+  },
   {
    "quando": "2026-12-30T00:15:42Z",
    "nuovi": 0
@@ -117,10 +121,6 @@
   {
    "quando": "2026-12-25T23:22:01Z",
    "nuovi": 0
-  },
-  {
-   "quando": "2026-12-25T22:31:59Z",
-   "nuovi": 0
   }
  ],
  "fonti": [
@@ -130,7 +130,7 @@
    "url": "https://temi.camera.it/leg19/dossier.html",
    "ok": true,
    "trovati": 60,
-   "ultimaLettura": "2026-12-30T00:15:42Z"
+   "ultimaLettura": "2026-12-30T01:13:53Z"
   },
   {
    "id": "comm2",
@@ -138,7 +138,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3502&id_tipografico=02",
    "ok": true,
    "trovati": 922,
-   "ultimaLettura": "2026-12-30T00:15:42Z"
+   "ultimaLettura": "2026-12-30T01:13:53Z"
   },
   {
    "id": "comm5",
@@ -146,7 +146,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3505&id_tipografico=05",
    "ok": true,
    "trovati": 764,
-   "ultimaLettura": "2026-12-30T00:15:42Z"
+   "ultimaLettura": "2026-12-30T01:13:53Z"
   },
   {
    "id": "comm6",
@@ -154,14 +154,14 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3506&id_tipografico=06",
    "ok": true,
    "trovati": 549,
-   "ultimaLettura": "2026-12-30T00:15:42Z"
+   "ultimaLettura": "2026-12-30T01:13:53Z"
   },
   {
    "id": "comm8",
    "nome": "VIII Commissione Ambiente",
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
-   "ok": true,
-   "trovati": 1674,
+   "ok": false,
+   "errore": "nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
    "ultimaLettura": "2026-12-30T00:15:42Z"
   },
   {
@@ -170,7 +170,7 @@
    "url": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "ok": true,
    "trovati": 1745,
-   "ultimaLettura": "2026-12-30T00:15:42Z"
+   "ultimaLettura": "2026-12-30T01:13:53Z"
   }
  ],
  "voci": [
@@ -6717,12 +6717,11 @@
   {
    "id": "c-78d1e3caf444cb",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "Enea",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -6730,7 +6729,7 @@
    "data": "2026-11-05",
    "ora": "14:16",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.05-11-2026-14-16-19.937.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-11-05T18:32:00Z"
   },
@@ -7174,12 +7173,11 @@
   {
    "id": "c-6f50de5f4fc14c",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "ANEV",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -7187,7 +7185,7 @@
    "data": "2026-11-05",
    "ora": "11:26",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.05-11-2026-11-26-15.709.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-11-05T18:32:00Z"
   },
@@ -7590,12 +7588,11 @@
   {
    "id": "c-491861d4b2e8f8",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "Elettricità futura",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -7603,7 +7600,7 @@
    "data": "2026-11-03",
    "ora": "10:05",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.03-11-2026-10-05-12.174.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-11-03T11:43:02Z"
   },
@@ -7764,12 +7761,11 @@
   {
    "id": "c-8132c230475178",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "ISPRA",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -7777,19 +7773,18 @@
    "data": "2026-11-02",
    "ora": "12:22",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.02-11-2026-12-22-21.745.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-11-02T11:59:20Z"
   },
   {
    "id": "c-151252571f4cc4",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "Confindustria",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -7797,7 +7792,7 @@
    "data": "2026-11-02",
    "ora": "12:16",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/AttodelGoverno/leg19.com10.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.02-11-2026-12-16-33.767.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-11-02T11:59:20Z"
   },
@@ -7963,12 +7958,11 @@
   {
    "id": "c-6bc0c862a3e09e",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "RINA",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -7976,19 +7970,18 @@
    "data": "2026-10-30",
    "ora": "18:13",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.30-10-2026-18-13-54.608.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-10-30T18:41:02Z"
   },
   {
    "id": "c-806cdcaaf5f876",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "Italia Solare",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -7996,7 +7989,7 @@
    "data": "2026-10-30",
    "ora": "18:11",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.30-10-2026-18-11-36.201.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-10-30T18:41:02Z"
   },
@@ -8022,12 +8015,11 @@
   {
    "id": "c-dfe24c80a73b05",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "CNR_DIITET",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -8035,7 +8027,7 @@
    "data": "2026-10-30",
    "ora": "13:21",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.30-10-2026-13-21-53.129.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-10-30T18:41:02Z"
   },
@@ -8139,12 +8131,11 @@
   {
    "id": "c-0d8be92e6dd2a0",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "H2IT",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -8152,19 +8143,18 @@
    "data": "2026-10-30",
    "ora": "09:46",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.30-10-2026-09-46-52.881.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-10-30T11:29:03Z"
   },
   {
    "id": "c-cd127c063ed8d8",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "Confartigianato e CNA",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -8172,7 +8162,7 @@
    "data": "2026-10-30",
    "ora": "09:06",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.30-10-2026-09-06-24.407.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-10-30T11:29:03Z"
   },
@@ -8192,12 +8182,11 @@
   {
    "id": "c-c36dfa4c275129",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "CGIL",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -8205,19 +8194,18 @@
    "data": "2026-10-29",
    "ora": "16:30",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.29-10-2026-16-30-43.056.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-10-29T18:44:59Z"
   },
   {
    "id": "c-bb1a5f1aadc020",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "SNAM",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -8225,7 +8213,7 @@
    "data": "2026-10-29",
    "ora": "13:02",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.29-10-2026-13-02-55.670.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-10-29T18:44:59Z"
   },
@@ -8290,12 +8278,11 @@
   {
    "id": "c-3bf68634c7a0de",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "UIL",
    "tipo": "Contributo scritto",
    "contesto": "A.G. 446 - Schema di decreto legislativo recante adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1735 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che istituisce un quadro di misure per rafforzare lecosistema europeo di produzione delle tecnologie a zero emissioni nette e che modifica il regolamento (UE) 2018/1724 (446)",
@@ -8303,7 +8290,7 @@
    "data": "2026-10-28",
    "ora": "14:24",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/AttodelGoverno/leg19.com08.AttodelGoverno.Contributo%20Scritto.PUBBLICO.ideGes.102716.28-10-2026-14-24-37.873.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "A.G. 446",
    "visto": "2026-10-28T18:42:17Z"
   },
@@ -8988,12 +8975,11 @@
   {
    "id": "c-f9cdc72217a4f8",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "Faib-Fegica (Memoria)",
    "tipo": "Contributo scritto",
    "contesto": "A.C. 3148 - S. 2029. - \"Conversione in legge, con modificazioni, del decreto-legge 10 settembre 2026, n. 157, recante disposizioni urgenti in materia di prezzi petroliferi connessi al protrarsi della nuova crisi dei mercati internazionali e di infrastrutture e attività energetiche strategiche\" (approvato dal Senato) (3148)",
@@ -9001,19 +8987,18 @@
    "data": "2026-10-23",
    "ora": "12:25",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Progettodilegge/leg19.com10.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.103144.23-10-2026-12-25-03.328.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "C. 3148",
    "visto": "2026-10-23T11:25:44Z"
   },
   {
    "id": "c-150d19dde20672",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "Faib-Fegica (Slide)",
    "tipo": "Contributo scritto",
    "contesto": "A.C. 3148 - S. 2029. - \"Conversione in legge, con modificazioni, del decreto-legge 10 settembre 2026, n. 157, recante disposizioni urgenti in materia di prezzi petroliferi connessi al protrarsi della nuova crisi dei mercati internazionali e di infrastrutture e attività energetiche strategiche\" (approvato dal Senato) (3148)",
@@ -9021,7 +9006,7 @@
    "data": "2026-10-23",
    "ora": "12:25",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Progettodilegge/leg19.com10.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.103144.23-10-2026-12-25-03.410.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "C. 3148",
    "visto": "2026-10-23T11:25:44Z"
   },
@@ -9098,12 +9083,11 @@
   {
    "id": "c-cca74ab54ffd2d",
    "fonte": "commissione",
-   "organo": "VIII Ambiente",
+   "organo": "X Attività produttive",
    "commissioni": [
-    "VIII",
     "X"
    ],
-   "materia": "Energia e Ambiente",
+   "materia": "Economico",
    "titolo": "ECCO Climate",
    "tipo": "Contributo scritto",
    "contesto": "A.C. 3148 - S. 2029. - \"Conversione in legge, con modificazioni, del decreto-legge 10 settembre 2026, n. 157, recante disposizioni urgenti in materia di prezzi petroliferi connessi al protrarsi della nuova crisi dei mercati internazionali e di infrastrutture e attività energetiche strategiche\" (approvato dal Senato) (3148)",
@@ -9111,7 +9095,7 @@
    "data": "2026-10-22",
    "ora": "15:22",
    "link": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Progettodilegge/leg19.com08.Progettodilegge.Contributo%20Scritto.PUBBLICO.ideGes.103144.22-10-2026-15-22-36.398.pdf",
-   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3508&id_tipografico=08",
+   "pagina": "https://www.camera.it/leg19/1347?shadow_organo_parlamentare=3510&id_tipografico=10",
    "atto": "C. 3148",
    "visto": "2026-10-22T19:08:06Z"
   },
