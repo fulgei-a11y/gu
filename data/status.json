@@ -1,10 +1,8 @@
 {
-  "ultimoControllo": "2026-12-30T11:09:29Z",
-  "ultimoSuccesso": "2026-12-30T01:17:41Z",
-  "ok": false,
-  "problemi": [
-    "Il passaggio «Novità dal Parlamento» è terminato con: errore."
-  ],
+  "ultimoControllo": "2026-12-30T18:02:51Z",
+  "ultimoSuccesso": "2026-12-30T18:02:51Z",
+  "ok": true,
+  "problemi": [],
   "avvisi": [],
   "ultimaEdizione": "2026-12-29",
   "elaborate": [
@@ -14,5 +12,5 @@
       "schede": 0
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/52736090577"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/52808317125"
 }
