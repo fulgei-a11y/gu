@@ -1,14 +1,207 @@
 {
   "date": "2026-12-31",
   "giorno": "giovedì",
-  "updatedAt": "2026-12-31T11:01:22Z",
+  "updatedAt": "2026-12-31T18:01:15Z",
   "version": 2,
-  "stato": "non_disponibile",
+  "stato": "con_schede",
   "numero_gu": "303",
+  "verificato": true,
   "link_gu": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio/home?dataPubblicazioneGazzetta=2026-12-31&numeroGazzetta=303",
-  "schede": [],
-  "scartate": [],
-  "altri_atti": [],
-  "atti": [],
-  "note": "L'edizione risulta pubblicata ma il suo indice non è ancora consultabile: verrà ricontrollata automaticamente."
+  "pdf_gu": "https://www.gazzettaufficiale.it/eli/gu/2026/12/31/303/sg/pdf",
+  "sintesi": "La Gazzetta Ufficiale n. 303 del 31 dicembre 2026 pubblica due importanti decreti-legge di fine anno recanti proroghe di termini normativi, la continuazione della cessione di materiali militari e l'assistenza sanitaria per l'Ucraina, oltre a vari decreti ministeriali in materia economica e finanziaria.",
+  "modello": "gemini-2.5-flash",
+  "schede": [
+    {
+      "codice_atto": "26G00265",
+      "titolo": "Proroga di termini normativi in materia di pubblica amministrazione, enti territoriali e PNRR",
+      "riferimento": "DECRETO-LEGGE 31 dicembre 2026, n. 244",
+      "categoria": "Economico",
+      "iter": "In vigore dal 01/01/2027 / Decreto-legge da convertire entro il 01/03/2027",
+      "contesto": "Il decreto-legge proroga numerosi termini in scadenza al 31 dicembre 2026 relativi a personale della pubblica amministrazione, incarichi commissariali, editoria, PNRR e gestione dei rifiuti.",
+      "misure": [
+        "Art. 1, comma 1: Prorogato al 31 dicembre 2027 il termine di cui all'art. 13, comma 2-ter, del d.lgs. n. 178 del 2009 per quattro unità di personale, con oneri pari a euro 301.239 per il 2027.",
+        "Art. 1, comma 2: Prorogati al 31 dicembre 2027 i termini relativi alla progettazione e realizzazione del nuovo ospedale di Siracusa.",
+        "Art. 1, comma 6: Prorogati al 31 dicembre 2029 gli incarichi dirigenziali a tempo determinato presso gli enti locali per il PNRR.",
+        "Art. 1, comma 18: Prorogata al 30 giugno 2027 la durata dell'incarico del Commissario straordinario per i XX Giochi del Mediterraneo di Taranto 2026."
+      ],
+      "chi_interessato": "Pubbliche amministrazioni, enti locali, personale a tempo determinato, imprese editoriali, commissari straordinari.",
+      "decorrenza": "01/01/2027",
+      "perche_conta": "Garantisce la continuità amministrativa di importanti interventi infrastrutturali, la gestione di fondi PNRR e la stabilità occupazionale di diverse categorie di personale pubblico.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/sg",
+      "vigore": "01/01/2027"
+    },
+    {
+      "codice_atto": "26G00264",
+      "titolo": "Proroga delle autorizzazioni alla cessione di mezzi e materiali militari all'Ucraina e misure di assistenza sanitaria per gli sfollati",
+      "riferimento": "DECRETO-LEGGE 31 dicembre 2026, n. 245",
+      "categoria": "Economico",
+      "iter": "In vigore dal 01/01/2027 / Decreto-legge da convertire entro il 01/03/2027",
+      "contesto": "Il provvedimento proroga fino al 31 dicembre 2027 la cessione di materiali militari e di difesa civile all'Ucraina e rinnova l'assistenza sanitaria per gli sfollati.",
+      "misure": [
+        "Art. 1, comma 1: Prorogata fino al 31 dicembre 2027, previo atto di indirizzo delle Camere, l'autorizzazione alla cessione di mezzi, materiali ed equipaggiamenti militari e di difesa civile in favore dell'Ucraina.",
+        "Art. 1, comma 3: Prorogata fino al 31 dicembre 2027 l'efficacia delle disposizioni in materia di assistenza sanitaria agli sfollati dall'Ucraina, nel limite di 84 milioni di euro per il 2027 e 15,5 milioni di euro per il 2028."
+      ],
+      "chi_interessato": "Autorità governative dell'Ucraina, Ministero della Difesa, Ministero della Salute, Regioni e Province autonome.",
+      "decorrenza": "01/01/2027",
+      "perche_conta": "Consente all'Italia di mantenere il supporto logistico, sanitario e militare all'Ucraina e garantisce la copertura sanitaria ai profughi presenti sul territorio nazionale.",
+      "fonte_testo": "testo integrale",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00264/sg",
+      "vigore": "01/01/2027"
+    }
+  ],
+  "scartate": [
+    {
+      "codice_atto": "26A06876",
+      "materia": "Istituzionale",
+      "titolo": "Nomina del Presidente e dei componenti dell'Organismo per la parita' (Senato della Repubblica e Camera dei Deputati)",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06876/sg"
+    },
+    {
+      "codice_atto": "26A06744",
+      "materia": "Agricoltura",
+      "titolo": "Aggiornamento del registro nazionale delle varieta' delle piante da frutto (MASAF)",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06744/sg"
+    },
+    {
+      "codice_atto": "26A06748",
+      "materia": "Cultura / Monetazione",
+      "titolo": "Emissione e corso legale della moneta d'oro da 10 euro celebrativa dei 50 anni di carriera di Vasco Rossi",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06748/sg"
+    }
+  ],
+  "altri_atti": [
+    {
+      "codice_atto": "26A06806",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 17 dicembre 2026",
+      "sintesi": "Adeguamento delle modalità di calcolo dei diritti di usufrutto e delle rendite o pensioni per l'anno 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06806/sg"
+    },
+    {
+      "codice_atto": "26A06782",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 dicembre 2026",
+      "sintesi": "Rilevazione dei tassi effettivi globali medi per il periodo 1° luglio - 30 settembre 2026, con applicazione dal 1° gennaio al 31 marzo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06782/sg"
+    },
+    {
+      "codice_atto": "26A06874",
+      "categoria": "Economico",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 30 dicembre 2026",
+      "sintesi": "Disposizioni sulla piattaforma informatica di comparazione delle polizze assicurative per rischi catastrofali.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06874/sg"
+    }
+  ],
+  "atti": [
+    {
+      "codice": "26G00265",
+      "titolo": "DECRETO-LEGGE 31 dicembre 2026, n. 244 Disposizioni urgenti in materia di termini normativi.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/sg",
+      "tipo": "DECRETO-LEGGE",
+      "vigore": "01/01/2027"
+    },
+    {
+      "codice": "26G00264",
+      "titolo": "DECRETO-LEGGE 31 dicembre 2026, n. 245 Proroga di termini in materia di cessioni di mezzi, materiali ed equipaggiamenti nonche' misure in materia di assistenza sanitaria agli sfollati dell'Ucraina.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00264/sg",
+      "tipo": "DECRETO-LEGGE",
+      "vigore": "01/01/2027"
+    },
+    {
+      "codice": "26A06876",
+      "titolo": "ATTI DEGLI ORGANI COSTITUZIONALI SENATO DELLA REPUBBLICA E CAMERA DEI DEPUTATI - DETERMINA 31 dicembre 2026 Nomina del Presidente e dei componenti dell'Organismo per la parita'.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06876/sg"
+    },
+    {
+      "codice": "26A06744",
+      "titolo": "DECRETI, DELIBERE E ORDINANZE MINISTERIALI MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 21 dicembre 2026 Aggiornamento del registro nazionale delle varieta' delle piante da frutto: riconoscimento accessioni idonee per il Sistema nazionale volontario di qualificazione del materiale di propagazione vegetale e rettifica delle informazioni ivi contenute riguardo talune varieta'.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06744/sg"
+    },
+    {
+      "codice": "26A06806",
+      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 17 dicembre 2026 Adeguamento delle modalita' di calcolo dei diritti di usufrutto e delle rendite o pensioni per l'anno 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06806/sg"
+    },
+    {
+      "codice": "26A06748",
+      "titolo": "DECRETO 21 dicembre 2026 Emissione e corso legale della moneta d'oro da 10 euro celebrativa dei 50 anni di carriera di Vasco Rossi, in versione fior di conio, millesimo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06748/sg"
+    },
+    {
+      "codice": "26A06749",
+      "titolo": "DECRETO 21 dicembre 2026 Emissione e corso legale della moneta d'argento da 25 euro dedicata alla «Piazza dei Miracoli - Pisa», in versione fior di conio, millesimo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06749/sg"
+    },
+    {
+      "codice": "26A06750",
+      "titolo": "DECRETO 21 dicembre 2026 Emissione e corso legale delle tre distinte monete d'argento da 5 euro celebrative dei 50 anni di carriera di Vasco Rossi, in versione fior di conio, millesimo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06750/sg"
+    },
+    {
+      "codice": "26A06781",
+      "titolo": "DECRETO 23 dicembre 2026 Certificazione degli investimenti realizzati dalle regioni a statuto ordinario e dalla Regione Siciliana nel 2026.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06781/sg"
+    },
+    {
+      "codice": "26A06782",
+      "titolo": "DECRETO 23 dicembre 2026 Tassi effettivi globali medi. Periodo di rilevazione 1° luglio - 30 settembre 2026. Applicazione dal 1° gennaio al 31 marzo 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06782/sg"
+    },
+    {
+      "codice": "26A06785",
+      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 23 dicembre 2026 Determinazione del contributo dovuto dalle imprese di assicurazione alla Consap S.p.a. per la gestione autonoma del Fondo di garanzia per le vittime della caccia - Anno 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06785/sg"
+    },
+    {
+      "codice": "26A06869",
+      "titolo": "DECRETO 30 dicembre 2026 Determinazione del contributo dovuto dalle imprese di assicurazione alla Consap S.p.a. per la gestione autonoma del Fondo di garanzia per le vittime della strada - anno 2027.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06869/sg"
+    },
+    {
+      "codice": "26A06874",
+      "titolo": "DECRETO 30 dicembre 2026 Piattaforma informatica di comparazione delle polizze assicurative per rischi catastrofali.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06874/sg"
+    },
+    {
+      "codice": "26A06751",
+      "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 11 dicembre 2026 Direttive e calendario per le limitazioni alla circolazione stradale fuori dai centri abitati nell'anno 2027 nei giorni festivi ed in altri giorni particolari, per i veicoli di massa superiore a 7,5 tonnellate.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06751/sg"
+    },
+    {
+      "codice": "26A06838",
+      "titolo": "ORDINANZA 2 dicembre 2026 Proroga termini in materia di ricostruzione privata. Modifiche ed integrazioni delle ordinanze n. 9 del 14 dicembre 2016, n. 130 del 15 dicembre 2022 (TURP), n. 131 del 30 dicembre 2022, n. 157 del 28 novembre 2023, n. 169 del 9 febbraio 2024 e n. 272 del 4 maggio 2026. (Ordinanza n. 306/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06838/sg"
+    },
+    {
+      "codice": "26A06839",
+      "titolo": "ORDINANZA 2 dicembre 2026 Proroga termini e nuove disposizioni in materia di ricostruzione privata. Modifiche dell'ordinanza n. 1 del 2 luglio 2025. (Ordinanza n. 17/2026).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06839/sg"
+    },
+    {
+      "codice": "26A06752",
+      "titolo": "DECRETI E DELIBERE DI ALTRE AUTORITA' ISTITUTO PER LA VIGILANZA SULLE ASSICURAZIONI - PROVVEDIMENTO 10 dicembre 2026 Parametri di calibrazione degli incentivi/penalizzazioni di cui all'articolo 6 del provvedimento IVASS n. 79 del 14 novembre 2018. (Provvedimento n. 177).",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06752/sg"
+    },
+    {
+      "codice": "26A06745",
+      "titolo": "ESTRATTI, SUNTI E COMUNICATI AGENZIA ITALIANA DEL FARMACO - COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Vividrin»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06745/sg"
+    },
+    {
+      "codice": "26A06746",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Ximaract»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06746/sg"
+    },
+    {
+      "codice": "26A06747",
+      "titolo": "COMUNICATO Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Dapagut»",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06747/sg"
+    },
+    {
+      "codice": "26A06875",
+      "titolo": "SUPPLEMENTI ORDINARI MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 31 dicembre 2026 Ripartizione in capitoli delle Unita' di voto parlamentare relative al bilancio di previsione dello Stato per l'anno finanziario 2027 e per il triennio 2027-2029.",
+      "link": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06875/sg"
+    }
+  ]
 }
