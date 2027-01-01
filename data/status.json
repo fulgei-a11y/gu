@@ -1,10 +1,16 @@
 {
-  "ultimoControllo": "2027-01-01T20:03:08Z",
-  "ultimoSuccesso": "2027-01-01T20:03:08Z",
+  "ultimoControllo": "2027-01-01T23:21:09Z",
+  "ultimoSuccesso": "2027-01-01T23:21:09Z",
   "ok": true,
   "problemi": [],
   "avvisi": [],
   "ultimaEdizione": "2026-12-31",
-  "elaborate": [],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/53191795712"
+  "elaborate": [
+    {
+      "date": "2027-01-02",
+      "stato": "non_disponibile",
+      "schede": 0
+    }
+  ],
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/53215240354"
 }
