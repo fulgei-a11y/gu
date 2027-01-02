@@ -1,12 +1,17 @@
 {
-  "ultimoControllo": "2027-01-02T01:13:27Z",
+  "ultimoControllo": "2027-01-02T11:09:30Z",
   "ultimoSuccesso": "2027-01-02T01:13:27Z",
-  "ok": true,
-  "problemi": [],
+  "ok": false,
+  "problemi": [
+    "Il passaggio «Novità dal Parlamento» è terminato con: errore."
+  ],
   "avvisi": [
-    "Parlamento – II Commissione Giustizia: nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
-    "Parlamento – V Commissione Bilancio: nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)",
-    "Parlamento – VI Commissione Finanze: nessun documento riconosciuto: pagina vuota o incompleta (se dura a lungo, la struttura della pagina potrebbe essere cambiata)"
+    "Parlamento – Dossier di Camera e Senato: HTTPError: HTTP Error 503: Service Unavailable",
+    "Parlamento – II Commissione Giustizia: HTTPError: HTTP Error 503: Service Unavailable",
+    "Parlamento – V Commissione Bilancio: HTTPError: HTTP Error 503: Service Unavailable",
+    "Parlamento – VI Commissione Finanze: HTTPError: HTTP Error 503: Service Unavailable",
+    "Parlamento – VIII Commissione Ambiente: HTTPError: HTTP Error 503: Service Unavailable",
+    "Parlamento – X Commissione Attività produttive: HTTPError: HTTP Error 503: Service Unavailable"
   ],
   "ultimaEdizione": "2026-12-31",
   "elaborate": [
@@ -16,5 +21,5 @@
       "schede": 0
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/53227174893"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/53288036107"
 }
