@@ -1,25 +1,16 @@
 {
-  "ultimoControllo": "2027-01-02T11:09:30Z",
-  "ultimoSuccesso": "2027-01-02T01:13:27Z",
-  "ok": false,
-  "problemi": [
-    "Il passaggio «Novità dal Parlamento» è terminato con: errore."
-  ],
-  "avvisi": [
-    "Parlamento – Dossier di Camera e Senato: HTTPError: HTTP Error 503: Service Unavailable",
-    "Parlamento – II Commissione Giustizia: HTTPError: HTTP Error 503: Service Unavailable",
-    "Parlamento – V Commissione Bilancio: HTTPError: HTTP Error 503: Service Unavailable",
-    "Parlamento – VI Commissione Finanze: HTTPError: HTTP Error 503: Service Unavailable",
-    "Parlamento – VIII Commissione Ambiente: HTTPError: HTTP Error 503: Service Unavailable",
-    "Parlamento – X Commissione Attività produttive: HTTPError: HTTP Error 503: Service Unavailable"
-  ],
-  "ultimaEdizione": "2026-12-31",
+  "ultimoControllo": "2027-01-02T17:15:04Z",
+  "ultimoSuccesso": "2027-01-02T17:15:04Z",
+  "ok": true,
+  "problemi": [],
+  "avvisi": [],
+  "ultimaEdizione": "2027-01-02",
   "elaborate": [
     {
       "date": "2027-01-02",
-      "stato": "non_disponibile",
+      "stato": "nessuna_legge_interesse",
       "schede": 0
     }
   ],
-  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/53288036107"
+  "esecuzione": "https://github.com/fulgei-a11y/gu/actions/runs/53330158035"
 }

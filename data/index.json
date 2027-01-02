@@ -2,10 +2,10 @@
   {
     "date": "2027-01-02",
     "giorno": "sabato",
-    "numero_gu": "",
-    "stato": "non_disponibile",
+    "numero_gu": "1",
+    "stato": "nessuna_legge_interesse",
     "schede": 0,
-    "updatedAt": "2027-01-02T11:01:15Z"
+    "updatedAt": "2027-01-02T17:13:12Z"
   },
   {
     "date": "2026-12-31",
